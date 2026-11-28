@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-29",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-11-28T23:00:29.262Z",
+    "scheduledAt": "2026-11-29T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-11-29T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "a952b55c9e97ac4d88638a669564c1837c2b8087",
+  "publicationBaselineEvidence": "backups/story-2026-11-29/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-11-29.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-delivery-fold-mark-inspection",
+      "title": "택배로 받은 백팩에 접힌 자국이 보이면 먼저 확인할 것",
+      "summary": "No.200을 예로 배송 후 접힌 선을 발견했을 때 포장과 가방을 나누어 살피고, 관리 표시와 문의에 필요한 상태를 기록합니다.",
+      "coreQuestion": "택배로 받은 백팩에 접힌 자국이 보일 때 무엇을 확인하고 어떻게 문의할까?",
+      "editorialForm": "배송 직후부터 문의까지 이어지는 순서 해설",
+      "related": "backpack-light-fabric-contact-marks",
+      "model": "No.200",
+      "productId": "coupang-b8f7115d45d4c5f4",
+      "url": "https://himawari.co.kr/story/backpack-delivery-fold-mark-inspection.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 51페이지의 200 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "배송",
+        "관리"
+      ],
+      "image": "assets/story/backpack-delivery-fold-mark-inspection.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-29/ref-200.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-delivery-fold-mark-inspection.webp",
+          "reference": "backups/story-2026-11-29/ref-200.jpg",
+          "role": "포장을 연 뒤",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 상자 옆에 세운 No.200 블랙 백팩",
+          "caption": "상자와 가방을 함께 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-200.png",
+          "prompt": "Landscape natural editorial product photo. Exact supplied Himawari No.200 black backpack dimensions 28x39x15cm, standing upright on an uncluttered pale wooden table beside an open plain empty shipping box, no wrapping. Show whole bag clearly: compact square black body, two top handles and stitched tabs, small centered round Himawari label, large front flap pocket with one central vertical black tab and original snap, padded straps. Camera front three-quarter, soft window light, no added features or text.",
+          "fidelityNotes": "원본과 검은 사각 몸판, 두 상단 손잡이, 둥근 라벨, 앞 덮개와 중앙 띠, 어깨끈을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-delivery-fold-mark-inspection-detail.webp",
+          "reference": "backups/story-2026-11-29/ref-200.jpg",
+          "role": "가방 표면과 앞포켓",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.200 블랙의 몸판과 앞포켓",
+          "caption": "가방 표면과 앞포켓을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-200-detail.png",
+          "prompt": "Landscape realistic editorial product photograph of exact supplied Himawari No.200 black backpack (28x39x15cm) resting upright on a pale table, closer front angled view showing original fabric surface, front flap pocket and side seam. Preserve black rectangular body, pair of top handle attachments, two original zipper pulls, round center label, single central closure strip on original front flap. Bag fully closed, no extra pockets or logos, no hands, natural light.",
+          "fidelityNotes": "원본의 둥근 로고와 덮개, 중앙 띠, 상단 지퍼 손잡이와 어깨끈을 직접 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-delivery-fold-mark-inspection-reference.webp",
+          "reference": "backups/story-2026-11-29/ref-200.jpg",
+          "role": "실제 제품 앞면",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.200 블랙 백팩 앞면",
+          "caption": "No.200 블랙의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-b8f7115d45d4c5f4/main-8oZzWrORYaCFTOsIJLwkMdYSmEMT0Y.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2754
+    },
+    {
+      "id": "backpack-repair-scope-estimate",
+      "title": "백팩 수선을 맡기기 전, 어느 부분을 고칠지 어떻게 정할까",
+      "summary": "No.9290의 끈과 지퍼를 예로 증상을 구분하고 수선 범위와 대체 부품에 관해 물어볼 내용을 정리합니다.",
+      "coreQuestion": "수선 상담을 앞두고 증상과 원하는 수선 범위를 어떻게 전달할까?",
+      "editorialForm": "부품별 증상과 수선 문의를 정리하는 안내",
+      "related": "backpack-front-buckle-hole-inspection",
+      "model": "No.9290",
+      "productId": "coupang-4861cd80cf7fce0c",
+      "url": "https://himawari.co.kr/story/backpack-repair-scope-estimate.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 42,
+        "depth": 18
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 42페이지의 9290 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "수선",
+        "부품"
+      ],
+      "image": "assets/story/backpack-repair-scope-estimate.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-29/ref-9290.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-repair-scope-estimate.webp",
+          "reference": "backups/story-2026-11-29/ref-9290.jpg",
+          "role": "수선 문의 준비",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 작업대에 세운 No.9290 블랙 백팩",
+          "caption": "수선 문의를 준비하는 장면을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-9290.png",
+          "prompt": "Landscape photo using reference as exact original Himawari No.9290 black backpack, dimensions 30x42x18cm. Upright on a pale repair shop desk beside a blank notebook and pencil. Whole front and right side visible, camera slightly off center. Match black rounded body, white rectangular Himawari label at center, large front pocket with white horizontal zipper and white pull at left, paired white side buckles and lower white adjuster pieces, black padded shoulder straps. No extra zippers, words or alterations, soft neutral light.",
+          "fidelityNotes": "검은 둥근 몸판, 흰 사각 로고, 앞의 흰 지퍼와 손잡이, 양옆 흰 버클과 조절 부품을 원본과 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-repair-scope-estimate-detail.webp",
+          "reference": "backups/story-2026-11-29/ref-9290.jpg",
+          "role": "옆 버클과 끈",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9290 블랙의 옆 부품과 끈",
+          "caption": "흰 옆 버클과 끈을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-9290-detail.png",
+          "prompt": "Landscape editorial close-up photo of the exact supplied Himawari No.9290 black backpack 30x42x18cm placed upright on neutral surface, whole front visible from front right side. Focus on white side buckle and original black strap arrangement while retaining the white rectangular Himawari logo and white front zipper, black rounded body, other original buckles and padded shoulder straps. No new details or tools, natural light.",
+          "fidelityNotes": "실제 원본과 흰 앞지퍼, 흰 양옆 버클과 끈, 검은 몸판 및 로고를 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-repair-scope-estimate-reference.webp",
+          "reference": "backups/story-2026-11-29/ref-9290.jpg",
+          "role": "실제 제품 앞면",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.9290 블랙의 앞면",
+          "caption": "No.9290 블랙의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4861cd80cf7fce0c/main-yXSjjIlJ9Fo5IBOAANpwjCu50SK8rJ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2631
+    },
+    {
+      "id": "backpack-depth-including-front-pocket",
+      "title": "백팩 폭 14cm는 앞포켓까지 포함한 두께일까",
+      "summary": "No.1223의 외부 폭과 앞포켓을 살피며 측정 기준, 짐을 넣은 뒤의 모양과 실제로 필요한 공간을 비교합니다.",
+      "coreQuestion": "표기된 백팩의 외부 폭에 앞포켓이 포함되는지 어떻게 확인할까?",
+      "editorialForm": "외부 표기와 실제 보관 조건을 비교하는 설명",
+      "related": "ceramic-clay-glaze-surface",
+      "model": "No.1223",
+      "productId": "no-1223-fc798f71",
+      "url": "https://himawari.co.kr/story/backpack-depth-including-front-pocket.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "tags": [
+        "백팩",
+        "치수",
+        "앞포켓"
+      ],
+      "image": "assets/story/backpack-depth-including-front-pocket.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-29/ref-1223.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-depth-including-front-pocket.webp",
+          "reference": "backups/story-2026-11-29/ref-1223.jpg",
+          "role": "손잡이를 잡은 상태",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 손잡이를 잡고 세운 No.1223 베이지",
+          "caption": "테이블 위 가방을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-1223.png",
+          "prompt": "Landscape realistic product editorial photograph of the exact supplied Himawari No.1223 beige backpack, external dimensions 29x40x14cm, on a light wood table viewed side three-quarter so original black-edged front compartment and side depth can be seen. A fictional adult stands beside the table and lightly supports its original short black top handle; complete bag rests on the table and is clearly visible. Preserve beige rectangular soft body, large original rounded front pocket outlined black, one black horizontal zipper on that pocket, small black centered Himawari label, original beige side pocket and left-side black zipper pulls. No added pockets or labels, calm natural light.",
+          "fidelityNotes": "원본의 베이지 몸판과 검은 손잡이, 사각 앞포켓 테두리, 가로 지퍼와 로고, 옆 포켓을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-depth-including-front-pocket-detail.webp",
+          "reference": "backups/story-2026-11-29/ref-1223.jpg",
+          "role": "앞포켓과 측면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1223 베이지의 앞포켓과 옆면",
+          "caption": "앞포켓과 옆면을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-29/generated-1223-detail.png",
+          "prompt": "Landscape realistic editorial photo of exact supplied Himawari No.1223 beige backpack 29x40x14cm placed upright on pale desk, three-quarter angle revealing depth and front pocket. Keep original short black top loop, beige rectangular body, black curved outline around front pocket, black front horizontal zipper, small dark Himawari label, side pocket and dark left zipper pulls, no extra straps, no person, soft even light.",
+          "fidelityNotes": "원본의 베이지 외형, 검은 테두리와 가로 지퍼, 옆포켓, 검은 라벨과 지퍼 손잡이를 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-depth-including-front-pocket-reference.webp",
+          "reference": "backups/story-2026-11-29/ref-1223.jpg",
+          "role": "실제 제품 사진",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.1223 베이지의 앞포켓",
+          "caption": "No.1223 베이지의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2579
+    }
+  ]
+}

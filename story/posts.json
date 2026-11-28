@@ -1,5 +1,71 @@
 [
   {
+    "id": "backpack-delivery-fold-mark-inspection",
+    "title": "택배로 받은 백팩에 접힌 자국이 보이면 먼저 확인할 것",
+    "date": "2026-11-29",
+    "summary": "No.200을 예로 배송 후 접힌 선을 발견했을 때 포장과 가방을 나누어 살피고, 관리 표시와 문의에 필요한 상태를 기록합니다.",
+    "description": "No.200을 예로 배송 후 접힌 선을 발견했을 때 포장과 가방을 나누어 살피고, 관리 표시와 문의에 필요한 상태를 기록합니다.",
+    "tags": [
+      "백팩",
+      "배송",
+      "관리"
+    ],
+    "image": "../assets/story/backpack-delivery-fold-mark-inspection.webp",
+    "imageAlt": "AI 연출. 상자 옆에 세운 No.200 블랙 백팩",
+    "images": [
+      "../assets/story/backpack-delivery-fold-mark-inspection.webp",
+      "../assets/story/backpack-delivery-fold-mark-inspection-detail.webp",
+      "../assets/story/backpack-delivery-fold-mark-inspection-reference.webp"
+    ],
+    "url": "backpack-delivery-fold-mark-inspection.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "배송 직후부터 문의까지 이어지는 순서 해설"
+  },
+  {
+    "id": "backpack-repair-scope-estimate",
+    "title": "백팩 수선을 맡기기 전, 어느 부분을 고칠지 어떻게 정할까",
+    "date": "2026-11-29",
+    "summary": "No.9290의 끈과 지퍼를 예로 증상을 구분하고 수선 범위와 대체 부품에 관해 물어볼 내용을 정리합니다.",
+    "description": "No.9290의 끈과 지퍼를 예로 증상을 구분하고 수선 범위와 대체 부품에 관해 물어볼 내용을 정리합니다.",
+    "tags": [
+      "백팩",
+      "수선",
+      "부품"
+    ],
+    "image": "../assets/story/backpack-repair-scope-estimate.webp",
+    "imageAlt": "AI 연출. 작업대에 세운 No.9290 블랙 백팩",
+    "images": [
+      "../assets/story/backpack-repair-scope-estimate.webp",
+      "../assets/story/backpack-repair-scope-estimate-detail.webp",
+      "../assets/story/backpack-repair-scope-estimate-reference.webp"
+    ],
+    "url": "backpack-repair-scope-estimate.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "부품별 증상과 수선 문의를 정리하는 안내"
+  },
+  {
+    "id": "backpack-depth-including-front-pocket",
+    "title": "백팩 폭 14cm는 앞포켓까지 포함한 두께일까",
+    "date": "2026-11-29",
+    "summary": "No.1223의 외부 폭과 앞포켓을 살피며 측정 기준, 짐을 넣은 뒤의 모양과 실제로 필요한 공간을 비교합니다.",
+    "description": "No.1223의 외부 폭과 앞포켓을 살피며 측정 기준, 짐을 넣은 뒤의 모양과 실제로 필요한 공간을 비교합니다.",
+    "tags": [
+      "백팩",
+      "치수",
+      "앞포켓"
+    ],
+    "image": "../assets/story/backpack-depth-including-front-pocket.webp",
+    "imageAlt": "AI 연출. 손잡이를 잡고 세운 No.1223 베이지",
+    "images": [
+      "../assets/story/backpack-depth-including-front-pocket.webp",
+      "../assets/story/backpack-depth-including-front-pocket-detail.webp",
+      "../assets/story/backpack-depth-including-front-pocket-reference.webp"
+    ],
+    "url": "backpack-depth-including-front-pocket.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "외부 표기와 실제 보관 조건을 비교하는 설명"
+  },
+  {
     "id": "backpack-twin-front-pockets-balance",
     "title": "나란한 백팩 앞포켓, 두 쪽을 같은 두께로 채워야 할까",
     "date": "2026-11-28",
