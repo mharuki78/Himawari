@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-11-29-travel-1111",
+    "date": "2026-11-29",
+    "category": "travel",
+    "title": "공원 벤치에서",
+    "model": "1111",
+    "color": "그린",
+    "productId": "store-13513526834",
+    "scene": "초록과 보라가 어우러진 백팩을 벤치 옆에 세워 두었어요. 짧은 손잡이를 잡고 잠시 앉아 있어요.",
+    "alt": "AI 착용 연출. 공원 벤치 옆에 No.1111 그린 백팩을 세우고 손잡이를 잡은 모습",
+    "image": "/assets/lookbook/2026-11-29-travel-1111.webp",
+    "thumbnail": "/assets/lookbook/2026-11-29-travel-1111-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-11-29-everyday-1211",
+    "date": "2026-11-29",
+    "category": "everyday",
+    "title": "음반 가게에서",
+    "model": "1211",
+    "color": "네이비",
+    "productId": "coupang-01bab6bcd7cd5306",
+    "scene": "네이비 백팩을 메고 음반을 살펴봐요. 앞쪽 손잡이와 포켓이 보이는 차림이에요.",
+    "alt": "AI 착용 연출. 음반 가게에서 No.1211 네이비 백팩을 양어깨에 멘 모습",
+    "image": "/assets/lookbook/2026-11-29-everyday-1211.webp",
+    "thumbnail": "/assets/lookbook/2026-11-29-everyday-1211-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-11-28-everyday-1223",
     "date": "2026-11-28",
     "category": "everyday",

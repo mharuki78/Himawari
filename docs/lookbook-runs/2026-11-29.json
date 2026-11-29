@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-29",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-11-29T00:02:00.165Z",
+    "scheduledAt": "2026-11-29T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-11-29/deployment.json",
+  "baselineCommit": "ddc1fc4c3804f489bc0db0424830015272e2b983",
+  "baselineEvidence": "backups/lookbook-2026-11-29/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-11-29/products.json",
+  "recentVisualReview": "backups/lookbook-2026-11-29/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "1111",
+      "color": "그린",
+      "category": "travel",
+      "title": "공원 벤치에서",
+      "scene": "초록과 보라가 어우러진 백팩을 벤치 옆에 세워 두었어요. 짧은 손잡이를 잡고 잠시 앉아 있어요.",
+      "alt": "AI 착용 연출. 공원 벤치 옆에 No.1111 그린 백팩을 세우고 손잡이를 잡은 모습",
+      "composition": {
+        "approach": "seated outdoor portrait with bag resting on ground",
+        "angle": "low front three-quarter",
+        "framing": "seated near full-body with large bag in foreground",
+        "activity": "sitting and holding original top loop of upright bag",
+        "setting": "autumn park path and wooden bench"
+      },
+      "fidelityReview": "제조사 원본과 초록 몸체, 보라 삼각 덮개 및 검정 삼각 로고, 앞면 검은 버클 두 개와 아래 보라 띠, 양옆 보라 테두리 지퍼 포켓과 손잡이를 직접 비교했다. 가방이 바닥에 닿아 있고 손과 신체 비율도 확인했다.",
+      "id": "2026-11-29-travel-1111",
+      "date": "2026-11-29",
+      "productId": "store-13513526834",
+      "reference": "backups/lookbook-2026-11-29/reference-1-1111.jpg",
+      "sourceUrl": "https://shop-phinf.pstatic.net/20260511_282/1778476837383QWJQU_JPEG/8477290463441894_476336728.jpg",
+      "referenceSourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/85b54aa1-ba81-4d1e-a8c2-d7187f676632/gallery-1-2oHEvLn3IDL0D01SvDb9xm1bz9I2Uz.jpg",
+      "productUrl": "https://smartstore.naver.com/baegot/products/13513526834",
+      "dimensionsCm": [
+        43,
+        47,
+        24
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 6페이지의 1111 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "prompt": "Create one 2:3 vertical photorealistic editorial LookBook image with the exact supplied Himawari No.1111 GREEN and PURPLE backpack. Manufacturer catalog dimensions 43 cm wide, 47 cm high, 24 cm deep. A fictional stylish adult Korean man in a neutral wool jacket and dark trousers sits on a wooden bench at the edge of an autumn park trail; camera front three-quarter at knee height, medium distance, framing from head to boots. The entire bag stands upright on the ground next to the bench in the foreground and is clearly visible, his hand gently holds the bag's original short top loop. Preserve exactly the supplied product shape and scale: green body, broad purple triangular flap insert with small black triangular Himawari logo, two black front buckle straps, green front pocket with purple horizontal strip, symmetrical side pouches with purple trims and black zippers, no invented pockets, badges or colors. Correct natural hands and body, crisp product detail, soft overcast light, everyday Korean street-style photography.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-11-29/generated-1.png",
+      "image": "/assets/lookbook/2026-11-29-travel-1111.webp",
+      "thumbnail": "/assets/lookbook/2026-11-29-travel-1111-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "dda0da9071c741b832e76b86b1a81296813efedec4f80b4d60ead6593acda963"
+    },
+    {
+      "model": "1211",
+      "color": "네이비",
+      "category": "everyday",
+      "title": "음반 가게에서",
+      "scene": "네이비 백팩을 메고 음반을 살펴봐요. 앞쪽 손잡이와 포켓이 보이는 차림이에요.",
+      "alt": "AI 착용 연출. 음반 가게에서 No.1211 네이비 백팩을 양어깨에 멘 모습",
+      "composition": {
+        "approach": "close indoor browsing portrait",
+        "angle": "eye-level side-rear three-quarter",
+        "framing": "head to upper thigh with backpack filling lower half",
+        "activity": "browsing records while wearing original shoulder straps",
+        "setting": "indoor record shop"
+      },
+      "fidelityReview": "실제 원본과 네이비 사각 몸체, 흰색 중앙 로고, 리벳이 달린 짧은 손잡이, 두 지퍼 손잡이가 있는 앞포켓, 옆 포켓과 어깨끈을 직접 비교했다. 어깨 착용과 손·신체 비율을 확인했다.",
+      "id": "2026-11-29-everyday-1211",
+      "date": "2026-11-29",
+      "productId": "coupang-01bab6bcd7cd5306",
+      "reference": "backups/lookbook-2026-11-29/reference-2-1211.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-01bab6bcd7cd5306/main-1kn80rPMgZL0c4zCnLdjQI5HlXCByK.jpg",
+      "referenceSourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-01bab6bcd7cd5306/main-1kn80rPMgZL0c4zCnLdjQI5HlXCByK.jpg",
+      "productUrl": "https://www.coupang.com/vp/products/8645626825",
+      "dimensionsCm": [
+        26,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 56페이지의 1211 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create one vertical 2:3 photorealistic Korean editorial LookBook photograph using the supplied original product photograph as exact visual reference: Himawari No.1211 NAVY backpack, confirmed outer size 26 cm wide, 40 cm high, 17 cm deep. Fictional stylish adult Korean woman with short dark hair and simple cream knit and charcoal trousers, browsing a wall of vinyl records in a small record shop. Camera close eye-level side-rear three-quarter view, frame from head to mid-thigh. She wears the bag naturally using its original shoulder straps, with the entire bag's front unobstructed, large and clearly in focus. Preserve reference exactly: navy softly rectangular body, two short navy handles on riveted attachments, small white Himawari wordmark high on front, single large rectangular front pocket with two zip pulls at top, navy side pockets, black top zipper pulls and existing shoulder straps, no added pockets or decorative marks. Natural hands and posture, realistic body and bag scale, soft indoor daylight. Follow-up edit on the first generated scene with the original product as second reference: keep the scene and bag unchanged and correct the logo to Himawari with the smaller line EST.2010. 이후 생성 장면의 로고를 실제 원본에 맞추어 수정했다.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-11-29/generated-2.png",
+      "image": "/assets/lookbook/2026-11-29-everyday-1211.webp",
+      "thumbnail": "/assets/lookbook/2026-11-29-everyday-1211-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "9312f6ca3259ff65a18e895e545c5dbc58d60e2adc97a5327c80df8e7cab177b"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-11-29/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-11-29/optimization.json",
+  "languageReview": "backups/lookbook-2026-11-29/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-11-29/accepted-images.json"
+}
