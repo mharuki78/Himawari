@@ -1,0 +1,230 @@
+{
+  "date": "2026-11-30",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-11-29T23:02:19.655Z",
+    "scheduledAt": "2026-11-30T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-11-30T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "c043b6455b9ce8261108cb1cb8eb840c8420e56f",
+  "publicationBaselineEvidence": "backups/story-2026-11-30/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-11-30.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-cleaning-brush-choice",
+      "title": "백팩에 쓸 솔, 부드럽다는 말만 보면 될까",
+      "summary": "No.124의 몸판과 지퍼를 보며 가방에 쓸 솔의 접촉 범위와 관리 안내를 확인합니다.",
+      "coreQuestion": "백팩에 사용할 솔을 고를 때 부드러움 외에 무엇을 살펴야 할까?",
+      "editorialForm": "도구 선택 기준을 비교하는 해설",
+      "related": "backpack-lining-cleaning-guide",
+      "model": "No.124",
+      "productId": "no-124-24bd7d42",
+      "url": "https://himawari.co.kr/story/backpack-cleaning-brush-choice.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "tags": [
+        "백팩",
+        "관리",
+        "안감"
+      ],
+      "image": "assets/story/backpack-cleaning-brush-choice.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-30/ref-124.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-cleaning-brush-choice.webp",
+          "reference": "backups/story-2026-11-30/ref-124.jpg",
+          "role": "관리 도구와 외관",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 정리 도구 옆에 놓인 No.124 백팩",
+          "caption": "가방과 정리 도구를 함께 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-124.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.124 light beige gray bag, dimensions 28 x 40 x 17 cm. Full front of bag upright on a light wooden table with an unbranded small soft dry brush and plain folded cloth beside it, quiet morning light. Show the full product clearly with its two handles, black horizontal front zipper, rectangular black logo and brown lower strip.",
+          "fidelityNotes": "원본의 밝은 몸판과 두 손잡이, 검은 가로 지퍼, 사각 로고와 갈색 밑단을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-cleaning-brush-choice-detail.webp",
+          "reference": "backups/story-2026-11-30/ref-124.jpg",
+          "role": "앞포켓과 손잡이",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.124 앞포켓과 손잡이",
+          "caption": "앞포켓과 손잡이를 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-124-detail.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.124 light beige gray bag, 28 x 40 x 17 cm, close three-quarter view showing front pocket and top handles, bag upright on light surface, a folded plain clean cloth next to it. Do not open the bag or show its interior.",
+          "fidelityNotes": "원본과 손잡이·앞포켓·로고·지퍼와 색을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-cleaning-brush-choice-reference.webp",
+          "reference": "backups/story-2026-11-30/ref-124.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.124 베이지 백팩",
+          "caption": "No.124 베이지의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/24bd7d42-525d-4e89-807a-4d0bd7e737b2/main-La3nY1TTWGZnp1HnbwuKwtUwwIOF7J.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2544
+    },
+    {
+      "id": "backpack-between-front-pockets",
+      "title": "백팩 앞포켓 두 개 사이의 틈도 수납공간일까",
+      "summary": "No.1230의 나란한 앞포켓과 가운데 선을 보며 사진으로 확인되는 입구와 확인이 필요한 공간을 구분합니다.",
+      "coreQuestion": "백팩 앞포켓 사이의 틈이 별도 수납공간인지 어떻게 확인할까?",
+      "editorialForm": "사진의 관찰과 확인할 질문을 구분하는 해설",
+      "related": "backpack-twin-front-pockets-balance",
+      "model": "No.1230",
+      "productId": "no-1230-4419256b",
+      "url": "https://himawari.co.kr/story/backpack-between-front-pockets.html",
+      "dimensionsCm": {
+        "width": 32,
+        "height": 40,
+        "depth": 18
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 15페이지의 1230 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "수납",
+        "서류철"
+      ],
+      "image": "assets/story/backpack-between-front-pockets.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-30/ref-1230.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-between-front-pockets.webp",
+          "reference": "backups/story-2026-11-30/ref-1230.jpg",
+          "role": "앞포켓 사이 선을 보는 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 서류철 옆에 놓인 No.1230의 나란한 앞포켓",
+          "caption": "가방과 서류철을 따로 놓은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-1230.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.1230 mint bag, 32 x 40 x 18 cm, upright on table beside a closed plain rectangular paper folder placed outside the bag, front three-quarter composition showing rounded top outline and two front black mesh pockets with zippers and black triangular logo.",
+          "fidelityNotes": "원본과 민트색 둥근 외형, 나란한 검은 메쉬 포켓과 삼각 로고를 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-between-front-pockets-detail.webp",
+          "reference": "backups/story-2026-11-30/ref-1230.jpg",
+          "role": "두 포켓과 가운데 선",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1230의 나란한 앞포켓과 가운데 선",
+          "caption": "앞포켓 사이를 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-1230-detail.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.1230 mint bag, 32 x 40 x 18 cm, closer eye-level photograph of the rounded top edge and full front, a closed paper folder standing alongside outside the bag for a visual comparison, no ruler, no claims of fit.",
+          "fidelityNotes": "원본과 둥근 윗부분·지퍼 두 개·메쉬 포켓·삼각 로고를 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-between-front-pockets-reference.webp",
+          "reference": "backups/story-2026-11-30/ref-1230.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.1230 민트 백팩",
+          "caption": "No.1230 민트의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4419256b-1ebf-4c1b-a820-456c9e4e507e/main-JNlhfBlRE80ziG0hiBl20igi2NeiDb.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2555
+    },
+    {
+      "id": "folded-backpack-height-reference",
+      "title": "접힌 윗단의 백팩, 높이 표기는 어느 상태를 뜻할까",
+      "summary": "No.1682의 접힌 윗단을 보며 제품 높이의 측정 상태와 선반에 둘 때 확인할 공간을 살펴봅니다.",
+      "coreQuestion": "접힌 윗단이 있는 백팩의 높이 숫자는 어떤 상태를 잰 것인지 어떻게 확인할까?",
+      "editorialForm": "보관과 제품 문의를 나누는 조건별 판단",
+      "related": "backpack-height-top-handle-inclusion",
+      "model": "No.1682",
+      "productId": "coupang-8af93fb01cbb013c",
+      "url": "https://himawari.co.kr/story/folded-backpack-height-reference.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 50,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 39페이지의 1682 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "치수",
+        "보관"
+      ],
+      "image": "assets/story/folded-backpack-height-reference.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-11-30/ref-1682.jpg",
+      "images": [
+        {
+          "image": "assets/story/folded-backpack-height-reference.webp",
+          "reference": "backups/story-2026-11-30/ref-1682.jpg",
+          "role": "선반 옆의 가방",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 선반 옆에 세운 No.1682 카키",
+          "caption": "선반 옆 가방을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-1682.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.1682 khaki backpack 30 x 50 x 14 cm stands on a clean floor next to a low wooden shelf. Preserve folded dark upper edge and two black top buckles, khaki front and dark base, central Himawari logo, two black zipper pulls. Do not unfold or change the top.",
+          "fidelityNotes": "원본과 카키 몸판, 검은 접힌 윗단·버클 두 개·지퍼·로고·밑단을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/folded-backpack-height-reference-detail.webp",
+          "reference": "backups/story-2026-11-30/ref-1682.jpg",
+          "role": "접힌 윗단",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1682의 접힌 윗단",
+          "caption": "접힌 윗단과 버클을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-11-30/generated-1682-detail.png",
+          "prompt": "Produce one landscape 3:2 editorial photograph, realistic, using the supplied photo as exact reference for this Himawari backpack. Keep the actual model shape, colors, pockets, zipper placement, logo and proportions faithfully unchanged, and no new pockets, straps, text or markings. No.1682 khaki backpack 30 x 50 x 14 cm, close three-quarter view focusing on its folded dark top with two existing buckles, preserve khaki body, logo and original zipper, placed upright on a neutral surface, no hands, no additional attachments.",
+          "fidelityNotes": "원본과 윗단, 두 버클, 검은 선과 로고·옆 포켓을 비교했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/folded-backpack-height-reference-reference.webp",
+          "reference": "backups/story-2026-11-30/ref-1682.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.1682 카키 백팩",
+          "caption": "No.1682 카키의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8af93fb01cbb013c/main-dmPrQ42ZMAohhflhxoOcEjuo82IL7F.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2568
+    }
+  ]
+}
