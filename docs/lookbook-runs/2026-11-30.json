@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-30",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-11-29T23:59:19.632Z",
+    "scheduledAt": "2026-11-30T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-11-30/deployment.json",
+  "baselineCommit": "6cd8beea7faf91dd911f5359d9ca505fcb82c934",
+  "baselineEvidence": "backups/lookbook-2026-11-30/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-11-30/products.json",
+  "recentVisualReview": "backups/lookbook-2026-11-30/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "9004",
+      "color": "연보라",
+      "category": "city",
+      "title": "버스 정류장에서",
+      "scene": "연보라 백팩을 손에 들고 정류장에 서 있어요. 앞포켓의 코랄색이 눈에 띄어요.",
+      "alt": "AI 착용 연출. 버스 정류장에서 No.9004 연보라 백팩의 손잡이를 잡고 서 있는 모습",
+      "composition": {
+        "approach": "standing environmental portrait holding bag",
+        "angle": "low front three-quarter",
+        "framing": "full-body with bag at side",
+        "activity": "standing at bus stop holding original handles",
+        "setting": "covered city bus stop"
+      },
+      "fidelityReview": "실제 제품 사진의 연보라 몸판과 두 손잡이, 가운데 마름모 표식, 코랄색 가로 지퍼 앞포켓, 오른쪽 아래 흰 라벨과 밝은 밑단, 옆 포켓을 직접 비교했다. 손잡이 휴대와 손가락, 인물 대비 가방 크기를 확인했다.",
+      "id": "2026-11-30-city-9004",
+      "date": "2026-11-30",
+      "productId": "coupang-11bd051a162f120b",
+      "reference": "backups/lookbook-2026-11-30/reference-1-9004.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-11bd051a162f120b/main-5wbrlVTXbbG7fKLHymvuoqynDsrcy9.jpg",
+      "productUrl": "https://www.coupang.com/vp/products/8732967405",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 49페이지의 9004 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create one 2:3 portrait realistic Korean street-style LookBook photo using the supplied actual product photo as the exact bag reference: Himawari No.9004 lavender and coral backpack, manufacturer outside dimensions 28 cm wide by 40 cm high by 17 cm deep. A fictional stylish adult Korean woman in charcoal coat and cream trousers stands by a covered city bus stop, full body from head to shoes, front three-quarter, camera at low knee height with surrounding pavement and bus stop visible. She carries the bag by its original short top handles in one hand at her side, its full front facing camera and unobstructed. Bag occupies about one third of frame height. Precisely preserve pale lavender rectangular body, twin short lavender handles and beige joining tab, central small beige diamond emblem, single broad coral front pocket with horizontal zipper and small white label at lower right, beige bottom strip, original side pocket and straps; no new features, text or logos. Realistic hands, scale and natural posture, calm overcast daylight.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-11-30/generated-1.png",
+      "image": "/assets/lookbook/2026-11-30-city-9004.webp",
+      "thumbnail": "/assets/lookbook/2026-11-30-city-9004-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "7d7ab0824c40d1910b6650cb8a3d3e2a2446ce6f8ded676694cf7e3c5d8fa8d1"
+    },
+    {
+      "model": "8029",
+      "color": "민트아이보리",
+      "category": "everyday",
+      "title": "마당에서 지도 보기",
+      "scene": "백팩을 메고 낮은 벽에 앉아 지도를 살펴봐요. 민트 테두리와 코랄색 포켓이 보여요.",
+      "alt": "AI 착용 연출. 마당에서 No.8029 민트아이보리 백팩을 양어깨에 메고 앉아 지도를 보는 모습",
+      "composition": {
+        "approach": "seated close outdoor portrait",
+        "angle": "eye-level side-rear three-quarter",
+        "framing": "head to upper thigh with large bag on back",
+        "activity": "sitting and reading map while wearing shoulder straps",
+        "setting": "open-air courtyard and low concrete wall"
+      },
+      "fidelityReview": "실제 제품 사진과 아이보리 몸판, 민트색 테두리와 손잡이, 회색 위 포켓의 라벨, 코랄색 아래 포켓과 회색 덮개·민트 단추를 직접 비교했다. 양어깨끈, 지도 잡은 손, 사람 대비 가방 비율을 확인했다.",
+      "id": "2026-11-30-everyday-8029",
+      "date": "2026-11-30",
+      "productId": "coupang-be3846b95efc0237",
+      "reference": "backups/lookbook-2026-11-30/reference-2-8029.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-be3846b95efc0237/main-SDOd5VUWokWBvV5lBRW9vAh8bmpfEq.jpg",
+      "productUrl": "https://www.coupang.com/vp/products/9296044021",
+      "dimensionsCm": [
+        27,
+        39,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 45페이지의 8029 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "prompt": "Create one 2:3 portrait photorealistic Korean LookBook scene with the exact supplied Himawari No.8029 mint ivory coral backpack as the product reference, confirmed external dimensions 27 cm wide, 39 cm high, 14 cm deep. A fictional stylish adult Korean man with natural dark hair wears a navy jacket, sits sideways on a wide low concrete wall in a contemporary open-air courtyard, looking at a paper map held in both hands. Camera eye-level side-rear three-quarter, close framing from head to upper thigh. He wears the original backpack straps on both shoulders, turning so the entire bag front is in clear focus and occupies about half the frame height. Preserve exactly cream body, mint green borders, large grey upper rectangular pocket with pale rectangular label, coral lower pocket, small cream-and-grey flap pocket with mint round button, mint short top handle, original zippers and straps. No added pockets, badges, text or color changes. Correct hands, natural posture, realistic body scale, soft daylight.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-11-30/generated-2.png",
+      "image": "/assets/lookbook/2026-11-30-everyday-8029.webp",
+      "thumbnail": "/assets/lookbook/2026-11-30-everyday-8029-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "2aff2db6fddcfb07afc08c92962d9b81a21267934683e198bdc298f0e43ff1ca"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-11-30/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-11-30/optimization.json",
+  "languageReview": "backups/lookbook-2026-11-30/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-11-30/accepted-images.json"
+}
