@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-01",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-11-30T23:01:41.874Z",
+    "scheduledAt": "2026-12-01T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-01T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "f6bf3d6aa4202848f2c9f0d54a1f6899da429fc7",
+  "publicationBaselineEvidence": "backups/story-2026-12-01/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-01.deployment.json",
+  "posts": [
+    {
+      "model": "No.200",
+      "id": "backpack-wet-wipes-care",
+      "title": "백팩에 물티슈를 써도 될까? 천과 세정제부터 구분하기",
+      "summary": "No.200 블랙의 관리 안내를 읽으며 물티슈의 용도와 성분, 닦을 위치를 구분합니다.",
+      "coreQuestion": "백팩의 부분 관리 안내는 물티슈 사용도 허용할까?",
+      "editorialForm": "관리 도구와 성분의 범위를 비교하는 해설",
+      "related": "backpack-laundry-net-machine-wash",
+      "tags": [
+        "백팩",
+        "관리",
+        "세정"
+      ],
+      "productId": "coupang-b8f7115d45d4c5f4",
+      "url": "https://himawari.co.kr/story/backpack-wet-wipes-care.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 51페이지의 200 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-wet-wipes-care.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-01/ref-200.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-wet-wipes-care.webp",
+          "reference": "backups/story-2026-12-01/ref-200.jpg",
+          "role": "전체 외관",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.200 전체 외관",
+          "caption": "No.200의 전체 외관을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-200.png",
+          "prompt": "Create a horizontal editorial photograph of the EXACT backpack in the reference, whole bag on neutral tabletop under window light. Copy the circular black Himawari logo from the reference exactly, without inventing or changing any lettering. Do not add any model numbers or dimensions anywhere. Preserve the one rounded flap and its single strap, twin handles and zippers. Confirmed external proportions 28 x 39 x 15 cm only for scale; never add measurements to the image.",
+          "fidelityNotes": "원본과 색, 형태, 로고, 포켓, 지퍼와 끈의 위치 및 비율을 직접 비교함",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-wet-wipes-care-detail.webp",
+          "reference": "backups/story-2026-12-01/ref-200.jpg",
+          "role": "손잡이와 앞판",
+          "imageKind": "generated",
+          "width": 1199,
+          "height": 1312,
+          "alt": "AI 연출. No.200 손잡이와 앞판",
+          "caption": "No.200의 손잡이와 앞판을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-200-detail.png",
+          "prompt": "Landscape realistic detail photograph, use exact supplied black No.200 reference, 28×39×15 cm. A closer three-quarter view of the top handles, zipper and front flap on a neutral tabletop; preserve shape, black color, original circular logo and all straps. Reproduce logo artwork exactly; no invented writing or extra features.",
+          "fidelityNotes": "원본과 색, 형태, 로고, 포켓, 지퍼와 끈의 위치 및 비율을 직접 비교함",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-wet-wipes-care-reference.webp",
+          "reference": "backups/story-2026-12-01/ref-200.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.200",
+          "caption": "No.200의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-b8f7115d45d4c5f4/main-8oZzWrORYaCFTOsIJLwkMdYSmEMT0Y.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2664
+    },
+    {
+      "model": "No.188L",
+      "id": "backpack-loose-thread-before-cutting",
+      "title": "백팩에서 나온 실밥, 바로 잘라도 될까?",
+      "summary": "No.188L 손잡이와 앞포켓을 보며 나온 실의 위치를 기록하고 확인할 방법을 살펴봅니다.",
+      "coreQuestion": "백팩의 봉제선 주변에서 실이 보이면 자르기 전에 무엇을 확인해야 할까?",
+      "editorialForm": "실의 위치를 찾고 문의하는 단계별 안내",
+      "related": "bag-stitch-lines-reading",
+      "tags": [
+        "백팩",
+        "봉제",
+        "관리"
+      ],
+      "productId": "coupang-4efcb6a5f2ae7b88",
+      "url": "https://himawari.co.kr/story/backpack-loose-thread-before-cutting.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 57페이지의 188L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-loose-thread-before-cutting.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-01/ref-188L.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-loose-thread-before-cutting.webp",
+          "reference": "backups/story-2026-12-01/ref-188L.jpg",
+          "role": "전체 외관",
+          "imageKind": "generated",
+          "width": 1254,
+          "height": 1254,
+          "alt": "AI 연출. No.188L 전체 외관",
+          "caption": "No.188L의 전체 외관을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-188L.png",
+          "prompt": "Photograph the EXACT referenced black backpack on a pale table in a bright room. Show the full original product front three-quarter; absolutely preserve the two buckled front straps, front flap, exact small black rectangular brand tag and all original details. Do not place any model number, dimensions, letters or newly legible words on the label. External proportions 28 x 39 x 15 cm are for scale only and must not appear as text.",
+          "fidelityNotes": "원본과 색, 형태, 로고, 포켓, 지퍼와 끈의 위치 및 비율을 직접 비교함",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-loose-thread-before-cutting-detail.webp",
+          "reference": "backups/story-2026-12-01/ref-188L.jpg",
+          "role": "손잡이 연결부 봉제선",
+          "imageKind": "generated",
+          "width": 1254,
+          "height": 1254,
+          "alt": "AI 연출. No.188L 손잡이 연결부 봉제선",
+          "caption": "No.188L의 손잡이 연결부 봉제선을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-188L-detail.png",
+          "prompt": "Using the reference exact black backpack, make a close-up editorial detail photograph focused on the LEFT upper handle's rectangular sewn attachment with its visible original X stitch, and adjacent zipper pulls. Exclude the front label from the frame; do not invent lettering, hardware, or additional seams. Natural indoor light, neutral surface, accurate black materials. Reference whole bag externally 28 × 39 × 15 cm only for scale; do not put numbers into image.",
+          "fidelityNotes": "원본과 해당 세부의 색, 형태, 봉제 및 지퍼 위치를 직접 비교; 로고가 프레임 밖에 있음",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-loose-thread-before-cutting-reference.webp",
+          "reference": "backups/story-2026-12-01/ref-188L.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.188L",
+          "caption": "No.188L의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4e742056-98a1-4bb6-a43c-7220963eef84/main-xBR9EEBlKpEohLd9gHDRXGBBlIMZPQ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2709
+    },
+    {
+      "model": "No.9001",
+      "id": "backpack-colour-options-structure",
+      "title": "같은 모델의 색상만 바꿔도 백팩 구조가 같을까?",
+      "summary": "No.9001 네이비의 포켓을 기준으로 선택한 색상의 사진과 구조 정보를 비교합니다.",
+      "coreQuestion": "같은 모델의 색상 옵션마다 포켓 구조가 같은지 어떻게 확인할까?",
+      "editorialForm": "색상별 제품 사진과 사양을 대조하는 선택 가이드",
+      "related": "backpack-side-pocket-opening-measurement",
+      "tags": [
+        "백팩",
+        "제품 정보",
+        "색상"
+      ],
+      "productId": "no-9001-d60dec59",
+      "url": "https://himawari.co.kr/story/backpack-colour-options-structure.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-colour-options-structure.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-01/ref-9001.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-colour-options-structure.webp",
+          "reference": "backups/story-2026-12-01/ref-9001.jpg",
+          "role": "전체 외관",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9001 전체 외관",
+          "caption": "No.9001의 전체 외관을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-9001.png",
+          "prompt": "Landscape photoreal editorial photograph using the supplied exact product reference: navy No.9001 backpack, dimensions 28×40×17cm, on light tabletop, front three-quarter framing in cool natural window light. Keep identical rectangular black logo, curved handles, gold-toned zippers, rust brown zipper pull and side trim, pocket arrangement, colors and proportions; no invented text.",
+          "fidelityNotes": "원본과 색, 형태, 로고, 포켓, 지퍼와 끈의 위치 및 비율을 직접 비교함",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-colour-options-structure-detail.webp",
+          "reference": "backups/story-2026-12-01/ref-9001.jpg",
+          "role": "앞포켓 지퍼 세부",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9001 앞포켓 지퍼 세부",
+          "caption": "No.9001의 앞포켓 지퍼 세부을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-01/generated-9001-detail.png",
+          "prompt": "Create a horizontal close editorial photograph of the exact navy backpack in the supplied reference focusing ONLY on its front pocket: show the front pocket horizontal pale gold zipper and the same brown leather-look zipper pull on its left. Frame the lower front panel so logo, sides and upper handles are outside the shot. Keep the precise deep navy color, original front pocket shape, zipper path and pull; do not add features or text. Original external size 28 × 40 × 17 cm is for scale only, never write dimensions.",
+          "fidelityNotes": "원본과 해당 세부의 색, 형태, 봉제 및 지퍼 위치를 직접 비교; 로고가 프레임 밖에 있음",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-colour-options-structure-reference.webp",
+          "reference": "backups/story-2026-12-01/ref-9001.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.9001",
+          "caption": "No.9001의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2522
+    }
+  ]
+}
