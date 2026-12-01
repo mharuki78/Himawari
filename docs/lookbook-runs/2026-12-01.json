@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-01",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-01T00:00:40.195Z",
+    "scheduledAt": "2026-12-01T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-01/deployment.json",
+  "baselineCommit": "0f2ff1b8889864b557ccfecf1402695226af2285",
+  "baselineEvidence": "backups/lookbook-2026-12-01/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-01/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-01/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "0515",
+      "color": "블랙",
+      "category": "city",
+      "title": "횡단보도를 건너며",
+      "scene": "검은 백팩을 메고 횡단보도를 걸어요. 반짝이는 몸판과 앞주머니가 보여요.",
+      "alt": "AI 착용 연출. 횡단보도에서 No.0515 블랙 백팩을 양어깨에 메고 걷는 모습",
+      "composition": {
+        "approach": "street walking environmental portrait",
+        "angle": "eye-level rear three-quarter",
+        "framing": "full-body with street and bag on back",
+        "activity": "walking across crosswalk wearing both backpack straps",
+        "setting": "winter city street"
+      },
+      "fidelityReview": "실제 제품 원본과 검은 광택 몸판, 조임끈과 손잡이, 가로 지퍼와 흰 로고, 오른쪽 파우치와 하단 버클 두 개를 비교했다. 양쪽 어깨끈과 전신 비율, 보행 자세를 확인했다.",
+      "id": "2026-12-01-city-0515",
+      "date": "2026-12-01",
+      "productId": "coupang-10dad798410970bf",
+      "reference": "backups/lookbook-2026-12-01/reference-1-0515-alt.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-10dad798410970bf/main-JUU6EvaLxLj5Ib5vCscwlsIbRhiwyg.jpg",
+      "productUrl": "https://www.coupang.com/vp/products/9593416805",
+      "dimensionsCm": [
+        35,
+        46,
+        18
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 4페이지의 0515 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create one 2:3 portrait Korean street-fashion LookBook photograph using the supplied actual product image as the exact bag reference. Fictional stylish adult Korean man with natural short hair in charcoal wool coat and dark trousers walks past a city crosswalk in winter daylight, eye-level low side-rear three-quarter full-body framing with surrounding street visible. He wears this black No.0515 backpack on both existing shoulder straps, turning enough that the front of the bag is clearly visible; the bag is about one third of image height. The original bag external dimensions are 35 cm wide × 46 cm high × 18 cm deep. Preserve faithfully the glossy black drawstring upper, small ruched top handle, front black horizontal zipper and white Himawari EST.2010 mark, the original black small pouch attached on the right side, the side pocket and two bottom buckle tabs. Do not add compartments, straps, extra markings or any written dimensions; no fake customer, anatomical errors, or altered product details.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-01/generated-1.png",
+      "image": "/assets/lookbook/2026-12-01-city-0515.webp",
+      "thumbnail": "/assets/lookbook/2026-12-01-city-0515-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "ffbfa227015de889a58472ec981096227382413ea3e510836df3ae6359bb7168"
+    },
+    {
+      "model": "1089",
+      "color": "블루",
+      "category": "everyday",
+      "title": "빵집 창가에서",
+      "scene": "연한 파란 백팩을 손에 들고 빵집 창가에 서 있어요. 앞주머니와 둥근 로고가 보여요.",
+      "alt": "AI 착용 연출. 빵집 창가에서 No.1089 블루 백팩의 손잡이를 잡고 선 모습",
+      "composition": {
+        "approach": "close standing portrait holding bag",
+        "angle": "eye-level front three-quarter",
+        "framing": "head to upper thigh with bag foreground",
+        "activity": "standing by bakery window carrying original top handles",
+        "setting": "bakery display window"
+      },
+      "fidelityReview": "원본과 연한 파란 사각 몸판, 흰 둥근 로고, 두 손잡이, 덮개가 있는 앞 지퍼, 옆 포켓과 흰 끈을 비교했다. 손가락과 손잡이 휴대, 사람 대비 가방 비율을 확인했다.",
+      "id": "2026-12-01-everyday-1089",
+      "date": "2026-12-01",
+      "productId": "coupang-5984791b8c6c5fb2",
+      "reference": "backups/lookbook-2026-12-01/reference-2-1089-alt.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5984791b8c6c5fb2/main-eLSgNwsdKSc9Fgpg6vgF9FXMvc3jNr.jpg",
+      "productUrl": "https://www.coupang.com/vp/products/9593404958",
+      "dimensionsCm": [
+        29.5,
+        42,
+        12
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create one 2:3 portrait natural editorial Korean LookBook photograph using the supplied real product photo as the exact backpack reference. A fictional stylish adult Korean woman in a warm cream cardigan stands at an independent bakery window, glancing toward the shelves. Close framing from head to upper thigh, camera slightly above eye level from the front-side, while she carries the pale blue backpack by its existing short handles at her side, the complete front visible and taking roughly half the frame. Reference external dimensions: 29.5 cm wide × 42 cm high × 12 cm deep. Precisely preserve the square pale blue body, rounded white circular Himawari logo, two short matching handles, broad pale blue front pocket with covered horizontal zipper and white pull, two side pockets and white drawcords, original shoulder straps and base. No new pockets or straps, no color changes, no invented logos or text. Natural realistic hands and proportions.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-01/generated-2.png",
+      "image": "/assets/lookbook/2026-12-01-everyday-1089.webp",
+      "thumbnail": "/assets/lookbook/2026-12-01-everyday-1089-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "4e736abb103e5e03f8a0e4695c5b9ae572e943fb5a1c019ab64691e6a9de2b99"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-01/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-01/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-01/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-01/accepted-images.json"
+}
