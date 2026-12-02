@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-03",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-02T22:59:55.786Z",
+    "scheduledAt": "2026-12-03T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-03T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "3cac2e73bbe69378fc52521b4b6736809a1cfbe0",
+  "publicationBaselineEvidence": "backups/story-2026-12-03/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-03.deployment.json",
+  "posts": [
+    {
+      "model": "No.0422",
+      "id": "backpack-front-character-opening",
+      "title": "백팩 앞의 둥근 파우치와 캐릭터, 사진에서 입구를 찾아보는 법",
+      "summary": "No.0422 네이비의 둥근 파우치와 캐릭터를 보며 지퍼, 연결 고리, 가장자리를 구별합니다.",
+      "coreQuestion": "둥근 파우치 옆의 캐릭터에도 물건을 넣을 입구가 있는지 사진에서 어떻게 확인할까?",
+      "editorialForm": "제품 사진에서 입구를 찾아 표시하는 관찰",
+      "related": "backpack-openings-compartment-count",
+      "tags": [
+        "백팩",
+        "앞포켓",
+        "제품 사진"
+      ],
+      "productId": "coupang-6c20958952091694",
+      "url": "https://himawari.co.kr/story/backpack-front-character-opening.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 40,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 54페이지의 0422 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-character-opening.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-03/ref-0422.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-character-opening.webp",
+          "reference": "backups/story-2026-12-03/ref-0422.jpg",
+          "role": "착용 중 가방 윗부분과 앞 장식의 위치",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0422 착용 중 가방 윗부분과 앞 장식의 위치",
+          "caption": "No.0422의 착용 중 가방 윗부분과 앞 장식의 위치을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-0422.png",
+          "prompt": "Create one photorealistic Korean street editorial scene using the provided real product as exact reference. Tight waist-up rear three-quarter view of a fictional stylish adult Korean woman in a slate winter jacket wearing the exact navy Himawari backpack on both shoulders in a bright covered walkway. Bag is clearly visible, genuine outer dimensions 30 cm wide, 40 cm tall, 15 cm deep. Preserve navy heather fabric, black piping, black center handle, twin top zip pulls, two black D rings, left round pouch with small gold Himawari brand and right navy scalloped character with white eyes and smile, low front covered pocket and its tiny black label. Keep each item on the original side. No new hardware, text, or extra bags. Natural posture and proportions. Horizontal 3:2 layout.",
+          "fidelityNotes": "원본과 네이비 직물, 검은 바깥 지퍼와 한 쌍의 손잡이, 왼쪽 원형 파우치와 노란 로고, 오른쪽 캐릭터, 앞주머니와 하단 라벨 위치를 비교했다. 양쪽 어깨끈과 착용 비율 확인. 작은 라벨 글자는 실사 기준.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-character-opening-detail.webp",
+          "reference": "backups/story-2026-12-03/ref-0422.jpg",
+          "role": "윗지퍼 손잡이와 두 고리의 간격",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0422 윗지퍼 손잡이와 두 고리의 간격",
+          "caption": "No.0422의 윗지퍼 손잡이와 두 고리의 간격을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-0422-detail.png",
+          "prompt": "Make one photoreal editorial detail photo by strictly matching attached real product. Straight-on close crop of upper half of exact Himawari navy backpack resting upright on neutral pale gray table in daylight. Keep bag closed exactly like reference. Show two center black zipper pulls, two dark D rings on vertical webbing, left navy round pouch with gold Himawari mark, right navy scalloped smile character, original black handle and navy straps at top. Keep original colors, hardware, location, silhouette, scale from actual 30×40×15 cm bag. No invented marks or hardware; no person. Horizontal composition.",
+          "fidelityNotes": "윗 손잡이, 네이비 끈, 지퍼 손잡이 두 개, 두 고리와 좌우 구성품을 정면 원본과 비교했다. 하단 포켓은 확대 구도에서 일부 가려져 대표와 실제 제품 사진에서 확인한다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-character-opening-reference.webp",
+          "reference": "backups/story-2026-12-03/ref-0422.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.0422",
+          "caption": "No.0422의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c20958952091694/main-cegdqcySl8VzND6n6LNT5eJGX7Kfij.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2552
+    },
+    {
+      "model": "No.0403",
+      "id": "backpack-front-pouch-shelf-depth",
+      "title": "앞 파우치를 단 백팩, 선반 깊이는 어디까지 재야 할까",
+      "summary": "No.0403 민트처럼 앞에 작은 가방을 단 백팩을 놓을 때, 문이 있는 장과 열린 선반에서 필요한 공간을 비교합니다.",
+      "coreQuestion": "앞 파우치가 달린 백팩을 선반에 놓을 때 어느 부분에 여유를 둬야 할까?",
+      "editorialForm": "열린 선반과 문 달린 장을 비교하는 보관 가이드",
+      "related": "backpack-wall-hook-storage",
+      "tags": [
+        "백팩",
+        "보관",
+        "앞 파우치"
+      ],
+      "productId": "coupang-ae9fd0c86784de82",
+      "url": "https://himawari.co.kr/story/backpack-front-pouch-shelf-depth.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "image": "assets/story/backpack-front-pouch-shelf-depth.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-03/ref-0403.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-pouch-shelf-depth.webp",
+          "reference": "backups/story-2026-12-03/ref-0403.jpg",
+          "role": "앞 파우치를 단 채 선반 앞에 놓은 모습",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0403 앞 파우치를 단 채 선반 앞에 놓은 모습",
+          "caption": "No.0403의 앞 파우치를 단 채 선반 앞에 놓은 모습을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-0403.png",
+          "prompt": "One realistic editorial product photo using the attached real product photo as the strict sole bag reference. Show exact pale mint Himawari bag resting upright on an open hallway shelf with a little free space around it, three-quarter eye-level view, from far enough to see the left boundary and shelf edge. Actual overall silhouette 28 cm wide, 40 cm tall and 17 cm deep. Preserve the solid black base, two black handles, two black shoulder straps, black zipper pulls, side slip pocket, the hanging mint pouch with black trim, black button, two exact retail black Himawari brand squares, and the top central pouch connector. No new product details, labels, or measuring marks. No people. Horizontal 3:2 photo.",
+          "fidelityNotes": "민트 본체와 검정 손잡이·끈·바닥, 앞 파우치의 가장자리와 원형 단추, 라벨 두 곳, 측면 포켓을 원본과 대조했다. 선반 치수나 가방의 실제 돌출량을 나타내지 않는다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-pouch-shelf-depth-detail.webp",
+          "reference": "backups/story-2026-12-03/ref-0403.jpg",
+          "role": "앞 파우치의 돌출과 옆주머니를 보는 사선",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0403 앞 파우치의 돌출과 옆주머니를 보는 사선",
+          "caption": "No.0403의 앞 파우치의 돌출과 옆주머니를 보는 사선을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-0403-detail.png",
+          "prompt": "One realistic editorial image using supplied real product photo as strict bag reference. Close three-quarter side angle from the right, looking almost along the long side of this exact 28 cm wide, 40 cm tall, 17 cm deep mint backpack, on a plain low shelf. Keep front hanging pouch and its genuine black snap, original front logo placements, original strap and handle colors, black base, zipper pulls and the mint side pocket unchanged. The bag must be fully supported on the shelf. Keep the depth of the front pouch visible, no quantitative claims, no rulers or printed digits, no inventions and no people. Horizontal photo.",
+          "fidelityNotes": "원본과 민트 색상, 사각 실루엣, 손잡이·끈, 본체 옆포켓과 지퍼, 앞 파우치 연결과 검정 테두리, 두 로고 위치를 대조했다. 촬영 각도에 따른 원근은 실측에 쓰지 않는다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-pouch-shelf-depth-reference.webp",
+          "reference": "backups/story-2026-12-03/ref-0403.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.0403",
+          "caption": "No.0403의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2513
+    },
+    {
+      "model": "No.9291",
+      "id": "backpack-crossed-front-cord-purpose",
+      "title": "백팩 아래 포켓 앞을 지나는 끈에도 물건을 끼워도 될까",
+      "summary": "No.9291 스카이블루의 아래 포켓 앞에서 교차하는 끈을 보고, 제품 사진으로 알 수 있는 범위와 확인할 용도를 짚습니다.",
+      "coreQuestion": "아래 앞포켓을 가로지르는 끈이 물건 고정용인지 어떻게 확인할까?",
+      "editorialForm": "앞판 끈과 지퍼를 나누어 설명하는 문답",
+      "related": "backpack-drawcord-transit-seat",
+      "tags": [
+        "백팩",
+        "앞포켓",
+        "끈"
+      ],
+      "productId": "coupang-6df96140584b67f7",
+      "url": "https://himawari.co.kr/story/backpack-crossed-front-cord-purpose.html",
+      "dimensionsCm": {
+        "width": 31,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-crossed-front-cord-purpose.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-03/ref-9291.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-crossed-front-cord-purpose.webp",
+          "reference": "backups/story-2026-12-03/ref-9291.jpg",
+          "role": "등에 멨을 때 아래 포켓 앞 끈의 위치",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9291 등에 멨을 때 아래 포켓 앞 끈의 위치",
+          "caption": "No.9291의 등에 멨을 때 아래 포켓 앞 끈의 위치을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-9291.png",
+          "prompt": "Create one photoreal fashion editorial using the attached actual Himawari backpack as exact product reference. Fictional stylish adult Korean man stops by a matte concrete railing, seen from back just off center, medium shot from waist up. Show backpack centered and clear on both shoulders, actual dimensions 31 cm wide, 45 cm tall, 15 cm deep. Preserve true blue-gray rounded body, top carry handle, upper white Himawari on mesh, its small zipped pouch clipped on right, gray side buckles, lower zippered pocket and identical looping lower cord, original positions/colors/brand labels. The cord lies as in the source, with nothing clipped or stored in it. No added marks or parts. Horizontal 3:2 image, shaded neutral natural daylight.",
+          "fidelityNotes": "원본과 연청색 둥근 몸판, 밝은 배색 선, 흰 메시 로고, 오른쪽 소형 파우치와 옆 버클, 아래 앞포켓과 겹친 끈을 대조했다. 양쪽 어깨끈, 전체 실루엣과 인물 대비 크기를 확인했다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-crossed-front-cord-purpose-detail.webp",
+          "reference": "backups/story-2026-12-03/ref-9291.jpg",
+          "role": "아래 포켓 지퍼와 그 앞을 지나는 끈",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9291 아래 포켓 지퍼와 그 앞을 지나는 끈",
+          "caption": "No.9291의 아래 포켓 지퍼와 그 앞을 지나는 끈을 보여주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-03/generated-9291-detail.png",
+          "prompt": "Make one photoreal catalog editorial detail strictly preserving the attached reference backpack. Crop from the lower half of the upper mesh pocket to the bottom and show the lower blue-gray zippered pocket and genuine overlapping cord threaded through fabric loops from a slightly high angle. Backpack actual dimensions 31 cm wide, 45 cm tall, 15 cm deep; keep its pale blue-gray, correct matching proportions, zipper pull on left, position of clipped pouch at top right if in frame and side edge. Leave cord alone without added objects, anchorage or extra hardware. No writing beyond original visible branding, no people. Horizontal image.",
+          "fidelityNotes": "원본과 연청색, 상단 흰 메시 로고와 오른쪽 파우치, 버클, 하단 왼쪽 지퍼 손잡이, 고리에 지나는 끈과 가로 폭 비율을 비교했다. 윗 손잡이와 어깨끈은 확대 범위 밖이다.",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-crossed-front-cord-purpose-reference.webp",
+          "reference": "backups/story-2026-12-03/ref-9291.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.9291",
+          "caption": "No.9291의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2491
+    }
+  ]
+}

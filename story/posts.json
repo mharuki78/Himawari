@@ -1,5 +1,71 @@
 [
   {
+    "id": "backpack-front-character-opening",
+    "title": "백팩 앞의 둥근 파우치와 캐릭터, 사진에서 입구를 찾아보는 법",
+    "date": "2026-12-03",
+    "summary": "No.0422 네이비의 둥근 파우치와 캐릭터를 보며 지퍼, 연결 고리, 가장자리를 구별합니다.",
+    "description": "No.0422 네이비의 둥근 파우치와 캐릭터를 보며 지퍼, 연결 고리, 가장자리를 구별합니다.",
+    "tags": [
+      "백팩",
+      "앞포켓",
+      "제품 사진"
+    ],
+    "image": "../assets/story/backpack-front-character-opening.webp",
+    "imageAlt": "AI 연출. No.0422 착용 중 가방 윗부분과 앞 장식의 위치",
+    "images": [
+      "../assets/story/backpack-front-character-opening.webp",
+      "../assets/story/backpack-front-character-opening-detail.webp",
+      "../assets/story/backpack-front-character-opening-reference.webp"
+    ],
+    "url": "backpack-front-character-opening.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "제품 사진에서 입구를 찾아 표시하는 관찰"
+  },
+  {
+    "id": "backpack-front-pouch-shelf-depth",
+    "title": "앞 파우치를 단 백팩, 선반 깊이는 어디까지 재야 할까",
+    "date": "2026-12-03",
+    "summary": "No.0403 민트처럼 앞에 작은 가방을 단 백팩을 놓을 때, 문이 있는 장과 열린 선반에서 필요한 공간을 비교합니다.",
+    "description": "No.0403 민트처럼 앞에 작은 가방을 단 백팩을 놓을 때, 문이 있는 장과 열린 선반에서 필요한 공간을 비교합니다.",
+    "tags": [
+      "백팩",
+      "보관",
+      "앞 파우치"
+    ],
+    "image": "../assets/story/backpack-front-pouch-shelf-depth.webp",
+    "imageAlt": "AI 연출. No.0403 앞 파우치를 단 채 선반 앞에 놓은 모습",
+    "images": [
+      "../assets/story/backpack-front-pouch-shelf-depth.webp",
+      "../assets/story/backpack-front-pouch-shelf-depth-detail.webp",
+      "../assets/story/backpack-front-pouch-shelf-depth-reference.webp"
+    ],
+    "url": "backpack-front-pouch-shelf-depth.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "열린 선반과 문 달린 장을 비교하는 보관 가이드"
+  },
+  {
+    "id": "backpack-crossed-front-cord-purpose",
+    "title": "백팩 아래 포켓 앞을 지나는 끈에도 물건을 끼워도 될까",
+    "date": "2026-12-03",
+    "summary": "No.9291 스카이블루의 아래 포켓 앞에서 교차하는 끈을 보고, 제품 사진으로 알 수 있는 범위와 확인할 용도를 짚습니다.",
+    "description": "No.9291 스카이블루의 아래 포켓 앞에서 교차하는 끈을 보고, 제품 사진으로 알 수 있는 범위와 확인할 용도를 짚습니다.",
+    "tags": [
+      "백팩",
+      "앞포켓",
+      "끈"
+    ],
+    "image": "../assets/story/backpack-crossed-front-cord-purpose.webp",
+    "imageAlt": "AI 연출. No.9291 등에 멨을 때 아래 포켓 앞 끈의 위치",
+    "images": [
+      "../assets/story/backpack-crossed-front-cord-purpose.webp",
+      "../assets/story/backpack-crossed-front-cord-purpose-detail.webp",
+      "../assets/story/backpack-crossed-front-cord-purpose-reference.webp"
+    ],
+    "url": "backpack-crossed-front-cord-purpose.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "앞판 끈과 지퍼를 나누어 설명하는 문답"
+  },
+  {
     "id": "backpack-wet-wipes-care",
     "title": "백팩에 물티슈를 써도 될까? 천과 세정제부터 구분하기",
     "date": "2026-12-01",
