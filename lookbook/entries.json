@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-02-everyday-0403",
+    "date": "2026-12-02",
+    "category": "everyday",
+    "title": "꽃집 앞에 앉아",
+    "model": "0403",
+    "color": "민트",
+    "productId": "coupang-ae9fd0c86784de82",
+    "scene": "꽃집 앞에 앉아 연한 민트색 백팩의 손잡이를 잡고 있어요.",
+    "alt": "AI 착용 연출. 꽃집 앞에 앉아 No.0403 민트 백팩을 손잡이로 든 모습",
+    "image": "/assets/lookbook/2026-12-02-everyday-0403.webp",
+    "thumbnail": "/assets/lookbook/2026-12-02-everyday-0403-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-02-travel-9291",
+    "date": "2026-12-02",
+    "category": "travel",
+    "title": "강변 산책길",
+    "model": "9291",
+    "color": "스카이블루",
+    "productId": "coupang-6df96140584b67f7",
+    "scene": "연한 파란 백팩을 양어깨에 메고 강변을 걸어요.",
+    "alt": "AI 착용 연출. 강변 산책길에서 No.9291 스카이블루 백팩을 양어깨에 메고 걷는 모습",
+    "image": "/assets/lookbook/2026-12-02-travel-9291.webp",
+    "thumbnail": "/assets/lookbook/2026-12-02-travel-9291-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-01-city-0515",
     "date": "2026-12-01",
     "category": "city",

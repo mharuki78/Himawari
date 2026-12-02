@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-02",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-01T23:58:32.177Z",
+    "scheduledAt": "2026-12-02T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-02/deployment.json",
+  "baselineCommit": "d5a85a085523fd4639c7a08cfcffbbbf9f2de6a9",
+  "baselineEvidence": "backups/lookbook-2026-12-02/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-02/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-02/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "0403",
+      "color": "민트",
+      "category": "everyday",
+      "title": "꽃집 앞에 앉아",
+      "scene": "꽃집 앞에 앉아 연한 민트색 백팩의 손잡이를 잡고 있어요.",
+      "alt": "AI 착용 연출. 꽃집 앞에 앉아 No.0403 민트 백팩을 손잡이로 든 모습",
+      "composition": {
+        "approach": "seated hand-carry portrait",
+        "angle": "front three-quarter",
+        "framing": "head to shoes with bag foreground",
+        "activity": "sitting holding bag by its top handles",
+        "setting": "flower shop window"
+      },
+      "fidelityReview": "제품 원본의 연한 민트 사각 몸판, 검정 손잡이와 바닥, 옆주머니, 검정 테두리의 앞쪽 탈착 파우치 및 검정 라벨 두 곳을 직접 비교했다. 앉은 자세에서 손으로 원래 손잡이를 잡는 동작과 사람 대비 크기를 확인했다. 라벨의 작은 부가 글자는 확인할 수 없다.",
+      "id": "2026-12-02-everyday-0403",
+      "date": "2026-12-02",
+      "productId": "coupang-ae9fd0c86784de82",
+      "reference": "backups/lookbook-2026-12-02/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-ae9fd0c86784de82",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "prompt": "Photorealistic Korean street fashion editorial, vertical portrait 2:3. Using the supplied real product photograph as the exact strict bag reference, a fictional stylish adult Korean man in a charcoal knit and beige trousers sits near a flower shop window, holding the exact mint Himawari backpack by its two black top handles beside his knees, looking toward the flowers. Camera at seated eye level, close three-quarter framing from head to knees, bag fully visible and prominent. Preserve the exact pale mint rectangular body, black handles and shoulder straps, black base, side pocket, distinctive hanging front mint pouch with black rim and black square logo plus original lower logo placement. Match reference shape, proportions and external size 28cm wide by 40cm high by 17cm deep relative to body. No invented hardware, logos, text, or features. This is an AI-staged photograph, not a customer image.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-02/generated-1.png",
+      "image": "/assets/lookbook/2026-12-02-everyday-0403.webp",
+      "thumbnail": "/assets/lookbook/2026-12-02-everyday-0403-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "429ba047d79223b545355b0e5cd20e2b374d541958b43a0aed090849ac784df0"
+    },
+    {
+      "model": "9291",
+      "color": "스카이블루",
+      "category": "travel",
+      "title": "강변 산책길",
+      "scene": "연한 파란 백팩을 양어깨에 메고 강변을 걸어요.",
+      "alt": "AI 착용 연출. 강변 산책길에서 No.9291 스카이블루 백팩을 양어깨에 메고 걷는 모습",
+      "composition": {
+        "approach": "environmental walking portrait",
+        "angle": "rear three-quarter",
+        "framing": "full-body with backpack prominent",
+        "activity": "walking with bag on both shoulders",
+        "setting": "riverside path"
+      },
+      "fidelityReview": "제품 원본과 연청색 몸판, 둥근 상단, 상하 지퍼, 메시와 흰 Himawari 표기, 고리에 매달린 작은 파우치, 측면 버클 및 하단 끈을 직접 대조했다. 전신 착용 비율과 손·보행 자세를 확인했다.",
+      "id": "2026-12-02-travel-9291",
+      "date": "2026-12-02",
+      "productId": "coupang-6df96140584b67f7",
+      "reference": "backups/lookbook-2026-12-02/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6df96140584b67f7",
+      "dimensionsCm": [
+        31,
+        45,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "prompt": "Photorealistic Korean street fashion editorial, vertical portrait 2:3. Use the attached real product photograph as the exact strict bag reference. A fictional stylish adult Korean woman in a navy jacket and long light trousers walks along a broad tree-lined riverside path carrying this exact light blue-grey Himawari backpack naturally on both shoulders. Capture a candid side-rear view with enough rotation to show the front of the bag and all its distinctive features clearly; environmental full-body framing from a low three-quarter camera angle. The bag must retain its actual external proportions 31cm wide, 45cm high, 15cm deep, pale blue-grey color, rounded top, two visible stacked front zip pockets, white front mesh with original Himawari lettering, small clipped front pouch, side buckles, elastic cord on lower front, original logos, zipper positions and straps exactly as in the real reference. Do not invent features or new lettering. Natural anatomy, correct hand positions; this is AI staged.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-02/generated-2.png",
+      "image": "/assets/lookbook/2026-12-02-travel-9291.webp",
+      "thumbnail": "/assets/lookbook/2026-12-02-travel-9291-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "0518a754273568d2a13ae688df0cb3524e4501ec76a78aacf5c918cef12ee1bc"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-02/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-02/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-02/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-02/accepted-images.json"
+}
