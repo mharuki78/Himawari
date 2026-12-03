@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-03T00:01:57.799Z",
+    "scheduledAt": "2026-12-03T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-03/deployment.json",
+  "baselineCommit": "a8a9be51a0e339aff14cec7ee08ea90ac109a8e0",
+  "baselineEvidence": "backups/lookbook-2026-12-03/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-03/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-03/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "124S",
+      "color": "민트",
+      "category": "everyday",
+      "title": "수선집에서 고른 원단",
+      "scene": "한 손에 민트색 백팩을 들고 원단 견본을 골라요.",
+      "alt": "AI 착용 연출. 수선집에서 No.124S 민트 백팩의 손잡이를 쥐고 원단 견본을 고르는 모습",
+      "composition": {
+        "approach": "가방이 중심인 실내 근접 인물 사진",
+        "angle": "정면 사선에서 살짝 내려다봄",
+        "framing": "인물의 어깨부터 무릎 아래까지, 가방 전체가 하단 중앙",
+        "activity": "한 손에 가방을 들고 다른 손으로 원단 견본을 고름",
+        "setting": "옷수선 작업실의 원단 견본대"
+      },
+      "fidelityReview": "실제 정면 원본과 생성본을 직접 비교했다. 옅은 민트의 세로형 몸체, 황갈색 바닥 띠, 중앙 검은 Himawari 패치, 앞 지퍼 포켓의 검은 가로 지퍼와 왼쪽 손잡이, 양옆 포켓, 각 두 개의 검은 리벳이 있는 민트 손잡이와 검은 고정 고리, 양쪽 지퍼 끝이 원본과 맞는다. 가방의 22 × 33 × 14 cm 비율과 허벅지 옆 크기가 자연스럽고, 등판 어깨끈은 정면 구도에서 뒤에 가려져 있다.",
+      "id": "2026-12-03-everyday-124s",
+      "date": "2026-12-03",
+      "productId": "coupang-d3423a6bee5844d6",
+      "reference": "backups/lookbook-2026-12-03/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-d3423a6bee5844d6/main-c6Rb9KDfovCEiBBQpD7BlnWxetf1Cj.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-d3423a6bee5844d6",
+      "dimensionsCm": [
+        22,
+        33,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 34페이지의 124S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create a single original photorealistic Korean fashion LookBook editorial, vertical 2:3 (1024×1536). The attached real catalog photo is the sole design reference for the Himawari No.124S Mint backpack, verified exterior 22 cm wide by 33 cm tall by 14 cm deep. Preserve its small tall soft box shape with subtly narrower base, extremely pale gray mint canvas and warm flat tan-orange band along the bottom, thin dark rectangular 'Himawari' patch at middle of upper front, slim black horizontal zip and its left pull across the upper edge of its ONE oversized rectangular front pouch, open pale mint slip pockets on both sides, the two pale mint carry handles joined at their crest by the small black band, exactly two black rivets on each of the two front handle tabs, small black tab directly below the right handle mount, and visible black zipper tails beside the collar as in the reference. This is the exact same backpack, no inventions, no extra pockets, clasps, colors, materials, slogans or labels. A fictional Korean woman in her late twenties in a dark charcoal fitted cardigan with ecru straight trousers stands at a small contemporary Korean tailoring studio's fabric sample counter. A high oblique close editorial camera looks down from the front and left about 35 degrees, framing shoulder line to knees (face out of frame). At lower center she holds the joined top handles naturally with one hand, bag hanging free at thigh height, front almost toward the camera with slight yaw, kept sharp and completely visible within the image, with accurate real scale against her legs. With the other hand above and to the side she selects a small unprinted fabric swatch from the sample counter, no crossing or covering the bag. Back shoulder straps are behind the bag, naturally dropped, never clipped off or straddling the front. Warm muted fabric samples out of focus and clean neutral pale stone floor, soft side daylight, realistic textures and unposed editorial naturalism. Avoid a visible face, other logos, text, watermarks, dramatic wide-angle distortion, and crops to any part of the bag.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-03/generated-1.png",
+      "image": "/assets/lookbook/2026-12-03-everyday-124s.webp",
+      "thumbnail": "/assets/lookbook/2026-12-03-everyday-124s-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "7225558ac814fd0219aeab6cf3b8467bfd32fbe0327f359df026f6208335b766"
+    },
+    {
+      "model": "9018",
+      "color": "블랙",
+      "category": "city",
+      "title": "체육관에 들어가기 전",
+      "scene": "블랙 백팩을 양어깨에 메고 돌턱에 발을 올려 운동화 끈을 살펴요.",
+      "alt": "AI 착용 연출. 벽돌 통로에서 No.9018 블랙 백팩을 메고 운동화 끈을 살피는 모습",
+      "composition": {
+        "approach": "운동 전 동작을 담은 야외 스냅",
+        "angle": "인물의 뒤쪽 사선에서 낮게 촬영",
+        "framing": "머리부터 신발까지, 가방은 왼쪽 위",
+        "activity": "낮은 돌턱에 발을 올리고 운동화 끈을 살핌",
+        "setting": "동네 체육관 옆 벽돌 통로"
+      },
+      "fidelityReview": "실제 정면 원본과 생성본을 직접 비교했다. 검은 세로형 몸체, 상단의 고리와 X자 박음질 탭, 덮개 바로 위 가로 지퍼, 덮개 가운데 같은 색 Himawari 패치, 긴 회흑색 버클 끈 두 개와 옆 포켓을 확인했다. 상단 손잡이와 고정 띠가 보이고 검은 어깨끈 두 개가 등에 자연스럽게 이어진다. 28 × 40 × 17 cm의 몸체와 착용 시 크기가 원본과 어긋나지 않는다.",
+      "id": "2026-12-03-city-9018",
+      "date": "2026-12-03",
+      "productId": "coupang-5389b8e0597d3491",
+      "reference": "backups/lookbook-2026-12-03/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5389b8e0597d3491/main-wMewqA2hbkN5KTqrPCLwFHtGyMFmTC.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-5389b8e0597d3491",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 40페이지의 9018 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create a single cohesive photorealistic Korean street-style fashion photograph, portrait 2:3 (1024×1536). The supplied real product reference is the exact black Himawari No.9018 backpack, verified exterior 28 cm wide by 40 cm tall by 17 cm deep. Keep it at realistic scale with exact tall, slightly tapered soft rectangular body, near-matte black woven body, two carry handles arcing above the seam and joined by small dark keeper, black handle loops through two dark gray rings and rectangular anthracite X-stitched tabs, slim horizontal zip immediately above the broad lower front flap, subtle black-on-black rectangular stitched Himawari label centered on that flap, and exactly two long charcoal front buckle straps (each arising from a rounded stitched tip on the flap and extending down with holes below the buckle). Preserve the single side slip pocket on each side, black shoulder straps, black zipper pulls, and plain black flat bottom. No added hardware, badges, pockets, light outlines, text or colors. Fictional adult Korean man in his early thirties, wearing a muted slate-blue jacket and olive charcoal pants, in quiet outdoor brick passage next to a neighborhood sports hall on a bright cool early December morning. He has one white low-top sneaker on a low stone curb, hips slightly bent forward, glancing down to check his tied laces with one hand, both backpack shoulder straps worn normally and taut. Entire figure from top of head to feet with some context, candid medium distance with camera at his knee height, about 25° off the straight view of the backpack on his back so both buckles, front zip and patch are clearly in view and one side pocket visible, with a natural sidelong profile and no obvious face. Backpack stays in sharp focus in upper left third, brick and weathered floor give context without any other people, text or brand logos. Soft lateral open shade and pale highlights on the black material so the details stay visible. Realistic body and gravity, never bend, enlarge, or reshape the original bag. No watermarks.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-03/generated-2.png",
+      "image": "/assets/lookbook/2026-12-03-city-9018.webp",
+      "thumbnail": "/assets/lookbook/2026-12-03-city-9018-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "4bab8316ae5c3715f4de57f997f8dfe19cf907d67a878502989eaad176f4da27"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-03/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-03/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-03/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-03/accepted-images.json"
+}

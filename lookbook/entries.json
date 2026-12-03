@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-03-everyday-124s",
+    "date": "2026-12-03",
+    "category": "everyday",
+    "title": "수선집에서 고른 원단",
+    "model": "124S",
+    "color": "민트",
+    "productId": "coupang-d3423a6bee5844d6",
+    "scene": "한 손에 민트색 백팩을 들고 원단 견본을 골라요.",
+    "alt": "AI 착용 연출. 수선집에서 No.124S 민트 백팩의 손잡이를 쥐고 원단 견본을 고르는 모습",
+    "image": "/assets/lookbook/2026-12-03-everyday-124s.webp",
+    "thumbnail": "/assets/lookbook/2026-12-03-everyday-124s-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-03-city-9018",
+    "date": "2026-12-03",
+    "category": "city",
+    "title": "체육관에 들어가기 전",
+    "model": "9018",
+    "color": "블랙",
+    "productId": "coupang-5389b8e0597d3491",
+    "scene": "블랙 백팩을 양어깨에 메고 돌턱에 발을 올려 운동화 끈을 살펴요.",
+    "alt": "AI 착용 연출. 벽돌 통로에서 No.9018 블랙 백팩을 메고 운동화 끈을 살피는 모습",
+    "image": "/assets/lookbook/2026-12-03-city-9018.webp",
+    "thumbnail": "/assets/lookbook/2026-12-03-city-9018-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-02-everyday-0403",
     "date": "2026-12-02",
     "category": "everyday",
