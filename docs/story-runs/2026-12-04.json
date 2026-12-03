@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-04",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-03T22:58:51.989Z",
+    "scheduledAt": "2026-12-04T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-04T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "a3cba83066a3bf25c63f238b51621e45256a6f50",
+  "publicationBaselineEvidence": "backups/story-2026-12-04/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-04.deployment.json",
+  "posts": [
+    {
+      "model": "No.2301",
+      "id": "backpack-side-buckle-coat-contact",
+      "title": "손에 든 백팩의 옆 버클이 코트에 닿을 때",
+      "summary": "No.2301 네이비의 위아래 옆 버클을 보며, 백팩을 손에 들고 걸을 때 코트에 닿는 곳과 가방을 돌려 드는 방향을 비교합니다.",
+      "coreQuestion": "백팩을 손에 들고 걸을 때 코트에 닿는 옆 버클을 어떻게 찾고, 어느 방향으로 바꿔 들어 볼까?",
+      "editorialForm": "들고 걷는 방향에 따른 세 장면 비교",
+      "related": "backpack-front-buckles-table-contact",
+      "tags": [
+        "백팩",
+        "옆 버클",
+        "손잡이"
+      ],
+      "productId": "coupang-c75f72bf26deba5f",
+      "url": "https://himawari.co.kr/story/backpack-side-buckle-coat-contact.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 42,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 38페이지의 2301 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-side-buckle-coat-contact.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-04/ref-2301.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-buckle-coat-contact.webp",
+          "reference": "backups/story-2026-12-04/ref-2301.jpg",
+          "role": "코트 옆으로 백팩을 들어 옮기는 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 검은 코트 옆으로 No.2301 네이비 백팩을 든 모습",
+          "caption": "코트 옆으로 No.2301 네이비를 들어 옮기는 모습을 AI로 연출했습니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-2301.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.2301 navy backpack, exterior 28 cm wide × 42 high × 17 deep. Dark inky blue woven rectangular tall body, black piping and broad U-shaped main zipper, upper navy projecting rectangular front pouch with small exact black Himawari patch and visible zipper edging, separate low rectangular navy front pocket with large black mesh across its lower half. On the visible left side copy exactly the TWO black horizontal compression straps each with one black side-release buckle high and low and the original dark side pocket panel between. Black padded shoulder straps and a single padded arched black top handle. No double carry handle, no additional fasteners, no added light details, no new pockets. Preserve the reference logo placement, materials, color and proportions. Candid Korean winter editorial, waist-height medium side/rear-quarter composition of a stylish fictional adult in a charcoal wool long coat carrying the exact navy bag by its padded top loop, along a quiet apartment building entrance hall. Frame shoulder to knees, bag fully visible to left of coat, original reference's buckled side angled toward camera, with a small visible gap between the coat and both buckles. Show neither snag nor contact or test result. Natural gripping fingers and a calm step. Pale gray wall and winter indirect light. Film-like realistic local photo, uncluttered. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 네이비 사각 몸체, 검은 손잡이와 지퍼, 위 포켓의 작고 검은 로고, 망이 있는 아래 포켓과 옆의 검은 포켓이 보인다. 같은 옆면에 있는 위아래 검은 버클과 끈 끝을 구분할 수 있다. 28 × 42 × 17 cm의 외형과 사람 옆에서의 비율이 자연스럽다.",
+          "generatedSha256": "23ba1ca9363acb67e1e8c8844544b99938bf6ed2e69f5a13bf4f580f5fa48d56",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-buckle-coat-contact-detail.webp",
+          "reference": "backups/story-2026-12-04/ref-2301.jpg",
+          "role": "위아래 옆 버클이 함께 보이는 가까운 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.2301 네이비 옆면의 위아래 버클과 그 사이 포켓",
+          "caption": "No.2301 옆면의 위아래 버클이 함께 보이는 AI 연출 사진입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-2301-detail.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.2301 navy backpack, exterior 28 cm wide × 42 high × 17 deep. Dark inky blue woven rectangular tall body, black piping and broad U-shaped main zipper, upper navy projecting rectangular front pouch with small exact black Himawari patch and visible zipper edging, separate low rectangular navy front pocket with large black mesh across its lower half. On the visible left side copy exactly the TWO black horizontal compression straps each with one black side-release buckle high and low and the original dark side pocket panel between. Black padded shoulder straps and a single padded arched black top handle. No double carry handle, no additional fasteners, no added light details, no new pockets. Preserve the reference logo placement, materials, color and proportions. On a clean matte-light ash bench, still life using a low sidefront detail angle on the referenced side panel. Both original upper and lower black buckles in the same unobstructed frame, side pocket between them, and enough partial navy front view to show upper pocket patch and lower mesh band. Exact real outlines and hardware, diffuse soft natural daylight, editorial close lens distinct from worn photo, no action or extra props. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 위아래 버클의 위치와 두 부품 사이 검은 옆 포켓, 넓은 어깨끈과 손잡이, 남색 앞판의 두 포켓과 아래 검은 망을 확인했다. 검은 Himawari 패치가 위 포켓에 있다. 원본의 세로 비율을 유지했다.",
+          "generatedSha256": "b4d22d365a2bdc18eb9f432e2e9df3d05541e8d3a76770953b7d527a04527703",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-buckle-coat-contact-reference.webp",
+          "reference": "backups/story-2026-12-04/ref-2301.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.2301 네이비 앞판과 옆면",
+          "caption": "No.2301 네이비의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-c75f72bf26deba5f/main-X6lFrqCjAhVFZPDpyvXClAUs5yGZxa.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2660
+    },
+    {
+      "model": "No.9004",
+      "id": "backpack-two-handles-handoff",
+      "title": "두 손잡이가 달린 백팩을 건넬 때 어디를 잡을까",
+      "summary": "No.9004 연보라의 두 손잡이를 예로, 손이 겹치거나 한쪽만 잡히는 순간에 가방을 어떻게 건넬지 문답으로 풀어 봅니다.",
+      "coreQuestion": "두 손잡이가 달린 백팩을 다른 사람에게 건넬 때 잡는 손이 겹치면 어떻게 해야 할까?",
+      "editorialForm": "가방을 건네고 받는 두 사람의 상황별 문답",
+      "related": "backpack-handle-anchor-one-side",
+      "tags": [
+        "백팩",
+        "손잡이",
+        "가방 건네기"
+      ],
+      "productId": "coupang-11bd051a162f120b",
+      "url": "https://himawari.co.kr/story/backpack-two-handles-handoff.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 49페이지의 9004 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-two-handles-handoff.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-04/ref-9004.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-two-handles-handoff.webp",
+          "reference": "backups/story-2026-12-04/ref-9004.jpg",
+          "role": "두 사람이 탁자 위에서 백팩을 건네는 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 탁자 위 No.9004 연보라 백팩의 손잡이로 두 사람이 손을 뻗는 모습",
+          "caption": "No.9004 연보라를 탁자에 놓고 건네는 순간을 AI로 연출했습니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-9004.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.9004 lavender with coral front zip pocket, verified exterior 28 wide × 40 high × 17 deep cm. Tall soft rectangular lavender canvas body and shoulder straps, two rounded lavender top carry loops joined in reference by a greige small band with a pale metal snap. The two front handle tabs are lavender X-stitched with precisely two pale metal rivets each, centered upper olive-beige diamond patch with a white rounded arch mark, one wide coral zip pocket with its slim pull on left and small white Himawari label near lower right, thin greige base trim, lavender side slip pocket, small greige pulls beside top opening. Match shape and all hardware. Keep the catalog lettering subtle and accurate. Never add hardware or change color blocks. Realistic editorial lifestyle horizontal at waist height, two fictional stylish Korean adults on opposite sides of a light neutral table in a quiet apartment entry room, heads out of shot. Exact upright full backpack on tabletop with all front visible from slight front three-quarters; one natural hand grasps the paired handles lightly near the top, the other person's open receiving hand is just above and to the side, fingers NOT overlapping and the bag's base remains planted on table. Face-free natural winter sleeves on two sides. Nothing in pockets, no suggestion of testing strength. Soft window daylight. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 연보라 몸통과 어깨끈, 산호색 앞포켓과 연회갈색 아랫단, 중앙 마름모와 작은 앞 라벨의 위치가 맞는다. 둥근 손잡이 둘과 가운데 띠, 양쪽 연결 탭의 리벳, 오른쪽 옆 포켓을 확인했다. 28 × 40 × 17 cm 가방이 탁자에 완전히 놓인다.",
+          "generatedSha256": "974f4921ca63735740028d65b0f4f7aae083494057c379e73626e62b3715da85",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-two-handles-handoff-detail.webp",
+          "reference": "backups/story-2026-12-04/ref-9004.jpg",
+          "role": "두 손잡이와 가운데 고정 띠가 보이는 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9004의 연보라 손잡이 두 개와 가운데 고정 띠",
+          "caption": "No.9004의 두 손잡이와 이를 감싼 띠가 보이는 AI 연출 사진입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-9004-detail.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.9004 lavender with coral front zip pocket, verified exterior 28 wide × 40 high × 17 deep cm. Tall soft rectangular lavender canvas body and shoulder straps, two rounded lavender top carry loops joined in reference by a greige small band with a pale metal snap. The two front handle tabs are lavender X-stitched with precisely two pale metal rivets each, centered upper olive-beige diamond patch with a white rounded arch mark, one wide coral zip pocket with its slim pull on left and small white Himawari label near lower right, thin greige base trim, lavender side slip pocket, small greige pulls beside top opening. Match shape and all hardware. Keep the catalog lettering subtle and accurate. Never add hardware or change color blocks. Still life, closer small detail viewed from slightly above to show the two individually visible U-shaped lavender carry loops held by the original one greige band where they meet, above the closed top opening. Include both front X seams with two rivets, diamond badge and upper coral edge. Bag upright with lower part softly cropped so focus is on handles, neutral light gray backdrop, no hands, realistic fabric. Copy exact logo and fastener geometry from the reference. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 연보라색 둥근 손잡이 두 개, 중앙 고정 띠와 밝은 스냅, 양쪽 탭의 두 리벳과 X자 봉제, 마름모 로고 및 산호색 앞포켓의 윗부분이 맞는다. 옆 포켓 입구와 연보라 패딩 어깨끈이 보인다. 하단 라벨은 구도 밖이다.",
+          "generatedSha256": "ba010642e2b63e1dfb0e9ceaf79ff09deff3f686c2e731d0dc034db514914bba",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-two-handles-handoff-reference.webp",
+          "reference": "backups/story-2026-12-04/ref-9004.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.9004 연보라 손잡이와 산호색 앞포켓",
+          "caption": "No.9004 연보라의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-11bd051a162f120b/main-5wbrlVTXbbG7fKLHymvuoqynDsrcy9.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2607
+    },
+    {
+      "model": "No.8029",
+      "id": "backpack-layered-front-pocket-empty-check",
+      "title": "겹쳐 달린 백팩 앞포켓, 하나씩 비었는지 확인하는 법",
+      "summary": "No.8029의 회색 앞포켓과 산호색 앞포켓, 그 위의 작은 덮개를 차례로 살피며 포켓을 비울 때 빠뜨리기 쉬운 곳을 짚습니다.",
+      "coreQuestion": "작은 덮개 포켓이 큰 앞포켓 위에 달린 백팩에서 세 입구를 빠짐없이 확인하려면 어떻게 할까?",
+      "editorialForm": "정면에서 세 입구를 따라가는 점검 기록",
+      "related": "backpack-two-front-zipper-paths",
+      "tags": [
+        "백팩",
+        "앞포켓",
+        "가방 정리"
+      ],
+      "productId": "coupang-be3846b95efc0237",
+      "url": "https://himawari.co.kr/story/backpack-layered-front-pocket-empty-check.html",
+      "dimensionsCm": {
+        "width": 27,
+        "height": 39,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 45페이지의 8029 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-layered-front-pocket-empty-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-04/ref-8029.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-layered-front-pocket-empty-check.webp",
+          "reference": "backups/story-2026-12-04/ref-8029.jpg",
+          "role": "백팩 앞포켓을 비우기 전 책상 위에 세운 모습",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 종이 옆에 세운 No.8029 민트아이보리 백팩의 앞면",
+          "caption": "앞포켓을 확인하기 쉽게 No.8029 민트아이보리를 책상에 세운 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-8029.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.8029 Mint Ivory backpack, exterior 27 wide × 39 high × 14 deep cm. Vertically rectangular rounded ivory body, mint outer piping and main zip, a single short mint top carry loop, ivory/tan mesh padded straps. A gray sage rounded rectangular upper front zip pocket with a small original cream/mint Himawari label on lower right. Large coral lower zip pocket with rounded corners and coral left zipper pull; centered on its face is small matching-ivory independent pouch with a gray sage flap and a single mint round snap. Mint slip pockets on both edges. Faithfully copy the reference hardware count, logo, color and scale. No new straps, zippers, buttons or decorative words. Environmental horizontal product still life in a tidy small studio. Stand the entire exact color-block backpack upright, full front slightly turned and fully visible on the right half. On left two small plain blank cards and a neatly folded empty cloth on desk, clearly outside the bag; do not imply fit or prove volume. No hands or person; wider shot, neutral light pale wooden desk with morning soft daylight. All front pockets closed as in reference. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 아이보리 몸통의 민트 외곽선과 단일 손잡이, 두 어깨끈, 회색 앞 지퍼 포켓의 라벨과 산호색 포켓의 지퍼를 확인했다. 산호색 포켓 위에 아이보리 작은 포켓과 회색 덮개, 둥근 민트 여밈이 맞는다. 27 × 39 × 14 cm 비율에 맞는 세로 외형이다.",
+          "generatedSha256": "a0cbf8b9cd9aae1efdde87d129d758d085486c7f895e6a6e02f95b7d416fe842",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-layered-front-pocket-empty-check-detail.webp",
+          "reference": "backups/story-2026-12-04/ref-8029.jpg",
+          "role": "산호색 지퍼와 그 앞 작은 덮개가 함께 보이는 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.8029의 산호색 앞포켓 지퍼와 작은 회색 덮개",
+          "caption": "산호색 지퍼와 그 앞의 작은 덮개가 함께 보이는 AI 연출 사진입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-04/generated-8029-detail.png",
+          "prompt": "Make one photorealistic horizontal web editorial product photograph at 3:2 aspect ratio (1536x1024). Treat the attached REAL product photo as the exact identity reference, never replace the bag. Exact Himawari No.8029 Mint Ivory backpack, exterior 27 wide × 39 high × 14 deep cm. Vertically rectangular rounded ivory body, mint outer piping and main zip, a single short mint top carry loop, ivory/tan mesh padded straps. A gray sage rounded rectangular upper front zip pocket with a small original cream/mint Himawari label on lower right. Large coral lower zip pocket with rounded corners and coral left zipper pull; centered on its face is small matching-ivory independent pouch with a gray sage flap and a single mint round snap. Mint slip pockets on both edges. Faithfully copy the reference hardware count, logo, color and scale. No new straps, zippers, buttons or decorative words. Direct frontal close detail of middle-to-bottom front of the one exact product, camera centered on CORAL zip pocket and the layered little ivory pouch with gray sage flap and one mint snap. Include bottom edge of the gray upper zipped pouch and mint piping at side to place lower details in context. Keep both lower closures closed, pull positioned as reference. No hands, no props, accurate balanced light and stitches, neutral unobtrusive background. No graphics, overlay lettering, watermarks or extra branding.",
+          "fidelityNotes": "원본과 대조했다. 산호색 앞포켓의 윗부분을 따라가는 지퍼와 그 앞의 작은 회색 덮개를 다른 높이로 볼 수 있다. 민트 여밈 하나, 아이보리 작은 포켓, 회색 윗포켓의 로고 라벨, 옆 포켓과 민트색 외곽선을 확인했다. 어깨끈은 구도 밖이며 포켓을 연 내부는 그리지 않았다.",
+          "generatedSha256": "f7aee8f82b889008cf6d4d3b8faf5d79424f837ebc0573b0dd0a69a542dbda87",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-layered-front-pocket-empty-check-reference.webp",
+          "reference": "backups/story-2026-12-04/ref-8029.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.8029 민트아이보리 앞면의 지퍼 포켓과 작은 덮개",
+          "caption": "No.8029 민트아이보리의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-be3846b95efc0237/main-SDOd5VUWokWBvV5lBRW9vAh8bmpfEq.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2573
+    }
+  ]
+}
