@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-04-travel-2513",
+    "date": "2026-12-04",
+    "category": "travel",
+    "title": "배를 기다리는 창가",
+    "model": "2513",
+    "color": "민트",
+    "productId": "coupang-6c09e607c31fa331",
+    "scene": "민트색 파우치를 무릎에 올리고 창밖을 봐요.",
+    "alt": "AI 착용 연출. 여객선 대합실 창가에서 No.2513 민트 파우치를 무릎에 올린 모습",
+    "image": "/assets/lookbook/2026-12-04-travel-2513.webp",
+    "thumbnail": "/assets/lookbook/2026-12-04-travel-2513-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-04-city-200",
+    "date": "2026-12-04",
+    "category": "city",
+    "title": "엘리베이터 앞에서",
+    "model": "200",
+    "color": "블랙",
+    "productId": "coupang-b8f7115d45d4c5f4",
+    "scene": "검은 백팩을 양어깨에 메고 층별 안내를 살펴요.",
+    "alt": "AI 착용 연출. 엘리베이터 앞에서 No.200 블랙 백팩을 메고 안내판을 보는 모습",
+    "image": "/assets/lookbook/2026-12-04-city-200.webp",
+    "thumbnail": "/assets/lookbook/2026-12-04-city-200-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-03-everyday-124s",
     "date": "2026-12-03",
     "category": "everyday",

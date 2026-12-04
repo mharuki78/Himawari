@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-04",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-04T00:00:51.637Z",
+    "scheduledAt": "2026-12-04T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-04/deployment.json",
+  "baselineCommit": "de17393873e96f29647cc6afd4241f4740d37bb9",
+  "baselineEvidence": "backups/lookbook-2026-12-04/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-04/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-04/recent-visual-review.md",
+  "entries": [
+    {
+      "model": "2513",
+      "color": "민트",
+      "category": "travel",
+      "title": "배를 기다리는 창가",
+      "scene": "민트색 파우치를 무릎에 올리고 창밖을 봐요.",
+      "alt": "AI 착용 연출. 여객선 대합실 창가에서 No.2513 민트 파우치를 무릎에 올린 모습",
+      "composition": {
+        "approach": "창가 좌석에서 파우치와 인물을 가까이 담음",
+        "angle": "앉은 인물의 앞쪽 사선을 좌판에 가까운 높이에서 봄",
+        "framing": "머리부터 접은 무릎까지, 가방이 전경 하단을 가로로 차지",
+        "activity": "표를 들고 창밖을 보면서 무릎의 파우치 손잡이를 잡음",
+        "setting": "바다가 보이는 여객선 터미널 대합실"
+      },
+      "fidelityReview": "실제 2513 민트 원본과 대조했다. 옅은 민트의 둥근 직사각형 누빔 몸체와 어두운 테두리, 가운데 Himawari 로고, 왼쪽 가장자리의 지퍼 손잡이를 확인했다. 짧은 검은 줄 손잡이의 흰 무늬와 양끝 은색 고리, 왼쪽에서 내려오는 장식끈 두 줄과 은색 장식이 원본과 맞는다. 앞면에 별도 포켓을 더하지 않았고, 36.5 × 28 × 2 cm의 납작한 비율로 무릎 앞에 놓였다. 하단 작은 고리는 가방을 받친 무릎에 가려졌다.",
+      "id": "2026-12-04-travel-2513",
+      "date": "2026-12-04",
+      "productId": "coupang-6c09e607c31fa331",
+      "reference": "backups/lookbook-2026-12-04/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c09e607c31fa331/main-6gVCtxywyhvmUsVIGgVwZKV6MYXaHZ.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6c09e607c31fa331",
+      "dimensionsCm": [
+        36.5,
+        28,
+        2
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 11페이지의 2513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "prompt": "A single photorealistic Korean everyday fashion editorial photograph, 2:3 vertical 1024x1536. The attached product-only original defines the EXACT Himawari No.2513 mint laptop pouch, real verified exterior 36.5 cm wide, 28 cm tall, 2 cm deep. Preserve the horizontal thin rectangular soft silhouette with softly rounded corners and black piping around the entire edge, pale muted yellow-green mint quilted face with original subtle irregular curved stitch pattern, large near-black/navy centered original 'Himawari' wordmark (exact spelling and placement), original short black rope handle with small white diagonal markings, visible silver rings at both upper corners, two thin black-and-white decorative cords tied near the top left and hanging down the left face, with original tiny silver beads, the narrow closed black zipper at the edge and pull at the upper left. No extra pockets, no shoulder strap, no clip through the front, no branding or hardware changes. Show a fictional stylish Korean woman in her early fifties, short soft dark-brown hair, rich burgundy knit under a graphite wool coat, relaxed dark indigo jeans, sitting by a big window in a bright simple domestic coastal ferry terminal waiting room. Camera near seat height from front-left with her side-profile at top and knees below, candid off-center portrait. The exact pouch stands on its long lower edge on her thighs in the lower foreground, face angled naturally toward camera, with ample space around it, looking true to 36.5x28 cm against her lap. One hand is loosely holding its rope handle in its middle without obscuring the bag logo or changing the handle, the other holds a small plain pale ferry ticket at the side, no legible writing. She looks beyond the window toward soft distant seawater, not posing, natural hands and expression. Quiet cool winter daylight, lightly out of focus water and rail outside. A real candid photo, no pictorial collage, no empty fake logos or additional lettering.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-04/generated-1.png",
+      "image": "/assets/lookbook/2026-12-04-travel-2513.webp",
+      "thumbnail": "/assets/lookbook/2026-12-04-travel-2513-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "76ddd791e7aea251e2d1495057319c010c5b5424f86a3a1c2d598472d4649ebe"
+    },
+    {
+      "model": "200",
+      "color": "블랙",
+      "category": "city",
+      "title": "엘리베이터 앞에서",
+      "scene": "검은 백팩을 양어깨에 메고 층별 안내를 살펴요.",
+      "alt": "AI 착용 연출. 엘리베이터 앞에서 No.200 블랙 백팩을 메고 안내판을 보는 모습",
+      "composition": {
+        "approach": "안내판을 읽는 인물의 가까운 실내 착용 사진",
+        "angle": "인물의 뒤쪽 사선을 높은 곳에서 내려다봄",
+        "framing": "머리부터 허벅지 위까지, 백팩 전면이 중앙에 크게 보임",
+        "activity": "엘리베이터 앞에서 벽의 층별 안내를 살핌",
+        "setting": "석재 벽과 금속 문이 있는 건물 로비"
+      },
+      "fidelityReview": "실제 200 블랙 원본과 대조했다. 검은 네모 몸체와 짙은 회색 원형 Himawari 로고, 위 지퍼 손잡이 두 개, 고리에 연결된 앞판의 X자 박음질 탭, 반원형 앞포켓 덮개 가운데의 넓은 띠와 사각 고리 하나, 띠 아래 둥근 부품을 확인했다. 위 손잡이와 묶음 띠가 보이고 두 어깨끈이 재킷 위로 자연스럽게 놓였다. 28 × 39 × 15 cm 외형과 사람 대비 크기가 맞는다.",
+      "id": "2026-12-04-city-200",
+      "date": "2026-12-04",
+      "productId": "coupang-b8f7115d45d4c5f4",
+      "reference": "backups/lookbook-2026-12-04/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-b8f7115d45d4c5f4/main-8oZzWrORYaCFTOsIJLwkMdYSmEMT0Y.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-b8f7115d45d4c5f4",
+      "dimensionsCm": [
+        28,
+        39,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 51페이지의 200 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "prompt": "Create one realistic Korean street-style fashion editorial vertical 2:3 photograph (1024 × 1536). The provided real product image is the exact Himawari No.200 black model, verified external size 28 cm wide × 39 cm tall × 15 cm deep. Precisely follow the bag in the reference: vertically rectangular black textile body, softly rounded corners and side gussets, black top twin loops joined with a tiny gray-black keeper and dark charcoal squared adjuster rings and X-stitched tabs on two top-front broad strips, exactly TWO small dark gray centered zipper pulls at the upper opening, a round dark gray Himawari wordmark patch just below them, broadly curved flat black flap on the single lower front pocket with ONE broad gray-black center strap and exactly ONE rectangular slider on it with a round button at the strap end, thick black padded shoulder straps at back. Copy shape, dark tonal parts, pocket geometry, strap widths and relative hardware position. No added top front pocket, buckle pairs, graphics, clipped objects, or external text. Show a fictional Korean man around thirty with short natural wavy black hair in deep warm taupe suede jacket over muted steel-blue scarf and cream pants, paused in a downtown stone elevator lobby, looking at the wall floor-directory tiles. He wears the backpack correctly on both shoulders, all bag front details visible. High oblique camera behind his left side, looking gently down, medium-close waist-up from head to lower hip, enough of the person's silhouette to see this is worn. Bag centered and unobscured, real 39 cm height relative to jacket, face mostly in natural partial profile looking toward the directory. Elevated angle should make top handle and zipper as visible as the front pocket. Soft wash of window light across the dark fabric with easy-to-see details. Neutral modern stone wall and brushed metal elevator slightly out of focus, unmarked directory tiles without readable text. No posed gesture, clipped bag, changed face printing, or visible third-party branding.",
+      "imageKind": "generated",
+      "generatedSource": "backups/lookbook-2026-12-04/generated-2.png",
+      "image": "/assets/lookbook/2026-12-04-city-200.webp",
+      "thumbnail": "/assets/lookbook/2026-12-04-city-200-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "fidelityReviewed": true,
+      "generatedSha256": "bd32a700c637155cdb618f45642bd048f597b328683c9f6f4aaa967a4ad6d38c"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-04/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-04/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-04/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-04/accepted-images.json"
+}
