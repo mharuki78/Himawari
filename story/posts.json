@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-one-strap-slips-when-walking",
+    "title": "백팩 어깨끈이 걷는 중 한쪽만 흘러내릴 때",
+    "date": "2026-12-05",
+    "summary": "No.194L 라벤더의 양쪽 어깨끈을 보며 처음 멜 때 끈의 위치와 걷다 내려온 위치를 비교합니다. 옷과 끈, 가방 속 짐 중 무엇을 먼저 확인할지 살펴봅니다.",
+    "description": "No.194L 라벤더의 양쪽 어깨끈을 보며 처음 멜 때 끈의 위치와 걷다 내려온 위치를 비교합니다. 옷과 끈, 가방 속 짐 중 무엇을 먼저 확인할지 살펴봅니다.",
+    "tags": [
+      "백팩",
+      "어깨끈",
+      "착용 점검"
+    ],
+    "image": "../assets/story/backpack-one-strap-slips-when-walking.webp",
+    "imageAlt": "AI 착용 연출. 짙은 코트 위 양어깨에 멘 No.194L 라벤더 백팩",
+    "images": [
+      "../assets/story/backpack-one-strap-slips-when-walking.webp",
+      "../assets/story/backpack-one-strap-slips-when-walking-detail.webp",
+      "../assets/story/backpack-one-strap-slips-when-walking-reference.webp"
+    ],
+    "url": "backpack-one-strap-slips-when-walking.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "같은 가방으로 한 조건씩 바꿔 보는 착용 점검",
+    "coreQuestion": "같은 백팩에서 한쪽 어깨끈만 걸을 때 내려온다면 조절하기 전에 어떤 차이를 살펴야 할까?"
+  },
+  {
+    "id": "backpack-zipper-pulls-tap-in-motion",
+    "title": "백팩을 들고 걸을 때 지퍼 손잡이 두 개가 부딪친다면",
+    "date": "2026-12-05",
+    "summary": "No.1682 카키의 앞 지퍼에 나란히 달린 손잡이를 보며, 백팩이 흔들릴 때 나는 소리를 지퍼를 여닫는 소리와 구분합니다.",
+    "description": "No.1682 카키의 앞 지퍼에 나란히 달린 손잡이를 보며, 백팩이 흔들릴 때 나는 소리를 지퍼를 여닫는 소리와 구분합니다.",
+    "tags": [
+      "백팩",
+      "지퍼 손잡이",
+      "사용 점검"
+    ],
+    "image": "../assets/story/backpack-zipper-pulls-tap-in-motion.webp",
+    "imageAlt": "AI 연출. 앞 지퍼의 손잡이 두 개가 보이는 No.1682 카키 백팩",
+    "images": [
+      "../assets/story/backpack-zipper-pulls-tap-in-motion.webp",
+      "../assets/story/backpack-zipper-pulls-tap-in-motion-detail.webp",
+      "../assets/story/backpack-zipper-pulls-tap-in-motion-reference.webp"
+    ],
+    "url": "backpack-zipper-pulls-tap-in-motion.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "들고 옮기는 상황에서 들리는 소리를 좁혀 가는 사례",
+    "coreQuestion": "닫힌 백팩을 옮길 때 나는 소리가 앞 지퍼 손잡이 두 개의 접촉에서 나는지 어떻게 가려낼까?"
+  },
+  {
+    "id": "backpack-paper-caught-in-mesh-pocket",
+    "title": "백팩의 망 앞포켓에 종이 끝이 끼었을 때",
+    "date": "2026-12-05",
+    "summary": "No.1230 민트의 앞 지퍼와 그 아래 망을 보며, 망에 걸린 종이를 발견했을 때 어느 쪽에서 꺼내야 할지 정리합니다.",
+    "description": "No.1230 민트의 앞 지퍼와 그 아래 망을 보며, 망에 걸린 종이를 발견했을 때 어느 쪽에서 꺼내야 할지 정리합니다.",
+    "tags": [
+      "백팩",
+      "망 앞포켓",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-paper-caught-in-mesh-pocket.webp",
+    "imageAlt": "AI 연출. No.1230 민트 백팩의 나란한 검은 망 앞포켓",
+    "images": [
+      "../assets/story/backpack-paper-caught-in-mesh-pocket.webp",
+      "../assets/story/backpack-paper-caught-in-mesh-pocket-detail.webp",
+      "../assets/story/backpack-paper-caught-in-mesh-pocket-reference.webp"
+    ],
+    "url": "backpack-paper-caught-in-mesh-pocket.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "망에 걸린 자리를 먼저 찾는 응급 정리 안내",
+    "coreQuestion": "앞포켓의 망 사이에 종이 끝이 걸리면 망을 늘리지 않고 종이가 들어온 길을 어떻게 찾을까?"
+  },
+  {
     "id": "backpack-side-buckle-coat-contact",
     "title": "손에 든 백팩의 옆 버클이 코트에 닿을 때",
     "date": "2026-12-04",
