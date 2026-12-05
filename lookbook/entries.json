@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-05-everyday-0514",
+    "date": "2026-12-05",
+    "category": "everyday",
+    "title": "세탁소 창가",
+    "model": "0514",
+    "color": "화이트미니",
+    "productId": "no-0514-df5a0abb",
+    "scene": "갈색 재킷에 흰 미니 백팩을 메고 세탁소 창가에 서 있어요.",
+    "alt": "AI 착용 연출. 세탁소 창가에서 No.0514 화이트미니 백팩을 양어깨에 멘 모습",
+    "image": "/assets/lookbook/2026-12-05-everyday-0514.webp",
+    "thumbnail": "/assets/lookbook/2026-12-05-everyday-0514-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-05-city-9001",
+    "date": "2026-12-05",
+    "category": "city",
+    "title": "도서관 밖 반납함",
+    "model": "9001",
+    "color": "핑크그레이",
+    "productId": "no-9001-235b690a",
+    "scene": "분홍색 손잡이를 쥔 채 도서관 바깥 반납함에 책을 넣어요.",
+    "alt": "AI 착용 연출. 도서관 바깥에서 No.9001 핑크그레이 백팩을 한 손에 들고 책을 반납하는 모습",
+    "image": "/assets/lookbook/2026-12-05-city-9001.webp",
+    "thumbnail": "/assets/lookbook/2026-12-05-city-9001-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-04-travel-2513",
     "date": "2026-12-04",
     "category": "travel",

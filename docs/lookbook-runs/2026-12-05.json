@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-05",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-04T23:59:53.268Z",
+    "scheduledAt": "2026-12-05T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-05/deployment.json",
+  "baselineCommit": "ce4cc209daa840bda22ff371368b86c4fe63fde6",
+  "baselineEvidence": "backups/lookbook-2026-12-05/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-05/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-05/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-05-everyday-0514",
+      "date": "2026-12-05",
+      "category": "everyday",
+      "title": "세탁소 창가",
+      "model": "0514",
+      "color": "화이트미니",
+      "productId": "no-0514-df5a0abb",
+      "scene": "갈색 재킷에 흰 미니 백팩을 메고 세탁소 창가에 서 있어요.",
+      "alt": "AI 착용 연출. 세탁소 창가에서 No.0514 화이트미니 백팩을 양어깨에 멘 모습",
+      "image": "/assets/lookbook/2026-12-05-everyday-0514.webp",
+      "thumbnail": "/assets/lookbook/2026-12-05-everyday-0514-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "세탁소 창가에서 가방과 인물을 가까이 담은 실내 사진",
+        "angle": "인물 등 뒤 오른쪽 사선에서 가방 높이에 가깝게 촬영",
+        "framing": "머리에서 엉덩이까지 들어오고 가방이 화면 왼쪽 앞을 크게 차지",
+        "activity": "양어깨로 가방을 메고 고개를 살짝 들어 옆을 봄",
+        "setting": "건조기가 늘어선 세탁소 창가"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-05/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/df5a0abb-c3df-413c-8734-a4a83dd5519d/main-EUIV2UeFMSphyCugktZssCIwt1iRdu.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-0514-df5a0abb",
+      "dimensionsCm": [
+        27,
+        36,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 18페이지의 0514S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-05/generated-1.png",
+      "prompt": "Create one 1024x1536 vertical 2:3 photorealistic Korean streetwear editorial. The attached actual product-only image is the sole product reference, Himawari No.0514 WHITE MINI (manufacturer size 0514S, exterior 27 cm wide, 36 cm tall, 14 cm deep). Preserve this exact small soft gathered silhouette and pale cool-white slightly lustrous nylon, original white top carry handle, black center toggle with one very long narrow black drawcord loop extending down the center, folded horizontal white flap high on the single rectangular front pocket, short paired black zipper pull tails hanging at front-left, little black toggles at upper outer side pocket edges, the small black inverted triangular Himawari brand patch with its original white mark at LOWER RIGHT, white padded mesh-backed shoulder straps and pale webbing. Exact pocket seams and placements from the original, no added hardware, not a metallic silver recolor. Stylish fictional Korean adult woman around 30 with a short straight black bob, burnt orange fine-knit scarf laid low close to neck, dark espresso suede bomber and blue-gray denim. She is standing beside the folding ledge of a modest Korean neighborhood self-service laundromat, dryer doors and amber machine lights softly out of focus, looks slightly up toward the wall clock off-frame, natural profile and hands down in front. Wears the real small bag on both shoulders. Camera behind her right side at mid-back level, only a modest rightward angle so the entire white bag front and small depth face the camera. Tight half-body portrait with head and both shoulders through hip, bag fills much of the near frame without cutting off any pocket or logo. Broad, window-soft illumination onto the white bag so front details and original colors stay legible, a few warm evening points deeper in the shop, no legible unrelated signage. Calm moment, natural posture. Preserve exact brand patch, real strap layout, spacing, and true human scale. One single real-looking photo, no overlays or text.",
+      "fidelityReviewed": true,
+      "fidelityReview": "0514S 화이트미니 실제 원본과 결과를 직접 대조했다. 밝은 흰색 반광 소재와 둥글게 접히는 모양, 흰 손잡이, 중앙 검정 조임끈과 스토퍼, 앞 포켓의 수평 덮개와 왼쪽 검정 지퍼 끈, 양쪽 포켓 끈, 우하단 삼각형 로고 패치와 흰 스트랩을 확인했다. 양어깨에 멘 27×36×14cm 미니 가방의 비율을 확인했다.",
+      "generatedSha256": "5fce3a3f07522718a5ed459f937155cb0ceb7a219ceb33e25946a1e06f341ba5"
+    },
+    {
+      "id": "2026-12-05-city-9001",
+      "date": "2026-12-05",
+      "category": "city",
+      "title": "도서관 밖 반납함",
+      "model": "9001",
+      "color": "핑크그레이",
+      "productId": "no-9001-235b690a",
+      "scene": "분홍색 손잡이를 쥔 채 도서관 바깥 반납함에 책을 넣어요.",
+      "alt": "AI 착용 연출. 도서관 바깥에서 No.9001 핑크그레이 백팩을 한 손에 들고 책을 반납하는 모습",
+      "image": "/assets/lookbook/2026-12-05-city-9001.webp",
+      "thumbnail": "/assets/lookbook/2026-12-05-city-9001-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "돌계단과 책을 반납하는 사람의 동작을 함께 담은 야외 사진",
+        "angle": "인물 앞 왼쪽 사선에서 약간 내려다봄",
+        "framing": "인물 전신과 계단을 담고 가방은 허벅지 앞쪽에 화면 너비 약 4분의 1로 배치",
+        "activity": "가방 손잡이를 한 손으로 들고 다른 손으로 책을 반납함에 넣음",
+        "setting": "겨울 오후 석재 외벽의 도서관 바깥 반납함"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-05/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/235b690a-598f-493d-a450-c422f3741cb6/main-pJg9QJNCke763hNXj5BYwDBEOh3ALB.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-9001-235b690a",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-05/generated-2.png",
+      "prompt": "Make one editorial 2:3 vertical portrait 1024x1536, a candid realistic Korean urban fashion photo. Precisely replicate the actual attached product-only reference, Himawari No.9001 Pink Gray, exterior 28 cm wide by 40 cm tall by 17 cm deep. Original softly rectangular upright shape, dusty muted rose base/side pocket/front pocket and two rose top handles held together by the small beige keeper, two rose rectangular handle tabs each with TWO tiny brass studs, heathered muted gray-lavender upper facing between fine rose piping, one small off-white woven Himawari label centered on the upper panel in its rose rectangle surround, one long pale brass horizontal zipper with one antique beige pull at the far left across EXACTLY ONE lower front pocket, original free rose shoulder straps behind and the beige lower adjustment webbing. Visible original zips/side opening follow reference, no additional pockets, straps, patch or text. Setting: real-looking little neighborhood library's outdoor book-return slot, gray rectangular stone wall and a short set of broad exterior stone stairs, weak sunny winter light. Fictional stylish Korean adult man in his early 40s, natural black side-part hair, a dark navy long wool coat over light gray knit, ecru relaxed chinos, black leather shoes. With his right hand he slides one small warm ochre hardcover halfway into a plain metal street-facing return slot, while the other hand holds the actual bag vertically by its short top handles near his leg, front facing camera and fully visible, shoulder straps fall behind. Shoot from two steps up, from a front-left oblique direction roughly 22 degrees down, distinctly wide environmental full-length portrait including shoes and negative space of the shallow stone steps, bag about a quarter to a third of the image width, enough resolution to see its distinct pink-gray panels and zipper. Real bag height 40 cm relative to hand, leg and step. Natural hands, light touches, no other people, no legible library sign. Bag does not touch steps; no posture tricks; avoid fisheye. Composition and wardrobe restrained, never change trademark or colors.",
+      "fidelityReviewed": true,
+      "fidelityReview": "9001 핑크그레이 실제 원본과 결과에서 각진 몸통, 핑크와 회보라 상단의 경계, 가운데 사각 Himawari 라벨과 손잡이 탭의 리벳, 전면 가로 지퍼와 왼쪽 베이지 당김끈, 오른쪽 옆 포켓, 뒤로 내려가는 어깨끈과 베이지 끝을 직접 확인했다. 40cm 높이 가방의 손과 허벅지 대비 비율을 확인했다.",
+      "generatedSha256": "136ebb030bf80c881a7a7f3738f8d44b6c556e5cd0f215f71af40ff8687f95c9"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-05/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-05/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-05/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-05/accepted-images.json"
+}
