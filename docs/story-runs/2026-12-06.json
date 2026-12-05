@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-06",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-05T23:01:14.140Z",
+    "scheduledAt": "2026-12-06T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-06T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "1d648a4de68f018893b65b0ac405d82a5d321414",
+  "publicationBaselineEvidence": "backups/story-2026-12-06/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-06.deployment.json",
+  "posts": [
+    {
+      "model": "No.124",
+      "color": "오렌지",
+      "id": "backpack-front-pocket-zipper-span",
+      "title": "백팩 앞포켓 지퍼의 길이만 보면 놓치는 것",
+      "summary": "No.124 오렌지의 앞포켓을 살펴봅니다. 정면에서 보이는 지퍼 길이와 단단한 물건이 지나가는 입구를 어떻게 구분할지 질문별로 짚습니다.",
+      "coreQuestion": "백팩 앞포켓에 단단하고 납작한 물건을 넣기 전에 지퍼의 보이는 길이, 실제 열리는 구간, 입구의 벌어짐을 어떻게 구분할까?",
+      "editorialForm": "지퍼 사진에 관해 자주 생기는 질문에 차례로 답하는 해설",
+      "related": "backpack-side-pocket-opening-measurement",
+      "tags": [
+        "백팩",
+        "앞포켓",
+        "지퍼 입구"
+      ],
+      "productId": "coupang-9e8b28e0fab8e07a",
+      "url": "https://himawari.co.kr/story/backpack-front-pocket-zipper-span.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-front-pocket-zipper-span.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-06/ref-124.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-pocket-zipper-span.webp",
+          "reference": "backups/story-2026-12-06/ref-124.jpg",
+          "role": "앞포켓과 비교할 물건을 한 화면에 담은 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 낮은 작업대에 세운 No.124 오렌지 백팩과 앞포켓 밖에 놓인 납작한 케이스",
+          "caption": "백팩 앞포켓과 납작한 케이스를 한 화면에 놓은 AI 연출입니다. 사진만으로 케이스가 들어가는지는 확인할 수 없습니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-124.png",
+          "prompt": "The reference is the exact real Himawari No.124 ORANGE backpack, verified exterior W28 H40 D17 cm. Match vivid burnt orange face, orange twin arched handles joined by a narrow black snap keeper, two black rivets per square orange stitched tab, clean small centered black rectangular patch with white Himawari wordmark, paired black padded straps and hanging pulls at upper sides, canonical broad orange front pocket with orange slim covered ridge and exactly one black horizontal closed zipper below the ridge, zipper pull at far left, muted brown thin bottom strip and orange open side pocket. Keep exact fabric, scale, structure, logo spelling and placement; do not add/remove pockets or change dimensions. Horizontal 3:2 1536×1024 Korean product editorial, bag upright in a bright studio on warm worn wood counter. Modest 15-degree oblique frontal angle at counter height, frame right at bag, left with one small unbranded closed hard navy glasses case flat on the table in front left, separated by air. Full bag and the entire horizontal front zipper visible. Diffuse morning daylight, matte beige wall rather than set dressing. No ruler, no hand, no interior, no claim of fit. Natural texture and physically credible proportions. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 No.124 오렌지와 비교해 주황색 본체와 두 손잡이, 검정 묶음 밴드와 탭당 단추 두 개, 가운데 검정 Himawari 라벨, 검정 어깨끈, 주황색 앞 덮개와 검정 가로 지퍼, 왼쪽 당김끈·갈색 하단을 확인했다. 28×40×17cm 외부 비율과 안경집의 독립 배치를 검토했다.",
+          "generatedSha256": "a1c2240b1ad946e3764a18340fea1ed04a050557a44f0cc5310f21d23e12c726",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-zipper-span-detail.webp",
+          "reference": "backups/story-2026-12-06/ref-124.jpg",
+          "role": "가로 지퍼 양 끝과 덮개를 비교하는 근접 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.124 오렌지 앞포켓의 검정 가로 지퍼와 양옆 봉제선",
+          "caption": "가로 지퍼가 양옆 봉제선 앞에서 끝나는 자리를 가까이 담은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-124-detail.png",
+          "prompt": "The reference is the exact real Himawari No.124 ORANGE backpack, verified exterior W28 H40 D17 cm. Match vivid burnt orange face, orange twin arched handles joined by a narrow black snap keeper, two black rivets per square orange stitched tab, clean small centered black rectangular patch with white Himawari wordmark, paired black padded straps and hanging pulls at upper sides, canonical broad orange front pocket with orange slim covered ridge and exactly one black horizontal closed zipper below the ridge, zipper pull at far left, muted brown thin bottom strip and orange open side pocket. Keep exact fabric, scale, structure, logo spelling and placement; do not add/remove pockets or change dimensions. Landscape 3:2 1536×1024. Macro editorial study of the entire horizontal single black closed zipper at bottom/front pocket and BOTH ends of the track shown at the same time, left black pull sharply defined, raised orange cover above the zip and orange lower pocket panel below. Level front view with turned a few degrees, neutral gray backdrop and broad natural sidelight. Crop out top handles and upper label rather than invent more details, see curved pocket corners and narrow brown strip at very bottom if in frame. It must be an independent close shot, not a crop of an existing scene. No extra stitch borders, no hands, no lettering outside product. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 원본의 앞포켓과 비교해 주황색 덮개, 아래를 가로지르는 검정 지퍼 한 줄, 왼쪽 손잡이, 양옆 포켓과 봉제 위치, 갈색 밑단을 확인했다. 로고와 어깨끈은 이 근접 구도 밖에 있다.",
+          "generatedSha256": "b393bd6ea8b4745368b8922a474effb4f6473f826ace5524bbe91e617f24d907",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-zipper-span-reference.webp",
+          "reference": "backups/story-2026-12-06/ref-124.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.124 오렌지 백팩",
+          "caption": "No.124의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9e8b28e0fab8e07a/main-wpAadi227TDPkjv9fuXx8jOOQVqiSn.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2730
+    },
+    {
+      "model": "No.1084H",
+      "color": "그레이",
+      "id": "backpack-strap-pressed-against-chair-back",
+      "title": "앉은 채 백팩을 벗다가 어깨끈이 등받이에 눌릴 때",
+      "summary": "No.1084H 그레이의 넓은 어깨 패드와 좁은 조절띠를 살펴보고, 몸과 등받이 사이에 눌린 끈을 발견했을 때 가방을 옮기는 순서를 따라갑니다.",
+      "coreQuestion": "의자에 앉아 백팩을 벗다가 어깨끈이 등받이에 눌리면, 무엇을 움직여 눌림을 풀고 끈이 지나갈 자리를 만들까?",
+      "editorialForm": "앉기 전부터 다시 메기까지 이어지는 한 사람의 가상 사용 장면",
+      "related": "cafe-backpack-placement-guide",
+      "tags": [
+        "백팩",
+        "어깨끈",
+        "착용과 탈착"
+      ],
+      "productId": "no-1084h-a79f01fe",
+      "url": "https://himawari.co.kr/story/backpack-strap-pressed-against-chair-back.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-strap-pressed-against-chair-back.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-06/ref-1084H.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-strap-pressed-against-chair-back.webp",
+          "reference": "backups/story-2026-12-06/ref-1084H.jpg",
+          "role": "의자에 앉기 전 백팩을 멘 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 착용 연출. 나무 의자 곁에 선 사람이 No.1084H 그레이 백팩을 양어깨에 멘 모습",
+          "caption": "의자 곁에서 그레이 백팩을 양어깨에 멘 AI 연출입니다. 백팩과 등받이 사이에 남은 자리를 함께 볼 수 있습니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-1084H.png",
+          "prompt": "Exact actual Himawari No.1084H grey backpack, 28.5 × 39 × 12 cm external. Thin tall softly rectangular heather grey cloth body with distinct black edging and broad bottom band, dark twin arched handles joined by a small dark keeper; simple rectangular black handle tabs, round black label between tabs with light brushstroke patch and dark Himawari lettering. One low large rectangular grey front pocket with grey raised horizontal cover and a short narrow black left zipper pull with small silver dot; original grey padded shoulder straps and black lower webbing. Preserve original piping, exact circle logo, narrow depth, exact silhouette and seams. No extra buckles, no chest strap, no pockets invented. Keep photo true to reference. Horizontal 3:2 1536×1024 lifestyle fashion portrait. Stylish fictional Korean adult in their early 30s with short black textured hair, moss green knit over an ivory shirt and dark charcoal trousers, standing next to an ordinary curved wooden chair in a quiet simple small cafe by window. Bag on both shoulders, camera behind right at adult chest level, shoulders to upper legs with person turned just enough to show a clean natural profile; head to hips and the chair back to their left, bag's entire original front and both handles unobscured. Not sitting yet; back not touching chair. Camera and background simple, chair readable, warm day indoors. Friendly natural pose and accurate bag scale. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 No.1084H 그레이와 대조해 회색 직물, 얇은 검정 테두리, 넓은 검정 밑단, 둥근 원래 로고와 검정 손잡이, 회색 직사각형 앞포켓과 왼쪽 검정 당김끈을 확인했다. 양어깨 패드의 높이와 28.5×39×12cm 외부 비율에 맞는 인물 대비 크기를 검토했다.",
+          "generatedSha256": "e51a1b35bc90754427160f46cf0bfe7ace9fff083a234fe2609578f5e457d3fa",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-strap-pressed-against-chair-back-detail.webp",
+          "reference": "backups/story-2026-12-06/ref-1084H.jpg",
+          "role": "어깨 패드와 아래쪽 조절띠가 이어지는 자리",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1084H 그레이의 어깨 패드와 이어지는 검정 조절띠",
+          "caption": "회색 어깨 패드가 좁은 검정 조절띠로 이어지는 자리를 보여 주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-1084H-detail.png",
+          "prompt": "Exact actual Himawari No.1084H grey backpack, 28.5 × 39 × 12 cm external. Thin tall softly rectangular heather grey cloth body with distinct black edging and broad bottom band, dark twin arched handles joined by a small dark keeper; simple rectangular black handle tabs, round black label between tabs with light brushstroke patch and dark Himawari lettering. One low large rectangular grey front pocket with grey raised horizontal cover and a short narrow black left zipper pull with small silver dot; original grey padded shoulder straps and black lower webbing. Preserve original piping, exact circle logo, narrow depth, exact silhouette and seams. No extra buckles, no chest strap, no pockets invented. Keep photo true to reference. Horizontal 3:2 1536x1024. Bag alone, upright on a light matte studio bench. Camera low and 25 degrees oblique toward its left front, natural gray window light. Padded gray strap extending outward BEHIND the correct sides, black adjustment webbing flat beside it on tabletop with real narrow black slide, easily readable, and visible portion of the familiar front (black-edged grey body, lower outer front pocket, round label if within frame). Shoot closer than full height at lower torso height, with emphasis on natural construction versus a wide person scene. No hand, no seam or buckle additions. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 제품에서 검정 테두리·원형 Himawari 로고·손잡이·회색 덮개 위치를 대조했다. 양 옆으로 뻗은 어깨 패드와 검정 아래 조절띠, 낮게 펼쳐진 끈의 폭과 연결 위치를 확인했다. 검정 밑단의 폭과 얕은 옆 폭을 검토했다.",
+          "generatedSha256": "77950fb8b46bbbccb406916ff7a8f21b70c67b639fa59a691a15082317fff001",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-strap-pressed-against-chair-back-reference.webp",
+          "reference": "backups/story-2026-12-06/ref-1084H.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.1084H 그레이 백팩",
+          "caption": "No.1084H의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/a79f01fe-083e-4e0c-97ab-89093bed8af3/main-Hlg4iDnhcTR3LX6nUe7EPsaAxDwy93.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2630
+    },
+    {
+      "model": "No.1223",
+      "color": "베이지",
+      "id": "backpack-drying-front-pocket-zipper-ends",
+      "title": "비 맞은 백팩 앞포켓, 지퍼 끝까지 말랐는지 살피기",
+      "summary": "No.1223 베이지의 앞포켓에 보이는 가로 지퍼와 둘레 지퍼를 따로 봅니다. 빗물을 닦은 뒤 어떤 길부터 살피면 다시 짐을 넣을 때 판단하기 쉬운지 정리합니다.",
+      "coreQuestion": "백팩 앞판이 말라 보일 때 서로 다른 앞 지퍼의 끝과 맞닿는 천에 남은 습기를 어떤 순서로 확인할까?",
+      "editorialForm": "젖은 부위와 다시 짐을 넣을 때의 판단을 따로 적는 관리 기록",
+      "related": "rainy-day-backpack-care",
+      "tags": [
+        "백팩",
+        "앞포켓 지퍼",
+        "빗물 관리"
+      ],
+      "productId": "no-1223-fc798f71",
+      "url": "https://himawari.co.kr/story/backpack-drying-front-pocket-zipper-ends.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-drying-front-pocket-zipper-ends.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-06/ref-1223.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-drying-front-pocket-zipper-ends.webp",
+          "reference": "backups/story-2026-12-06/ref-1223.jpg",
+          "role": "서로 다른 앞 지퍼를 한눈에 보는 정면 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 마른 작업대 위 No.1223 베이지의 앞포켓에 보이는 가로 지퍼와 둘레 지퍼",
+          "caption": "가로 지퍼와 앞포켓 둘레의 지퍼를 함께 볼 수 있게 놓은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-1223.png",
+          "prompt": "Exact Himawari No.1223 light warm beige bag, 29 cm W × 40 cm H × 14 cm D outside, original product photo governs. Tall soft rectangle with black narrow top loop, beige draping fabric above the front compartment, black main zipper along top/upper sides, higher horizontal black zip on the beige rectangular front pocket with a single narrow black pull resting at LEFT, thick rounded black inverted-U zip around that whole front panel, with two original thin hanging pulls at BOTTOM LEFT. Small real black Himawari wordmark label centered below horizontal zip, beige side pocket on right and thin black hardware at left. Do not merge the two front zipper paths or add graphics, straps or closures. Both zippers may remain completely closed. Maintain the exact model's original colors, shape, hardware positions and proportions. Horizontal 3:2 1536x1024 independent editorial photo. Bag standing on a pale oak shelf by textured rain-season window with grey daylight; product itself is dry and pristine, no water droplets or damage. Full front silhouette with both tracks visible, cast low shadow and wall behind. Slight 10-degree three-quarter view showing narrow depth and side sleeve on right. A folded smooth white cloth off to one side, not covering bag and no cleaning underway. Keep bag full front and label visible, no false wet effects, no added pockets or hardware. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 No.1223 베이지와 대조해 29×40×14cm 외부 프로필, 베이지 주름, 검정 윗손잡이와 지퍼, 높이가 다른 전면의 짧은 가로 지퍼와 둥근 둘레 지퍼, 검정 중앙 로고·왼쪽 아래 두 가닥·오른쪽 옆주머니를 확인했다. 가방에는 물기 효과를 넣지 않았다.",
+          "generatedSha256": "e8019b72926405c8c4dadf5243662d7fd9ce6e236ac0a30801968cfd44711d03",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-drying-front-pocket-zipper-ends-detail.webp",
+          "reference": "backups/story-2026-12-06/ref-1223.jpg",
+          "role": "가로 지퍼 끝과 둘레 지퍼 아래쪽을 비교하는 근접 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1223 베이지 앞포켓의 짧은 가로 지퍼와 가장자리를 도는 검정 지퍼",
+          "caption": "앞포켓에 놓인 두 지퍼의 길과 왼쪽 아래 손잡이 위치를 가까이 찍은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-06/generated-1223-detail.png",
+          "prompt": "Exact Himawari No.1223 light warm beige bag, 29 cm W × 40 cm H × 14 cm D outside, original product photo governs. Tall soft rectangle with black narrow top loop, beige draping fabric above the front compartment, black main zipper along top/upper sides, higher horizontal black zip on the beige rectangular front pocket with a single narrow black pull resting at LEFT, thick rounded black inverted-U zip around that whole front panel, with two original thin hanging pulls at BOTTOM LEFT. Small real black Himawari wordmark label centered below horizontal zip, beige side pocket on right and thin black hardware at left. Do not merge the two front zipper paths or add graphics, straps or closures. Both zippers may remain completely closed. Maintain the exact model's original colors, shape, hardware positions and proportions. Horizontal 3:2 1536×1024 close observational photo at nearly front-right and slightly down. Crop ONLY the entire distinctive frontal beige pocket area from just above inverted-U zip at top down to the original two black tabs at lower left; show upper short horizontal zip left pull, right end stitched into fabric, black Himawari label still below, curved U track down left and right. Warm pale beige, soft neutral studio light. One independent close photo, product dry, no effects, no diagrams, no physical change to its seams or materials. Do not add another zipper to the front. Generate ONE continuous photorealistic still with no collage, captions or graphic annotations.",
+          "fidelityNotes": "실제 제품 사진의 베이지 앞판과 검정 사각 라벨, 가로 지퍼의 왼쪽 당김끈·오른쪽 끝, 모서리를 돌아 내려가는 둘레 지퍼와 아래 두 당김끈을 각각 비교했다. 위 손잡이와 어깨끈은 의도적으로 화면 밖에 두었다.",
+          "generatedSha256": "fccd8c636edfc47f7724dcce541c61bcf9295b04cc1c084a2f5dcacab13e3202",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-drying-front-pocket-zipper-ends-reference.webp",
+          "reference": "backups/story-2026-12-06/ref-1223.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.1223 베이지 백팩",
+          "caption": "No.1223의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2734
+    }
+  ]
+}

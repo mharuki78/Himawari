@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-front-pocket-zipper-span",
+    "title": "백팩 앞포켓 지퍼의 길이만 보면 놓치는 것",
+    "date": "2026-12-06",
+    "summary": "No.124 오렌지의 앞포켓을 살펴봅니다. 정면에서 보이는 지퍼 길이와 단단한 물건이 지나가는 입구를 어떻게 구분할지 질문별로 짚습니다.",
+    "description": "No.124 오렌지의 앞포켓을 살펴봅니다. 정면에서 보이는 지퍼 길이와 단단한 물건이 지나가는 입구를 어떻게 구분할지 질문별로 짚습니다.",
+    "tags": [
+      "백팩",
+      "앞포켓",
+      "지퍼 입구"
+    ],
+    "image": "../assets/story/backpack-front-pocket-zipper-span.webp",
+    "imageAlt": "AI 연출. 낮은 작업대에 세운 No.124 오렌지 백팩과 앞포켓 밖에 놓인 납작한 케이스",
+    "images": [
+      "../assets/story/backpack-front-pocket-zipper-span.webp",
+      "../assets/story/backpack-front-pocket-zipper-span-detail.webp",
+      "../assets/story/backpack-front-pocket-zipper-span-reference.webp"
+    ],
+    "url": "backpack-front-pocket-zipper-span.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "지퍼 사진에 관해 자주 생기는 질문에 차례로 답하는 해설",
+    "coreQuestion": "백팩 앞포켓에 단단하고 납작한 물건을 넣기 전에 지퍼의 보이는 길이, 실제 열리는 구간, 입구의 벌어짐을 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-strap-pressed-against-chair-back",
+    "title": "앉은 채 백팩을 벗다가 어깨끈이 등받이에 눌릴 때",
+    "date": "2026-12-06",
+    "summary": "No.1084H 그레이의 넓은 어깨 패드와 좁은 조절띠를 살펴보고, 몸과 등받이 사이에 눌린 끈을 발견했을 때 가방을 옮기는 순서를 따라갑니다.",
+    "description": "No.1084H 그레이의 넓은 어깨 패드와 좁은 조절띠를 살펴보고, 몸과 등받이 사이에 눌린 끈을 발견했을 때 가방을 옮기는 순서를 따라갑니다.",
+    "tags": [
+      "백팩",
+      "어깨끈",
+      "착용과 탈착"
+    ],
+    "image": "../assets/story/backpack-strap-pressed-against-chair-back.webp",
+    "imageAlt": "AI 착용 연출. 나무 의자 곁에 선 사람이 No.1084H 그레이 백팩을 양어깨에 멘 모습",
+    "images": [
+      "../assets/story/backpack-strap-pressed-against-chair-back.webp",
+      "../assets/story/backpack-strap-pressed-against-chair-back-detail.webp",
+      "../assets/story/backpack-strap-pressed-against-chair-back-reference.webp"
+    ],
+    "url": "backpack-strap-pressed-against-chair-back.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "앉기 전부터 다시 메기까지 이어지는 한 사람의 가상 사용 장면",
+    "coreQuestion": "의자에 앉아 백팩을 벗다가 어깨끈이 등받이에 눌리면, 무엇을 움직여 눌림을 풀고 끈이 지나갈 자리를 만들까?"
+  },
+  {
+    "id": "backpack-drying-front-pocket-zipper-ends",
+    "title": "비 맞은 백팩 앞포켓, 지퍼 끝까지 말랐는지 살피기",
+    "date": "2026-12-06",
+    "summary": "No.1223 베이지의 앞포켓에 보이는 가로 지퍼와 둘레 지퍼를 따로 봅니다. 빗물을 닦은 뒤 어떤 길부터 살피면 다시 짐을 넣을 때 판단하기 쉬운지 정리합니다.",
+    "description": "No.1223 베이지의 앞포켓에 보이는 가로 지퍼와 둘레 지퍼를 따로 봅니다. 빗물을 닦은 뒤 어떤 길부터 살피면 다시 짐을 넣을 때 판단하기 쉬운지 정리합니다.",
+    "tags": [
+      "백팩",
+      "앞포켓 지퍼",
+      "빗물 관리"
+    ],
+    "image": "../assets/story/backpack-drying-front-pocket-zipper-ends.webp",
+    "imageAlt": "AI 연출. 마른 작업대 위 No.1223 베이지의 앞포켓에 보이는 가로 지퍼와 둘레 지퍼",
+    "images": [
+      "../assets/story/backpack-drying-front-pocket-zipper-ends.webp",
+      "../assets/story/backpack-drying-front-pocket-zipper-ends-detail.webp",
+      "../assets/story/backpack-drying-front-pocket-zipper-ends-reference.webp"
+    ],
+    "url": "backpack-drying-front-pocket-zipper-ends.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "젖은 부위와 다시 짐을 넣을 때의 판단을 따로 적는 관리 기록",
+    "coreQuestion": "백팩 앞판이 말라 보일 때 서로 다른 앞 지퍼의 끝과 맞닿는 천에 남은 습기를 어떤 순서로 확인할까?"
+  },
+  {
     "id": "backpack-one-strap-slips-when-walking",
     "title": "백팩 어깨끈이 걷는 중 한쪽만 흘러내릴 때",
     "date": "2026-12-05",
