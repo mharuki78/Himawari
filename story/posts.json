@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-side-bottle-before-laying-flat",
+    "title": "물병을 옆주머니에 넣은 백팩을 눕힐 때",
+    "date": "2026-12-07",
+    "summary": "No.9291 스카이블루의 망 옆주머니를 살펴보며, 책상 위에서 본체를 열기 전에 물병과 가방을 어떤 순서로 옮길지 비교합니다.",
+    "description": "No.9291 스카이블루의 망 옆주머니를 살펴보며, 책상 위에서 본체를 열기 전에 물병과 가방을 어떤 순서로 옮길지 비교합니다.",
+    "tags": [
+      "백팩",
+      "옆주머니",
+      "물병"
+    ],
+    "image": "../assets/story/backpack-side-bottle-before-laying-flat.webp",
+    "imageAlt": "AI 연출. 작업대에 세운 No.9291 스카이블루 백팩과 옆쪽에 따로 둔 뚜껑 있는 물병",
+    "images": [
+      "../assets/story/backpack-side-bottle-before-laying-flat.webp",
+      "../assets/story/backpack-side-bottle-before-laying-flat-detail.webp",
+      "../assets/story/backpack-side-bottle-before-laying-flat-reference.webp"
+    ],
+    "url": "backpack-side-bottle-before-laying-flat.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "같은 가방을 세웠을 때와 눕힐 때를 비교하는 사용 해설",
+    "coreQuestion": "물병이 꽂힌 백팩을 세운 상태에서 눕힐 때, 병을 빼야 하는지 어떤 접촉과 움직임을 보고 판단할까?"
+  },
+  {
+    "id": "backpack-round-pouch-over-front-pocket-access",
+    "title": "백팩의 둥근 파우치 아래로 손이 지나갈 때",
+    "date": "2026-12-07",
+    "summary": "No.0422 네이비에서 둥근 파우치와 아래 앞주머니의 손잡이를 찾아봅니다. 파우치가 흔들리는 날 앞주머니를 여는 순서를 짚습니다.",
+    "description": "No.0422 네이비에서 둥근 파우치와 아래 앞주머니의 손잡이를 찾아봅니다. 파우치가 흔들리는 날 앞주머니를 여는 순서를 짚습니다.",
+    "tags": [
+      "백팩",
+      "둥근 파우치",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-round-pouch-over-front-pocket-access.webp",
+    "imageAlt": "AI 연출. 진열대 옆에서 No.0422 네이비 백팩의 짧은 손잡이를 잡은 모습",
+    "images": [
+      "../assets/story/backpack-round-pouch-over-front-pocket-access.webp",
+      "../assets/story/backpack-round-pouch-over-front-pocket-access-detail.webp",
+      "../assets/story/backpack-round-pouch-over-front-pocket-access-reference.webp"
+    ],
+    "url": "backpack-round-pouch-over-front-pocket-access.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "계산대 옆에서 소지품을 꺼내는 동작을 따라가는 가상 사용 장면",
+    "coreQuestion": "백팩에 달린 둥근 파우치를 그대로 두고 아래 앞주머니를 열 때, 어느 부분을 받치면 손이 지퍼까지 편하게 닿을까?"
+  },
+  {
+    "id": "backpack-lint-or-fabric-pilling",
+    "title": "검은 백팩 밑단의 하얀 보풀, 어디서 왔을까",
+    "date": "2026-12-07",
+    "summary": "No.0513 그레이의 어두운 밑단과 봉제선 가까이를 보며, 옷에서 옮겨 붙은 솜털과 가방 천에 붙어 있는 보풀을 가려봅니다.",
+    "description": "No.0513 그레이의 어두운 밑단과 봉제선 가까이를 보며, 옷에서 옮겨 붙은 솜털과 가방 천에 붙어 있는 보풀을 가려봅니다.",
+    "tags": [
+      "백팩",
+      "보풀",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-lint-or-fabric-pilling.webp",
+    "imageAlt": "AI 연출. 니트 소매 옆에 세운 No.0513 그레이 백팩의 검정 밑단과 회색 몸통",
+    "images": [
+      "../assets/story/backpack-lint-or-fabric-pilling.webp",
+      "../assets/story/backpack-lint-or-fabric-pilling-detail.webp",
+      "../assets/story/backpack-lint-or-fabric-pilling-reference.webp"
+    ],
+    "url": "backpack-lint-or-fabric-pilling.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "표면과 봉제선을 나눠 관찰하는 관리 문답",
+    "coreQuestion": "어두운 백팩 밑단에 옅은 섬유가 보이면, 떼어낼 수 있는 솜털과 원단에서 올라온 올을 어떻게 구분할까?"
+  },
+  {
     "id": "backpack-front-pocket-zipper-span",
     "title": "백팩 앞포켓 지퍼의 길이만 보면 놓치는 것",
     "date": "2026-12-06",

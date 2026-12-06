@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-07",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-06T23:01:51.730Z",
+    "scheduledAt": "2026-12-07T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-07T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "c4864ec96efd8bb426bc3ba83e30524fe7757122",
+  "publicationBaselineEvidence": "backups/story-2026-12-07/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-07.deployment.json",
+  "posts": [
+    {
+      "model": "No.9291",
+      "color": "스카이블루",
+      "id": "backpack-side-bottle-before-laying-flat",
+      "title": "물병을 옆주머니에 넣은 백팩을 눕힐 때",
+      "summary": "No.9291 스카이블루의 망 옆주머니를 살펴보며, 책상 위에서 본체를 열기 전에 물병과 가방을 어떤 순서로 옮길지 비교합니다.",
+      "coreQuestion": "물병이 꽂힌 백팩을 세운 상태에서 눕힐 때, 병을 빼야 하는지 어떤 접촉과 움직임을 보고 판단할까?",
+      "editorialForm": "같은 가방을 세웠을 때와 눕힐 때를 비교하는 사용 해설",
+      "related": "backpack-bottle-pocket-guide",
+      "tags": [
+        "백팩",
+        "옆주머니",
+        "물병"
+      ],
+      "productId": "coupang-6df96140584b67f7",
+      "url": "https://himawari.co.kr/story/backpack-side-bottle-before-laying-flat.html",
+      "dimensionsCm": {
+        "width": 31,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-side-bottle-before-laying-flat.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-07/ref-9291.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-bottle-before-laying-flat.webp",
+          "reference": "backups/story-2026-12-07/ref-9291.jpg",
+          "role": "눕히기 전 물병과 옆주머니 위치를 비교하는 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 작업대에 세운 No.9291 스카이블루 백팩과 옆쪽에 따로 둔 뚜껑 있는 물병",
+          "caption": "책상 위에 백팩을 세우고 물병을 옆에 둔 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-9291.png",
+          "prompt": "Exact real Himawari No.9291 Sky Blue reference, actual exterior 31×45×15 cm. Muted pale gray-blue soft long rounded backpack. Original short padded top handle, rounded main zip and pale contour piping, pale rectangular top Himawari patch, pale sky-blue horizontal zip and left pull above original light grey-blue mesh front with white Himawari print, original small matching flap pouch hanging at RIGHT from its short silver clip/loop, narrow side buckle and mesh sleeve on each side. Lower separate rounded front section with exactly one sky-blue horizontal zipper pull at left and original pale X-bungee loops across the lower central strip. Keep exact white brand marks, hardware positions, zipper paths, openings, colors, fabric and exterior proportions. 3:2 landscape. Exact whole bag upright at center-left of an ordinary pale wooden utility desk, mild 20 degree camera from right-front with side mesh sleeve and its buckle visible. A plain cream-capped cylindrical unbranded bottle (empty, no water visible) stands independently on the desk to the right separated by clear air, never inside the sleeve. Soft daylight from an unseen window, winter morning white wall, no people, product scale credible with a small ordinary bottle. Entire product visible including shape and handles, quiet article photo. Output a single 1536×1024 realistic still, not a collage.",
+          "fidelityNotes": "실제 No.9291의 스카이블루 회색빛 겉감, 둥근 검정 지퍼 둘레의 밝은 테두리, 작은 상단 라벨과 앞 망의 흰 글자, 오른쪽 파우치·양옆 띠, 아래 포켓의 X 끈을 확인했다. 원본 31×45×15cm에 맞는 세로 비율을 대조했다. 병이 포켓에 들어가지 않은 점을 확인했다.",
+          "generatedSha256": "0f98508d49ecea3bf5b3730641dae59aa58e4cb285cbf9dee4ef11b3091af6bc",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-bottle-before-laying-flat-detail.webp",
+          "reference": "backups/story-2026-12-07/ref-9291.jpg",
+          "role": "망 옆주머니와 위쪽 버클의 위치를 보는 근접 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9291 스카이블루 백팩 옆면의 망 주머니와 바로 위 버클",
+          "caption": "가방 옆의 망 주머니 입구와 그 위 버클을 가까이 찍은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-9291-detail.png",
+          "prompt": "Exact real Himawari No.9291 Sky Blue reference, actual exterior 31×45×15 cm. Muted pale gray-blue soft long rounded backpack. Original short padded top handle, rounded main zip and pale contour piping, pale rectangular top Himawari patch, pale sky-blue horizontal zip and left pull above original light grey-blue mesh front with white Himawari print, original small matching flap pouch hanging at RIGHT from its short silver clip/loop, narrow side buckle and mesh sleeve on each side. Lower separate rounded front section with exactly one sky-blue horizontal zipper pull at left and original pale X-bungee loops across the lower central strip. Keep exact white brand marks, hardware positions, zipper paths, openings, colors, fabric and exterior proportions. 3:2 landscape independent new close observational picture on dark matte table. Side-front oblique close view on RIGHT mesh side pocket and above its original matching buckle and part of original front removable-looking flap pouch to left in frame, with mesh opening empty and unobstructed. Show exact front mesh trim visible along left edge and accurate bag depth 15cm. Crop out top logo if needed, do not add an extra hanging bottle, straps, reflective mark or pocket. Plain neutral studio light, no illustration. Output a single 1536×1024 realistic still, not a collage.",
+          "fidelityNotes": "9291의 오른쪽 망 주머니와 입구 가장자리, 위쪽 띠와 버클, 앞면에 남아 있는 걸이와 스카이블루 파우치, 아래 가로 지퍼와 끈의 위치를 원본과 대조했다. 제품 일부의 근접 구도여서 상단 손잡이와 라벨은 화면 밖에 있다.",
+          "generatedSha256": "decc04356c59c766e50edd9964efcc55daef759d857e56c22bdc7ff8530f759f",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-bottle-before-laying-flat-reference.webp",
+          "reference": "backups/story-2026-12-07/ref-9291.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.9291 스카이블루 백팩",
+          "caption": "No.9291의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2824
+    },
+    {
+      "model": "No.0422",
+      "color": "네이비",
+      "id": "backpack-round-pouch-over-front-pocket-access",
+      "title": "백팩의 둥근 파우치 아래로 손이 지나갈 때",
+      "summary": "No.0422 네이비에서 둥근 파우치와 아래 앞주머니의 손잡이를 찾아봅니다. 파우치가 흔들리는 날 앞주머니를 여는 순서를 짚습니다.",
+      "coreQuestion": "백팩에 달린 둥근 파우치를 그대로 두고 아래 앞주머니를 열 때, 어느 부분을 받치면 손이 지퍼까지 편하게 닿을까?",
+      "editorialForm": "계산대 옆에서 소지품을 꺼내는 동작을 따라가는 가상 사용 장면",
+      "related": "backpack-front-character-opening",
+      "tags": [
+        "백팩",
+        "둥근 파우치",
+        "앞주머니"
+      ],
+      "productId": "coupang-6c20958952091694",
+      "url": "https://himawari.co.kr/story/backpack-round-pouch-over-front-pocket-access.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 40,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 54페이지의 0422 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-round-pouch-over-front-pocket-access.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-07/ref-0422.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-round-pouch-over-front-pocket-access.webp",
+          "reference": "backups/story-2026-12-07/ref-0422.jpg",
+          "role": "가방을 손에 들어 앞주머니의 위치를 살피는 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 진열대 옆에서 No.0422 네이비 백팩의 짧은 손잡이를 잡은 모습",
+          "caption": "가방을 세워 손잡이를 잡고 파우치 아래쪽의 앞주머니를 살피는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-0422.png",
+          "prompt": "Exact real Himawari No.0422 NAVY backpack verified external 30×40×15 cm, product-only photo is the source. Tall rounded textured navy front and navy shoulder straps, short black top loop, original black U zipper with two tiny dark pulls at top center, two distinct black vertical webbings with original dark D rings on upper front. Original single ROUND navy pouch clipped to LEFT front ring, subdued original gold 'Himawari' mark and small original subline. Single original scalloped dark navy smile charm clipped to RIGHT ring, exact white cartoon eyes and smile. Keep single large lower front pouch with subtle navy horizontal flap and its dark pull at left. What appears black at the right lower corner is the original small label with original white small Himawari marking. No extra zips, pouches, labels, straps, charms or commercial lettering. Preserve exact seams and scale. 3:2 landscape Korean fashion editorial. A fictional Korean adult woman around thirty in a natural camel short wool coat with dark trousers standing at a simple small bookshop counter, side profile gaze at bag, holding black top handle while the exact full bag is upright on the counter with front to camera, other hand loosely at side without moving or hiding hardware. Medium distance at waist level, bag center foreground and as clearly in focus as original. Side daylight and simple warm wood counter, bag true to 40cm against adult forearm. Original ROUND pouch and scalloped smile charm each stay fully visible, nothing is open. No legible external signage. Output a single 1536×1024 realistic still, not a collage.",
+          "fidelityNotes": "0422의 짙은 네이비와 둥근 본체, 짧은 검정 손잡이, 상단 지퍼 손잡이 두 개, 정면 왼쪽 금색 로고의 둥근 파우치, 오른쪽 표정 장식, 아래 앞주머니 덮개와 검정 당김끈을 확인했다. 실제 30×40×15cm와 손·상체 대비 비율을 비교했다.",
+          "generatedSha256": "53f55c0bd59a50620f0c2ff9fc41eed1cca571e5361fa8df847c813024ebef0b",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-round-pouch-over-front-pocket-access-detail.webp",
+          "reference": "backups/story-2026-12-07/ref-0422.jpg",
+          "role": "둥근 파우치와 앞주머니 손잡이를 한 화면에서 보는 세부 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0422 네이비의 왼쪽 둥근 파우치와 그 아래 앞주머니의 지퍼 손잡이",
+          "caption": "둥근 파우치와 아래 앞주머니 손잡이 사이를 가까이 찍은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-0422-detail.png",
+          "prompt": "Produce one horizontal 3:2 (wider than tall) editorial detail of the attached exact Himawari No.0422 navy backpack, 30×40×15 cm. Use only the actual product image to reproduce the construction and branding. Crop to upper left and lower left section containing the black D-ring, the original dark navy round pouch, and only the lower pocket zipper pull beneath the real horizontal flap. The exact original round pouch's gold lettering includes both lines, 'Himawari' on the first and 'EST.2010' in smaller gold text directly beneath, as on the reference. Keep the actual black pouch zipper along the round edge and tiny black pull on right, the original black dangling loop below, and exact original dark pull with subtle narrow white mark at the lower front pocket's LEFT. Let the right side and the unrelated lower-right black patch fall outside frame, without altering the product. Lens nearly frontal but looking slightly down, soft photographed textile detail, sober cool navy tone, main pouch and lower dark pull in clear relation. No hands. No new accessories. No invented text. Horizontal camera composition; slide the cropped bag off the right of the frame onto dark neutral empty left space if needed to make a 3:2 image.",
+          "fidelityNotes": "원본과 같은 짙은 네이비 직물, 검정 D자 고리와 검정 연결끈, 둥근 파우치와 검정 테두리 지퍼, 금색 Himawari 및 EST.2010과 파우치 아래 검정 고리를 확인했다. 같은 쪽 앞주머니 덮개와 왼쪽 검정 손잡이가 원본 위치와 맞는다. 어깨끈·아래 오른쪽 라벨·오른쪽 장식은 근접 구도 밖이다.",
+          "generatedSha256": "0f91dbb392138d1edc4953a4bb9773b8718b69221d959c0c21e5e4d22840c426",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-round-pouch-over-front-pocket-access-reference.webp",
+          "reference": "backups/story-2026-12-07/ref-0422.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.0422 네이비 백팩",
+          "caption": "No.0422의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c20958952091694/main-cegdqcySl8VzND6n6LNT5eJGX7Kfij.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2726
+    },
+    {
+      "model": "No.0513",
+      "color": "그레이",
+      "id": "backpack-lint-or-fabric-pilling",
+      "title": "검은 백팩 밑단의 하얀 보풀, 어디서 왔을까",
+      "summary": "No.0513 그레이의 어두운 밑단과 봉제선 가까이를 보며, 옷에서 옮겨 붙은 솜털과 가방 천에 붙어 있는 보풀을 가려봅니다.",
+      "coreQuestion": "어두운 백팩 밑단에 옅은 섬유가 보이면, 떼어낼 수 있는 솜털과 원단에서 올라온 올을 어떻게 구분할까?",
+      "editorialForm": "표면과 봉제선을 나눠 관찰하는 관리 문답",
+      "related": "backpack-loose-thread-before-cutting",
+      "tags": [
+        "백팩",
+        "보풀",
+        "가방 관리"
+      ],
+      "productId": "no-0513-8be6ce31",
+      "url": "https://himawari.co.kr/story/backpack-lint-or-fabric-pilling.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-lint-or-fabric-pilling.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-07/ref-0513.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-lint-or-fabric-pilling.webp",
+          "reference": "backups/story-2026-12-07/ref-0513.jpg",
+          "role": "옷과 닿는 어두운 밑단을 살피는 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 니트 소매 옆에 세운 No.0513 그레이 백팩의 검정 밑단과 회색 몸통",
+          "caption": "회색 몸통과 검정 밑단 가까이에 니트를 따로 둔 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-0513.png",
+          "prompt": "Exact real Himawari No.0513 Gray drawstring backpack, verified exterior 30×43×15 cm. Soft tapered gray upper, narrow blush pink collar gathered at the top and pink bands on both gray side sleeves, black web top handle and black padded shoulder straps behind, black central toggle and one long continuous thin black speckled loop down center. Gray broad front flap above the black lower face with two short zipper tabs tipped blush at lower left of gray section, black lower band with rounded bottom and original small inverted triangular brand patch outlined white with the original white Himawari graphic at LOWER RIGHT. Keep exact outline, dark gray/black split, pale pink placements, original straps and drawcord hardware, no garment lint or damage simulated on the bag. 3:2 landscape editorial still life, original bag upright on deep light wood bench, full product clear, a folded off-white knitted sweater lies completely separate to its left and does not rub against bag. Slight high three-quarter view facing rounded front with full original logo, lower black band and pink trim visible. Flat soft winter window light and simple pale wall, original gray depth scale, no invented fuzz, scratches, or cleaning tool. No extra bags or text. Output a single 1536×1024 realistic still, not a collage.",
+          "fidelityNotes": "0513의 검정 밑단, 회색 몸통, 연분홍 입구와 옆주머니, 검정 손잡이와 끈, 앞면 덮개·왼쪽 두 당김끈과 삼각형 로고를 원본과 대조했다. 30×43×15cm 외부 비율을 살피고 니트가 가방을 가리지 않는 점을 확인했다.",
+          "generatedSha256": "f0cdb81cba914efbb932bf40beeb0b9bfad298e1f5aa0d8d96f5ffd600fa02eb",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-lint-or-fabric-pilling-detail.webp",
+          "reference": "backups/story-2026-12-07/ref-0513.jpg",
+          "role": "밑단 원단과 봉제 경계의 세부 사진",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.0513 그레이 앞판의 검정 밑단과 회색 원단이 이어지는 봉제 경계",
+          "caption": "회색 원단과 검정 밑단의 경계, 조임끈 끝을 가까이 살핀 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-07/generated-0513-detail.png",
+          "prompt": "Exact real Himawari No.0513 Gray drawstring backpack, verified exterior 30×43×15 cm. Soft tapered gray upper, narrow blush pink collar gathered at the top and pink bands on both gray side sleeves, black web top handle and black padded shoulder straps behind, black central toggle and one long continuous thin black speckled loop down center. Gray broad front flap above the black lower face with two short zipper tabs tipped blush at lower left of gray section, black lower band with rounded bottom and original small inverted triangular brand patch outlined white with the original white Himawari graphic at LOWER RIGHT. Keep exact outline, dark gray/black split, pale pink placements, original straps and drawcord hardware, no garment lint or damage simulated on the bag. 3:2 landscape independent close horizontal shot of lower 45% of the same bag, nearly frontal with slight side grazing light. Match gray flap edge and black band geometry and original seam, original long speckled loop resting in front, black lower body and genuine white outlined small downward triangle brand patch at right, partial side panel at left. Clean fabric, do not fabricate lint, tears, or fibers. No garment, brush, measurement text, or hands. Different perspective and light from full shot. Output a single 1536×1024 realistic still, not a collage.",
+          "fidelityNotes": "0513 원본의 회색 덮개와 회색·검정 경계, 점선이 있는 긴 끈, 왼쪽 두 짧은 끈, 검정 바탕 위 흰색 테두리의 삼각형 로고, 양옆 옅은 분홍색을 대조했다. 임의의 보풀이나 손상을 그리지 않았다.",
+          "generatedSha256": "322daac39c40389edb789b2f1c6efccd3aca78e50bef1aaa78445e20e51123b7",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-lint-or-fabric-pilling-reference.webp",
+          "reference": "backups/story-2026-12-07/ref-0513.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.0513 그레이 백팩",
+          "caption": "No.0513의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8be6ce31-4392-4fb2-8689-4586d3369b43/main-oEZ5RxO8FWcg1BO85gTA3cRxuJ2tdw.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2678
+    }
+  ]
+}
