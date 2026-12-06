@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-06-everyday-1027",
+    "date": "2026-12-06",
+    "category": "everyday",
+    "title": "인쇄소 카운터",
+    "model": "1027",
+    "color": "스카이블루",
+    "productId": "coupang-9cdc76b7386ab4a2",
+    "scene": "한 손으로 하늘색 백팩을 들고 인쇄물을 챙겨요.",
+    "alt": "AI 착용 연출. 인쇄소 카운터에서 No.1027 스카이블루 백팩을 한 손에 든 모습",
+    "image": "/assets/lookbook/2026-12-06-everyday-1027.webp",
+    "thumbnail": "/assets/lookbook/2026-12-06-everyday-1027-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-06-travel-1010",
+    "date": "2026-12-06",
+    "category": "travel",
+    "title": "기차역 유리 통로",
+    "model": "1010",
+    "color": "네이비그레이",
+    "productId": "no-1010-51ed3695",
+    "scene": "회색 백팩을 양어깨에 메고 유리창이 이어진 통로를 걸어요.",
+    "alt": "AI 착용 연출. 기차역 유리 통로를 걸으며 No.1010 네이비그레이 백팩을 양어깨에 멘 뒷모습",
+    "image": "/assets/lookbook/2026-12-06-travel-1010.webp",
+    "thumbnail": "/assets/lookbook/2026-12-06-travel-1010-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-05-everyday-0514",
     "date": "2026-12-05",
     "category": "everyday",

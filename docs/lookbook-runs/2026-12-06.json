@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-06",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-06T00:02:18.765Z",
+    "scheduledAt": "2026-12-06T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-06/deployment.json",
+  "baselineCommit": "3dc88dad7c45c0b19144ac766de79d260f6fb2c2",
+  "baselineEvidence": "backups/lookbook-2026-12-06/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-06/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-06/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-06-everyday-1027",
+      "date": "2026-12-06",
+      "category": "everyday",
+      "title": "인쇄소 카운터",
+      "model": "1027",
+      "color": "스카이블루",
+      "productId": "coupang-9cdc76b7386ab4a2",
+      "scene": "한 손으로 하늘색 백팩을 들고 인쇄물을 챙겨요.",
+      "alt": "AI 착용 연출. 인쇄소 카운터에서 No.1027 스카이블루 백팩을 한 손에 든 모습",
+      "image": "/assets/lookbook/2026-12-06-everyday-1027.webp",
+      "thumbnail": "/assets/lookbook/2026-12-06-everyday-1027-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "손과 가방을 크게 담은 카운터 옆 실내 사진",
+        "angle": "인물 앞쪽 사선 위에서 내려다본 높은 시점",
+        "framing": "턱과 상체에서 무릎까지, 가방이 화면 중앙부터 하단을 차지",
+        "activity": "짧은 손잡이를 잡고 다른 손을 카운터의 종이에 댐",
+        "setting": "회색과 크림색 타일 바닥, 나무 카운터가 보이는 인쇄소"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-06/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9cdc76b7386ab4a2/main-pwy9tlwUztV1eovTA58aYPOHt6u71G.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-9cdc76b7386ab4a2",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 28페이지의 1027 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-06/generated-1.png",
+      "prompt": "One single photoreal Korean fashion editorial image, portrait 2:3, 1024 by 1536. Attached actual product is the exact Himawari No.1027 SKY BLUE (28 cm W, 40 cm tall, 17 cm depth), study and reproduce it without changing color or structure. Rectangular upright soft edges, pale SKY BLUE large lower front pocket and side face, warm CREAM upper panel and lower side sleeve, PALE BLUSH PINK double handles each tab with ONE round silver stud, tiny gray keeper wraps both handles, and blush flat lower trim. Small pale gray Himawari wordmark centered directly on cream fabric, not a patch. Original narrow vertical rounded-rectangle blush pink pouch at right front hangs from the original small ring BELOW the right handle tab and has the original subtle light Himawari wordmark; do NOT remove or double it. Exact horizontal sky-blue front zip passes behind pouch, pull at LEFT. Pale cream shoulder straps folded behind, original pale zipper hardware and side profile. Do not recolor the bag or attach anything else. Scene: young adult Korean woman in her late twenties in a thick winter charcoal rib-knit sweater and wool brown trousers, standing at a small independent print shop. Counter pale wood corner in upper left, subtle cream and gray square tiled floor. Camera distinctly high near the top of the counter, on a short ladder angle from her front left looking down around 55 degrees. Tight portrait composition from shoulder to knee, one hand holds the two short top handles, holds bag slightly tipped toward the high camera naturally so its front and little depth are viewed and the bag dominates lower middle of frame; other hand reaches toward an unmarked final paper stack laid on the counter. Head can be mostly out of frame, a hint of chin is fine, not a full standing portrait. Hands anatomically correct and do not obscure the label or pouch. True bag scale vs adult torso, real crease forms, clear soft winter window light, quiet framing. No posed product smile, other people, typography overlay, or logos except actual Himawari.",
+      "fidelityReviewed": true,
+      "fidelityReview": "1027 스카이블루 카탈로그 사진과 직접 대조했다. 크림 상단·옆 포켓, 연한 하늘색 앞포켓과 옆판, 분홍 손잡이와 하단 띠, 각 탭의 둥근 은색 부품과 오른쪽 고리에 연결한 같은 색 파우치를 확인했다. 본체와 파우치 로고의 위치와 표기, 가로 지퍼와 왼쪽 손잡이, 회색 손잡이 묶음, 28×40×17cm 전후의 외부 비율을 확인했다. 어깨끈 대부분은 손에 들어 뒤쪽으로 가려졌다.",
+      "generatedSha256": "14a5902ab04aaeb6a3f41f3f8045560ab1efcdbf3e9e5cd3cafb68275f9eecf3"
+    },
+    {
+      "id": "2026-12-06-travel-1010",
+      "date": "2026-12-06",
+      "category": "travel",
+      "title": "기차역 유리 통로",
+      "model": "1010",
+      "color": "네이비그레이",
+      "productId": "no-1010-51ed3695",
+      "scene": "회색 백팩을 양어깨에 메고 유리창이 이어진 통로를 걸어요.",
+      "alt": "AI 착용 연출. 기차역 유리 통로를 걸으며 No.1010 네이비그레이 백팩을 양어깨에 멘 뒷모습",
+      "image": "/assets/lookbook/2026-12-06-travel-1010.webp",
+      "thumbnail": "/assets/lookbook/2026-12-06-travel-1010-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "낮은 카메라로 통로의 골조와 보행 동작을 함께 담은 환경 인물 사진",
+        "angle": "rear",
+        "framing": "full-body",
+        "activity": "양어깨에 가방을 메고 걸으며 고개를 창 쪽으로 돌림",
+        "setting": "철길과 바다가 보이는 기차역 보행 통로"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-06/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/51ed3695-c987-4f85-9e73-047b9613f264/main-P2YsPEoGKOqnDUqj8y60rxYeKs73UI.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-1010-51ed3695",
+      "dimensionsCm": [
+        33,
+        45,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-06/generated-2.png",
+      "prompt": "A single photorealistic coastal Korean urban travel street-style editorial photo, 1024x1536 vertical. Product reference is exactly the real Himawari No.1010 NAVY GRAY bag; exterior 33 cm wide × 45 cm tall × 15 cm deep. Match precise heather gray long softly rectangular body and black edge piping, NARROW navy-blue flap with rounded lower corners above one near-charcoal rectangular front pocket, two separate dark faux leather straps with genuine small dark buckles on lower front and original stitched holes/rivets. Original dark rectangular embossed Himawari patch centered in flap, no bright white logo. Exactly two original broad short black top-front straps with matching sliders and stitched rectangular tabs under original twin soft black handles and keeper, above zipper with TWO small centered dark pulls. Original black mesh-backed padded shoulders, black lower webbing, black edge and bottom ribbon. Match exact front construction and proportional size, no invented straps, pockets or marks. Fictional Korean man in his early forties, loosely curled black hair and navy chore coat on moss green sweatshirt, tan wide trousers and dark suede shoes. Wears the bag properly on BOTH shoulders. He walks away along a broad covered footbridge beside tall clear station windows, mid-step with face in small natural profile looking toward tracks, natural hands and no accessory hiding bag. Camera from behind-left only slight 20-degree off-center so front of bag with navy flap and both buckles are clearly visible; camera at shin-to-knee height, NOT overhead, view gently looking up. FULL BODY photo including shoes, lots of architecture and airy travel context overhead, subject about middle 70% of frame height with bag near center clearly legible and unobscured, true 45cm against adult torso. Rhythm of glass and steel panels and soft pale winter sun. Not a portrait next to a bench or stairs, no airport logos or text. Real textures, no illustration or collage.",
+      "fidelityReviewed": true,
+      "fidelityReview": "1010 네이비그레이 실제 제품과 출력에서 회색 본체와 검정 가장자리, 남색 덮개와 짙은 앞포켓, 나란한 두 검정 버클, 덮개 중앙의 어두운 Himawari 라벨, 위쪽 손잡이와 회색 슬라이더가 달린 탭, 검정 지퍼 손잡이 두 개, 양어깨 패드를 직접 확인했다. 원본 33×45×15cm 외부 치수와 착용 결과의 세로 비율을 비교했다. 계획의 사선보다 정후면에 가까우며 발끝과 낮은 바닥 시점이 포함된다.",
+      "generatedSha256": "601a53f503ba79fb9a011cf2c73d32aa2c8b02c4d1c22ce69bee75ba608ed862"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-06/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-06/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-06/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-06/accepted-images.json"
+}
