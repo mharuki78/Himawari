@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-08T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-08T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "30ff55365bd55ada6e80a71949441c51ed82248f",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-be3846b95efc0237/main-SDOd5VUWokWBvV5lBRW9vAh8bmpfEq.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2705
+      "publicationStatus": "verified",
+      "bodyChars": 2705,
+      "publication": {
+        "publishedAt": "2026-12-07T23:20:41.719Z",
+        "modifiedAt": "2026-12-07T23:20:41.719Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "articleSha256": "580411f588c38faccb1d4c272ac2e324c62d568bbf17eb8724528317832b29fe"
+      }
     },
     {
       "id": "backpack-zipper-end-tab-versus-pull",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2615
+      "publicationStatus": "verified",
+      "bodyChars": 2615,
+      "publication": {
+        "publishedAt": "2026-12-07T23:20:41.719Z",
+        "modifiedAt": "2026-12-07T23:20:41.719Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "articleSha256": "acbb58f1c5c5ccfcd3c9667cee4235db13dfb47516def179c3f8ac0db8218359"
+      }
     },
     {
       "id": "backpack-side-pocket-pinched-between-luggage",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/85b54aa1-ba81-4d1e-a8c2-d7187f676632/gallery-1-2oHEvLn3IDL0D01SvDb9xm1bz9I2Uz.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2604
+      "publicationStatus": "verified",
+      "bodyChars": 2604,
+      "publication": {
+        "publishedAt": "2026-12-07T23:20:41.719Z",
+        "modifiedAt": "2026-12-07T23:20:41.719Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-08/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-08/first-deployment-history.json",
+        "articleSha256": "2dd37649a8e7f21c66cbd5289966ac12f1b83c94696ec9646c44242b867a3542"
+      }
     }
   ]
 }
