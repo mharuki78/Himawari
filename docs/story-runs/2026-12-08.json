@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-08",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-08T07:58:47.000+09:00",
+    "scheduledAt": "2026-12-08T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-08T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "30ff55365bd55ada6e80a71949441c51ed82248f",
+  "publicationBaselineEvidence": "backups/story-2026-12-08/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-08.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-mint-top-handle-spot-cleaning",
+      "title": "민트색 백팩 손잡이 안쪽만 어두워 보일 때",
+      "model": "No.8029",
+      "color": "민트아이보리",
+      "summary": "No.8029 민트아이보리의 짧은 손잡이에서 손이 닿는 안쪽과 양끝의 연결부를 나눠 봅니다. 자국이 보일 때 닦을 범위를 정하는 순서입니다.",
+      "tags": [
+        "백팩",
+        "손잡이",
+        "부분 관리"
+      ],
+      "coreQuestion": "밝은 백팩 손잡이 가운데 안쪽이 어두워 보일 때, 그림자와 자국을 구분하고 어느 면까지 부분 관리할까?",
+      "editorialForm": "손이 닿는 자리부터 순서대로 살피는 부분 관리 기록",
+      "related": "backpack-light-fabric-contact-marks",
+      "productId": "coupang-be3846b95efc0237",
+      "url": "https://himawari.co.kr/story/backpack-mint-top-handle-spot-cleaning.html",
+      "dimensionsCm": {
+        "width": 27,
+        "height": 39,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 45페이지의 8029 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-mint-top-handle-spot-cleaning.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-08/ref-8029.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-mint-top-handle-spot-cleaning.webp",
+          "reference": "backups/story-2026-12-08/ref-8029.jpg",
+          "role": "손잡이를 따로 살피는 생활 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.8029 민트아이보리 백팩을 세우고 민트색 손잡이 가까이에 마른 천을 펼쳐 둔 모습",
+          "caption": "세워 둔 백팩의 손잡이와 마른 천을 함께 담은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-8029.png",
+          "prompt": "Use case: photorealistic-natural. Single 3:2 landscape bag editorial. Actual reference Himawari No.8029 Mint Ivory, exterior 27cm wide x 39cm tall x 14cm deep. Exact ivory body, mint perimeter zipper and matching short padded grip, ivory shoulder straps with beige underside, upper muted gray-green rounded rectangular pocket with gray zipper left and cream patch marked SUN FLOWER / Himawari / SUN FLOWER, lower coral rectangular zipper pocket with its original tiny centered ivory pouch, sage flap and one mint button. Reproduce all colors, proportions and original sewn details; no fake accessory or tag. Cozy daylight laundry or workbench with adult Korean person wearing subdued gray sweater, torso and hand only; bag rests upright and empty, hands use two fingers to lift the mint upper handle naturally while a clean plain folded ivory cloth lies separately on the wooden workbench. No liquid, spots, markings or wipes being rubbed. From near-front at eye level showing entire original bag comfortably centered and workbench. Crisp quality, honest colors, natural product size, no overlays.",
+          "fidelityNotes": "원본과 생성물을 나란히 봤다. 민트 손잡이와 테두리, 아이보리 몸판과 어깨끈, 회녹색 위 포켓, 코랄 아래 포켓, 작은 덮개의 민트 원형 부품과 원본 우측 패치 배치를 확인했다. 패치 확대에서 SUN FLOWER와 Himawari를 확인했다. 손이 손잡이보다 크게 보이거나 정면 포켓을 가리지 않는다.",
+          "generatedSha256": "aeac2cf4edbb2600c473a4c517efff7dfa877d7e7e0df4e3798b11dfb76dd22b",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-mint-top-handle-spot-cleaning-detail.webp",
+          "reference": "backups/story-2026-12-08/ref-8029.jpg",
+          "role": "손이 닿는 손잡이 안쪽과 연결부 설명",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.8029의 민트색 손잡이 안쪽과 두 연결부를 위에서 본 모습",
+          "caption": "민트색 손잡이의 안쪽과 양끝을 구분해 볼 수 있는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-8029-detail.png",
+          "prompt": "Use case: photorealistic-natural. One wide 3:2 editorial close-up. Actual reference Himawari No.8029 Mint Ivory, exterior 27cm wide x 39cm tall x 14cm deep. Exact ivory body, mint perimeter zipper and matching short padded grip, ivory shoulder straps with beige underside, upper muted gray-green rounded rectangular pocket with gray zipper left and cream patch marked SUN FLOWER / Himawari / SUN FLOWER, lower coral rectangular zipper pocket with its original tiny centered ivory pouch, sage flap and one mint button. Reproduce all colors, proportions and original sewn details; no fake accessory or tag. Camera elevated about 30 degrees and near front looking down at only the upper quarter of the actual bag. Crop deliberately above the little cream logo patch and coral compartment. Make padded mint loop grip the main subject with its underside and both original attachment ends visible where they meet pale ivory fabric. Show mint main zip below the handle, the two cream straps softly visible behind, no hand, no new seams, no damage. Smooth neutral gray counter and oblique daylight. Finely resolved cloth, no photographic overlay.",
+          "fidelityNotes": "손잡이 안쪽을 중심으로 민트색 손잡이 두 연결부, 뒤 아이보리 어깨끈과 망 안쪽, 바로 아래 민트 본체 지퍼와 회녹색 윗포켓 지퍼를 원본과 대조했다. 제품 상단만 확대한 구도로 하단 포켓과 로고는 프레임 밖이다.",
+          "generatedSha256": "44bf63616496e4aca6ee61602b3c78abc7ba74354a8b702cceeb9e2527cba437",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-mint-top-handle-spot-cleaning-reference.webp",
+          "reference": "backups/story-2026-12-08/ref-8029.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.8029 민트아이보리 백팩",
+          "caption": "No.8029의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-be3846b95efc0237/main-SDOd5VUWokWBvV5lBRW9vAh8bmpfEq.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2705
+    },
+    {
+      "id": "backpack-zipper-end-tab-versus-pull",
+      "title": "백팩 지퍼 끝의 갈색 조각, 어느 쪽을 잡아야 할까",
+      "model": "No.9001",
+      "color": "네이비",
+      "summary": "No.9001 네이비에는 앞주머니의 긴 갈색 손잡이와 본체 지퍼 끝의 짧은 갈색 조각이 보입니다. 사진에서 둘을 가려 보고 손을 댈 자리를 확인합니다.",
+      "tags": [
+        "백팩",
+        "지퍼",
+        "구조"
+      ],
+      "coreQuestion": "비슷한 갈색으로 보이는 앞주머니 손잡이와 본체 지퍼 끝 조각을 어떻게 가려서 어느 부분을 움직일지 정할까?",
+      "editorialForm": "같은 제품 사진에 보이는 두 부품을 차례로 읽는 구조 해설",
+      "related": "backpack-front-pocket-zipper-span",
+      "productId": "no-9001-d60dec59",
+      "url": "https://himawari.co.kr/story/backpack-zipper-end-tab-versus-pull.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-zipper-end-tab-versus-pull.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-08/ref-9001.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-zipper-end-tab-versus-pull.webp",
+          "reference": "backups/story-2026-12-08/ref-9001.jpg",
+          "role": "앞주머니 손잡이와 본체 지퍼 끝을 함께 읽는 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9001 네이비 백팩의 앞주머니 갈색 손잡이와 오른쪽 본체 지퍼 끝을 한 화면에 담은 모습",
+          "caption": "앞주머니 지퍼의 긴 갈색 손잡이와 본체 지퍼 끝의 짧은 갈색 조각이 함께 보이는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-9001.png",
+          "prompt": "Use case: photorealistic-natural. Single landscape 3:2 editorial product shot. Actual reference Himawari No.9001 Navy, exterior 28cm wide x 40cm tall x 17cm deep. Deep navy squared textile, navy pair of short grab handles and original black keeper with silver press stud. Exactly two little silver rivets per navy handle tab. Center small square navy-edged black woven Himawari emblem. Front one broad pocket with straight pale antique-gold zipper and one long narrow leather-look chestnut pull on viewer's left. On visible right side, main pale zipper curves up around the top and meets a single small FIXED chestnut stitched tab at lower end, as in supplied photo. Original navy shoulder straps and side sleeve. Keep colors, panel construction and placement. No added zipper or text. Set it upright and closed on clear warm neutral oak bench against a cream wall. Photograph from front-right three-quarter at bag midpoint, like the supplied perspective but slightly lower, both chestnut details crisp simultaneously, one thin vertical pull at the FRONT left attached to brass slider, one short fixed tab at lower right end of the descending main zip. Full bag shoulder straps and all its edges visible. Diffused side window light, true colors, no person and no unrelated items. Avoid any invented marks and buckle.",
+          "fidelityNotes": "원본의 네이비 몸판, 두 손잡이와 각 은색 부품 두 개, 중앙 검정 Himawari 패치, 앞포켓의 밝은 가로 지퍼와 길게 달린 갈색 손잡이를 대조했다. 오른쪽에서 굽는 본체 지퍼와 끝의 짧은 갈색 조각, 옆포켓, 뒤쪽 네이비 어깨끈이 보인다.",
+          "generatedSha256": "049201a654372f0f885c3effc9a83f065e46c9f34e46d4032a9e28ab50f6b4e0",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-zipper-end-tab-versus-pull-detail.webp",
+          "reference": "backups/story-2026-12-08/ref-9001.jpg",
+          "role": "본체 지퍼의 움직이는 슬라이더와 고정된 끝 위치를 설명하는 근접 컷",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.9001 오른쪽 면에서 굽어 내려오는 밝은 본체 지퍼와 끝의 짧은 갈색 조각",
+          "caption": "본체 지퍼가 오른쪽으로 내려와 짧은 갈색 조각에서 끝나는 부분을 가까이 담은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-9001-detail.png",
+          "prompt": "Use case: photorealistic-natural. Single 3:2 landscape macro product detail. Actual reference Himawari No.9001 Navy, exterior 28cm wide x 40cm tall x 17cm deep. Deep navy squared textile, navy pair of short grab handles and original black keeper with silver press stud. Exactly two little silver rivets per navy handle tab. Center small square navy-edged black woven Himawari emblem. Front one broad pocket with straight pale antique-gold zipper and one long narrow leather-look chestnut pull on viewer's left. On visible right side, main pale zipper curves up around the top and meets a single small FIXED chestnut stitched tab at lower end, as in supplied photo. Original navy shoulder straps and side sleeve. Keep colors, panel construction and placement. No added zipper or text. Crop the EXACT RIGHT SIDE of the same bag from a right three-quarter angle, specifically centered on the lower end of the pale main zipper track descending diagonally above the navy side fabric pocket and finishing at the short flat chestnut rectangular original tab stitched flush to that edge. Tab is small, flush, plain subtle stitching, with no zipper slider or buckle attached to that end. Main zipper slider remains out of frame farther up; the separate front pocket's original pale horizontal zipper may glimpse at left edge, but its long front pull is out of frame. Navy woven texture true to original, a navy shoulder strap just at far right, not invented parts. Clear natural white light and quiet plain background, no lettering within crop.",
+          "fidelityNotes": "원본 오른쪽 옆면의 밝은 지퍼가 짧은 갈색 조각에 닿는 위치를 확인했다. 갈색 조각에 별도의 슬라이더나 고리를 붙이지 않았다. 잘린 앞포켓과 몸통 네이비 톤, 옆주머니 위 경계와 끈을 비교했다. 로고는 프레임 밖이다.",
+          "generatedSha256": "6de29a109b50f9bad5e9701716194dab25e23937a4e217619931e8c4140fd532",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-zipper-end-tab-versus-pull-reference.webp",
+          "reference": "backups/story-2026-12-08/ref-9001.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.9001 네이비 백팩",
+          "caption": "No.9001의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2615
+    },
+    {
+      "id": "backpack-side-pocket-pinched-between-luggage",
+      "title": "짐 사이에 끼인 백팩, 옆주머니부터 빼도 될까",
+      "model": "No.1111",
+      "color": "그린",
+      "summary": "No.1111 그린처럼 옆주머니가 도드라진 백팩을 짐칸에서 꺼내는 상황을 살펴봅니다. 같은 방향으로 당기기 전에 어느 쪽이 눌렸는지 확인하는 법입니다.",
+      "tags": [
+        "백팩",
+        "옆주머니",
+        "여행"
+      ],
+      "coreQuestion": "공용 짐칸에서 도드라진 옆주머니가 다른 짐에 밀려 있을 때 자기 백팩을 어느 방향으로 안전하게 꺼낼까?",
+      "editorialForm": "옆 짐의 소유와 움직임에 따라 꺼내는 방법을 나누는 가상 상황별 선택",
+      "related": "backpack-stacked-storage-contact",
+      "productId": "store-13513526834",
+      "url": "https://himawari.co.kr/story/backpack-side-pocket-pinched-between-luggage.html",
+      "dimensionsCm": {
+        "width": 43,
+        "height": 47,
+        "depth": 24
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 6페이지의 1111 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-side-pocket-pinched-between-luggage.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-08/ref-1111.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-pocket-pinched-between-luggage.webp",
+          "reference": "backups/story-2026-12-08/ref-1111.jpg",
+          "role": "두 가방이 나란히 놓인 짐칸을 살피는 대표 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 짐칸에 No.1111 그린 백팩과 회색 보조 가방을 나란히 세워 둔 모습",
+          "caption": "두 가방을 나란히 둔 상황과 바깥쪽 옆주머니의 위치를 담은 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-1111.png",
+          "prompt": "Use case: photorealistic-natural. One landscape 3:2 Korean editorial photograph. Use the attached genuine product crop as the sole bag reference. Himawari No.1111 GREEN, 43 cm wide × 47 cm tall × 24 cm deep. Reproduce actual forest-emerald green body, loose tapered top flap with a broad V-shaped royal indigo insert and a small centered black downward triangular 'Himawari EST.2010' badge. Two black front webbing straps with the original two black plastic buckles. Prominent separate green side pouches, each with its thick indigo border and vertical black zip and black ring-shaped pull. Narrow lower purple front flap, green bottom edge, black shoulder straps behind. Exact color distribution and seam placement, correct profile. No added parts. A forest green backpack upright front faces camera on a low shelf in a quiet travel waiting room, an unbranded gray small upright carry-on next to its right edge, with a modest finger-width separation clearly visible. The entire pack is legible and both side pouches intact, buckles fastened. In the distant left edge a fictional adult with charcoal slacks is partially seen, no one holding or pulling yet. Midway eye-level three-quarter from front right, bag occupies center; authentic product scale, quiet pale winter daylight, no styled logos except actual bag badge.",
+          "fidelityNotes": "실제 상품 상세의 그린 원본 정면 사진과 비교했다. 녹색 본체, 보라색 상단 패널과 삼각 Himawari 패치, 본체 앞 검정 버클과 스트랩 두 개, 보라색이 둘러진 두 옆주머니와 검은 지퍼, 아래 보라색 덮개가 있다. 짐칸 연출의 회색 캐리어와 백팩은 분리돼 있고 원래 백팩의 폭과 높이 비율을 유지한다.",
+          "generatedSha256": "be6365def9006c53bea8fe5bfaca73af0a6f88720e3b50a14db70ab2e9d293a6",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-pinched-between-luggage-detail.webp",
+          "reference": "backups/story-2026-12-08/ref-1111.jpg",
+          "role": "옆주머니와 이웃 짐 사이의 여유를 보여 주는 근접 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1111 그린 백팩의 보라색 지퍼가 달린 옆주머니와 옆 가방 사이를 가까이 본 모습",
+          "caption": "옆주머니와 이웃 가방 사이의 여유를 보여 주는 AI 연출입니다.",
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-08/generated-1111-detail.png",
+          "prompt": "Use case: photorealistic-natural. One landscape 3:2 product editorial close view. Use the attached genuine product crop as the sole bag reference. Himawari No.1111 GREEN, 43 cm wide × 47 cm tall × 24 cm deep. Reproduce actual forest-emerald green body, loose tapered top flap with a broad V-shaped royal indigo insert and a small centered black downward triangular 'Himawari EST.2010' badge. Two black front webbing straps with the original two black plastic buckles. Prominent separate green side pouches, each with its thick indigo border and vertical black zip and black ring-shaped pull. Narrow lower purple front flap, green bottom edge, black shoulder straps behind. Exact color distribution and seam placement, correct profile. No added parts. Strong detail composition of the original green backpack's RIGHT SIDE expansion pouch as seen in the original frontal reference (right on the photo), the bulging green woven pocket with its one vertical black ring-pull zipper against royal purple tape and the adjacent front strap and buckle only partly visible on left. It is upright on a shelf, next to a simple plain gray travel case, gap of a couple of fingers completely clear along the edge of the green pouch. Camera close and slightly high focused on the narrow gap and zip; no hand, no cross-section or open compartment, no fictional seam. Natural sidelight. Actual pocket neither squashed nor deformed. No text in this crop.",
+          "fidelityNotes": "상품 원본의 오른쪽에 보이는 녹색 바깥주머니와 보라색 띠, 짙은 세로 지퍼 및 검정 지퍼 당김 고리를 확인했다. 보이는 전면에 검은 버클 한 개와 웹빙, 보라색 하단 덮개가 있다. 왼쪽 주머니, 로고와 어깨끈은 초점 밖 또는 프레임 밖이다. 회색 가방과의 간격이 보인다.",
+          "generatedSha256": "303f0a6cefaba8df8a9cc5666a720c614545855231f49e81369f06cfdc30c11e",
+          "generator": "imagegen"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-pinched-between-luggage-reference.webp",
+          "reference": "backups/story-2026-12-08/ref-1111.jpg",
+          "role": "실제 제품",
+          "imageKind": "reference",
+          "width": 900,
+          "height": 816,
+          "alt": "실제 제품 사진. No.1111 그린 백팩",
+          "caption": "No.1111의 실제 제품 사진입니다.",
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/85b54aa1-ba81-4d1e-a8c2-d7187f676632/gallery-1-2oHEvLn3IDL0D01SvDb9xm1bz9I2Uz.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2604
+    }
+  ]
+}
