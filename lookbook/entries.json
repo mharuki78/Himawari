@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-07-everyday-194l",
+    "date": "2026-12-07",
+    "category": "everyday",
+    "title": "합주실에서 악보 넘기기",
+    "model": "194L",
+    "color": "라벤더",
+    "productId": "coupang-08039b2ac81db358",
+    "scene": "라벤더 백팩을 무릎에 세워 두고 악보를 넘겨요.",
+    "alt": "AI 착용 연출. 합주실에서 No.194L 라벤더 백팩을 무릎에 세우고 악보를 넘기는 모습",
+    "image": "/assets/lookbook/2026-12-07-everyday-194l.webp",
+    "thumbnail": "/assets/lookbook/2026-12-07-everyday-194l-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-07-city-9007",
+    "date": "2026-12-07",
+    "category": "city",
+    "title": "운동장 옆길",
+    "model": "9007",
+    "color": "블랙",
+    "productId": "coupang-7067b802d2a5407c",
+    "scene": "파란 재킷에 검은 백팩을 메고 운동장 옆길을 걸어요.",
+    "alt": "AI 착용 연출. 운동장 트랙 옆을 걸으며 No.9007 블랙 백팩을 양어깨에 멘 모습",
+    "image": "/assets/lookbook/2026-12-07-city-9007.webp",
+    "thumbnail": "/assets/lookbook/2026-12-07-city-9007-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-06-everyday-1027",
     "date": "2026-12-06",
     "category": "everyday",

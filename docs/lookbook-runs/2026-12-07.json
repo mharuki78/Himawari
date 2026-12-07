@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-07",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-07T09:01:21.343+09:00",
+    "scheduledAt": "2026-12-07T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-07/deployment.json",
+  "baselineCommit": "8fca814a22751b210eab9fd72ccf22a5e696392e",
+  "baselineEvidence": "backups/lookbook-2026-12-07/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-07/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-07/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-07-everyday-194l",
+      "date": "2026-12-07",
+      "category": "everyday",
+      "title": "합주실에서 악보 넘기기",
+      "model": "194L",
+      "color": "라벤더",
+      "productId": "coupang-08039b2ac81db358",
+      "scene": "라벤더 백팩을 무릎에 세워 두고 악보를 넘겨요.",
+      "alt": "AI 착용 연출. 합주실에서 No.194L 라벤더 백팩을 무릎에 세우고 악보를 넘기는 모습",
+      "image": "/assets/lookbook/2026-12-07-everyday-194l.webp",
+      "thumbnail": "/assets/lookbook/2026-12-07-everyday-194l-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "앉은 인물의 손동작과 가방을 함께 담은 실내 촬영",
+        "angle": "앉은 어깨 높이에서 정면 오른쪽으로 조금 비켜봄",
+        "framing": "머리에서 정강이까지 담은 중거리 구도, 가방은 무릎 가운데",
+        "activity": "무릎에 세운 가방을 한 손으로 잡고 다른 손으로 악보를 넘김",
+        "setting": "기타와 피아노, 보면대, 낮은 나무 의자가 있는 합주실"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-07/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-08039b2ac81db358/main-mkrOsxkr3orTIBRMVe620YMpIMn39j.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-08039b2ac81db358",
+      "dimensionsCm": [
+        28,
+        39,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 44페이지의 194L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-07/generated-1.png",
+      "prompt": "Use case: photorealistic-natural. Make a single editorial fashion photograph for a Korean bag LookBook, portrait 2:3 1024x1536. Attached real catalog photograph: Himawari No.194L LAVENDER, the exact bag to reproduce, measured 28 cm width × 39 cm height × 15 cm depth. Front silhouette is upright and softly rectangular, faded pale cool lavender woven body, lavender twin curved carry handles with a short mushroom-taupe keeper and single metal stud. Keep two lavender vertical handle ends threaded through champagne-gray oblong double-loop hardware, and the original two light mushroom-taupe X-stitched rectangular tab ends near top. Original roomy lavender flap pocket with curved bottom corners and one centered rectangular color-matched patch with subtle taupe border and small 'Himawari' text. Exactly two original narrow light taupe perforated vertical straps with silver-champagne buckles and end keepers in front of that flap. Match left elongated taupe zipper pulls and lavender shoulder straps, seen partly falling naturally behind the bag. Do not simplify the two upper attachments or add any side pocket or flap zip; photograph the front and only a little depth. Scene: put a fictional stylish Korean woman in her early thirties with a short wavy bob in an understated olive crewneck over a white shirt and loosely cut dark indigo jeans, sitting on a low wood stool in a modest music rehearsal room. A second low music stand to her left holds ordinary cream music pages. She naturally steadies the original lavender bag upright against the nearer knee, pivots her head toward the stand, and turns the top sheet with her free hand, arms out of the bag face. A hint of acoustic wall paneling, warm gray surface, soft late-morning side light, fine fabric texture, regular candid fashion lens with natural proportions. Portrait cropping head through upper shin, visual weight on the large lavender bag in lower middle, lens at the seated person's shoulder height from near the front, unobstructed bag silhouette and believable 39cm scale. No desk counter, no marching, no extraneous branding, no overlaid words, no warped hands or hardware.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물을 직접 대조했다. 연보라 바탕과 형태, 위쪽 두 손잡이와 베이지 고정띠, 오블롱 금속 고리와 X 봉제 탭 두 개를 확인했다. 앞 플랩의 둥근 모서리, 두 타공 끈과 버클, 옅은 Himawari 라벨, 왼쪽 지퍼 손잡이와 양옆으로 떨어진 어깨끈도 원본과 대응한다. 28 × 39 × 15 cm 본체의 비율과 앉은 성인 무릎 대비 크기가 자연스럽다. 손가락과 악보가 제품의 앞면을 가리지 않는다.",
+      "generatedSha256": "3dff7943fa3c8f4659b5442f5004c88e5476bc339319dfc80aafa834dbf24d6a"
+    },
+    {
+      "id": "2026-12-07-city-9007",
+      "date": "2026-12-07",
+      "category": "city",
+      "title": "운동장 옆길",
+      "model": "9007",
+      "color": "블랙",
+      "productId": "coupang-7067b802d2a5407c",
+      "scene": "파란 재킷에 검은 백팩을 메고 운동장 옆길을 걸어요.",
+      "alt": "AI 착용 연출. 운동장 트랙 옆을 걸으며 No.9007 블랙 백팩을 양어깨에 멘 모습",
+      "image": "/assets/lookbook/2026-12-07-city-9007.webp",
+      "thumbnail": "/assets/lookbook/2026-12-07-city-9007-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "트랙 옆을 가로지르는 걸음과 바닥의 선을 담은 야외 촬영",
+        "angle": "인물 뒤 옆에서 어깨보다 높은 사선으로 내려다봄",
+        "framing": "신발까지 담은 전신, 트랙 곡선과 포장 바닥을 함께 배치",
+        "activity": "검은 백팩을 양어깨에 메고 운동장 곁을 걸음",
+        "setting": "적갈색 트랙과 회색 보도가 맞닿은 동네 운동장"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-07/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-7067b802d2a5407c/main-iEE4YsD1hT4vpoZCEzurS7KuI4fKIl.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-7067b802d2a5407c",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 10페이지의 9007 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-07/generated-2.png",
+      "prompt": "Use case: photorealistic-natural. Single lifelike Korean street-fashion photo in portrait 2:3, 1024 × 1536, for an everyday bag LookBook. Actual reference is exactly Himawari No.9007 BLACK (28 cm wide × 40 cm tall × 17 cm deep), preserve it closely. Matte black textured soft rectangular backpack with black padded shoulder straps, two black short top handles bound by the original white keeper loop, black rectangular vertical handle tabs with one small circular silver-white stud on each, original small centered clean white 'Himawari' wordmark directly embroidered onto black fabric, very small narrow white woven flag stitched into the right tab. Broad lower front pocket with one unmistakable straight thick off-white horizontal zipper across its top and black below; two pale side zipper tapes as seen, no colored trim. At FRONT LEFT exactly one original tiny black baseball-cap-shaped zip pouch with curved brim, short white piping and white clip attached just below left handle, tiny glyph in red pale turquoise white on the cap; original black bag and cap remain different pieces, no added accessory. Preserve actual 40 cm scale and crisp legible product face including cap, white zipper and centered logo. Scene: stylish fictional Korean man in his late thirties with a salt-and-pepper short crop, wearing a lively muted cobalt zip track jacket over an oatmeal sweatshirt, charcoal straight joggers and off-white trainers, already midstride as he crosses a quiet paved strip by a clay-red public track in winter. Bag carried on both shoulders properly, pushed naturally against back. Camera placed on a shallow bleacher step or low retaining edge above the scene at about 25–30 degrees downward, and behind and to his left enough for the bag face and his moving profile to be seen. The man crosses the frame diagonally, not walking away along the center, full body including shoes, middle 65–70% of frame height with visible clean track lane curves and pale concrete around him. The lower white front zip remains readable even at environmental distance; all actual details match. Natural directional winter daylight, crisp gentle shadows and muted colors, simple uncluttered outdoor crop. No extra person, text, added sponsor brand, invented bag strap or line trim, no exaggerated athlete pose.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물을 직접 대조했다. 검정 직사각형 몸체, 짧은 손잡이 두 개와 흰 고정띠, 은색 둥근 스터드 두 개, 흰 Himawari 워드마크와 작은 직조 라벨을 확인했다. 앞쪽 왼편의 검정 모자 모양 파우치와 고리, 앞주머니의 흰 가로 지퍼와 보이는 측면 지퍼, 착용 시 두 검정 어깨끈 위치가 원본과 대응한다. 28 × 40 × 17 cm 비율과 성인 등에 놓인 폭·높이가 자연스럽다. 발끝을 포함한 걸음 동작과 가방 정면이 또렷하다.",
+      "generatedSha256": "cd28011db8e03049f0dc5866ed9524b46f7b9cbf35979fe89b4b60cf7ac56b34"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-07/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-07/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-07/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-07/accepted-images.json"
+}
