@@ -39,7 +39,7 @@ test('homepage identifies the online store with the business contact details sho
   assert.ok(store, 'Missing OnlineStore business identity');
   assert.equal(store['@id'], 'https://himawari.co.kr/#organization');
   assert.equal(store.telephone, '+82-10-8447-6271');
-  assert.equal(store.email, 'nys9980@himawari.co.kr');
+  assert.equal(store.email, 'vangogh@himawari.co.kr');
   assert.equal(store.address['@type'], 'PostalAddress');
   assert.equal(store.address.streetAddress, '경기도 시흥시 배곧4로 32-29, 파크뷰 206호');
   assert.equal(store.address.addressRegion, '경기도');
