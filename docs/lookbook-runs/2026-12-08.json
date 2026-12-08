@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-08",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-08T08:58:45.531+09:00",
+    "scheduledAt": "2026-12-08T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-08/deployment.json",
+  "baselineCommit": "b97313a05affa64b444d100310974a1a1e29d082",
+  "baselineEvidence": "backups/lookbook-2026-12-08/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-08/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-08/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-08-everyday-0423",
+      "date": "2026-12-08",
+      "category": "everyday",
+      "title": "체육관 보관함 앞",
+      "model": "0423",
+      "color": "브라운",
+      "productId": "coupang-e733b49430ffbe4d",
+      "scene": "회색 니트 차림에 갈색 파우치가 달린 백팩을 한쪽 어깨에 걸쳐요.",
+      "alt": "AI 착용 연출. 보관함 앞에서 갈색 강아지 모양 파우치가 달린 No.0423 브라운 백팩을 한쪽 어깨에 걸친 모습",
+      "image": "/assets/lookbook/2026-12-08-everyday-0423.webp",
+      "thumbnail": "/assets/lookbook/2026-12-08-everyday-0423-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "한쪽 어깨끈을 잡는 손과 가방 앞면을 함께 담은 실내 인물 사진",
+        "angle": "어깨 높이에서 가방 앞면을 마주 보는 뒤쪽 사선",
+        "framing": "머리부터 허벅지 위까지 담고 가방이 화면 오른쪽 대부분을 차지함",
+        "activity": "보관함 앞에서 한쪽 어깨에 건 백팩의 끈을 손으로 잡음",
+        "setting": "파란 철제 보관함이 늘어선 실내 체육관"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-08/reference-1.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e733b49430ffbe4d/main-brJHq1r30m8drE0LSnC7wTdrj4N74r.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-e733b49430ffbe4d",
+      "dimensionsCm": [
+        32,
+        42,
+        13
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 9페이지의 0423 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-08/generated-1.png",
+      "prompt": "Use case: photorealistic-natural. One editorial Korean street-fashion portrait for a bag LookBook, vertical 2:3, 1024x1536. Reproduce EXACT real Himawari No.0423 Brown product in the single supplied catalog reference, 32 cm wide × 42 cm tall × 13 cm deep. IMPORTANT Brown color designation refers to its animal pouch, not entire bag: main backpack is matte black, rounded top, with original pair of padded black shoulder straps, black open mesh side pocket, short black side adjuster bands, original black lower front rectangular two-zip panel and flap seam, two separate dark cord zipper pulls and small lower-right white-outline SQUARE patch reading 'Himawari' centered. Preserve the exact playful mustard-tan oblong dog face pouch across the upper front, thin tan piping, single dark brown elliptical nose at viewer left, exactly two little vertical black eyes, and ONE large oval chocolate-brown floppy ear overlay at viewer right sticking down. The dog's facing left; no new nose, ears or character features. Preserve real section proportions and the actual bag. Scene: fictional early-thirties Korean woman with a loose mid-length black bob, muted grey rib-knit sweater and wide dark indigo trousers, next to a row of faded blue upright lockers in a community sports hall. In a quiet pause she is settling the original bag onto ONE shoulder, grasping the original strap near shoulder with one hand; second padded strap falls free behind without a hand covering the front. Camera very CLOSE at the adult chest line and near front of the bag, slight rear-left angle relative to person, head through hips and slight off-center portrait. Body slightly diagonal and actual bag's whole front clearly shown toward camera in lower foreground. True 42cm scale, not oversized, no added accessories, no lock or writing in frame, low-key indirect window light, natural pose and anatomy. No overlay, no staged smile.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물을 직접 봤다. 검은 본체, 왼쪽 갈색 코와 세로 눈 두 개, 오른쪽의 짙은 갈색 귀 한 개가 붙은 황갈색 파우치가 원본과 대응한다. 검은 아래 포켓과 두 지퍼 당김끈, 오른쪽 아래 흰 사각선 Himawari 패치, 측면 망 주머니와 조절끈을 확인했다. 한쪽 어깨의 쿠션 끈과 반대편의 내려온 끈이 보인다. 원본과 같이 한쪽에서 약 13cm 폭이 드러나고 성인의 상체 대비 본체 크기가 자연스럽다.",
+      "generatedSha256": "487301d993bc6e5c648581d279dbbcbcbcb01da1ac6d4e74b687739565990e90"
+    },
+    {
+      "id": "2026-12-08-city-1208",
+      "date": "2026-12-08",
+      "category": "city",
+      "title": "벽돌길 산책",
+      "model": "1208",
+      "color": "아이보리",
+      "productId": "store-13326577567",
+      "scene": "남색 코트에 아이보리 백팩을 손에 들고 벽돌길을 걸어요.",
+      "alt": "AI 착용 연출. 벽돌길을 걸으며 No.1208 아이보리 백팩의 두 손잡이를 한 손에 잡은 전신 모습",
+      "image": "/assets/lookbook/2026-12-08-city-1208.webp",
+      "thumbnail": "/assets/lookbook/2026-12-08-city-1208-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "길의 깊이와 걸음을 담은 야외 거리 사진",
+        "angle": "무릎 가까운 낮은 위치에서 정면 왼쪽 사선으로 올려다봄",
+        "framing": "머리부터 신발까지 전신을 담고 가방과 벽돌길을 함께 보여 줌",
+        "activity": "짧은 아이보리 손잡이 두 개를 한 손에 잡고 걸음",
+        "setting": "겨울 낮의 붉은 벽돌 건물 옆 보행로"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-08/reference-2.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/91ba8ffd-d532-480f-8511-76109638337d/gallery-1-Vk80nSsNMlkksYxW3V3ex3ANEy0sYj.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=store-13326577567",
+      "dimensionsCm": [
+        29,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-08/generated-2.png",
+      "prompt": "Use case: photorealistic-natural. One realistic Korean winter fashion photograph for a bag LookBook, portrait 2:3, 1024x1536. Attached unretouched crop of actual Himawari No.1208 IVORY factory photo, exterior 29 cm W x 40 cm H x 17 cm D. Exact creamy ivory rectangular body with softly rounded top, pair of ivory small arched grab handles bound by original small BLACK keeper, two original black round rivets on EACH ivory handle tab, small centered BLACK rectangular woven label reading 'Himawari', black padded backpack straps and original little black strap hardware seen behind. Distinctive pair of symmetrical long black CURVED vertical zippers on two ivory lower front pockets, bowed inward toward bottom, narrow black pulls near their upper ends, and original dark main zipper edge with its pull on the right side and shallow side sleeves. Preserve precise colors, geometry, actual features, and human relative size. Scenario: fictional Korean man in his early forties, clean modern natural look with a slightly curly short dark hairstyle, a navy wool mid-length coat, light grey jeans and brown smooth boots. Strolling on a terra-cotta paver lane beside an old red-brick factory wall now used for small shops, winter daylight. He holds the real backpack BY BOTH SHORT IVORY HANDLES together in one hand at thigh level, bag's front faces close to the camera and fully visible, with natural swing and both curved black pocket zips legible. Low camera at knee height from the person's front-left, a wide environmental full-body three-quarter view (top of head and full boots visible), diagonal receding wall and patches of pale sunlight in the paving. The man and bag together fill roughly 76 percent of the vertical frame, room at top and bottom. Subtle old brick texture, no shop lettering or sponsor logos, no other people, no overlaid text. Proper hands, no extra strap or accessories, no damage.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 상품 상세의 아이보리 정면 원본과 생성물을 직접 대조했다. 아이보리 몸체와 짧은 손잡이 두 개, 검은 손잡이 고정띠의 자리, 고정 탭마다 검은 부품 두 개, 중앙 검정 Himawari 라벨을 확인했다. 아래를 향해 안쪽으로 휘는 검은 앞포켓 지퍼 두 줄과 오른쪽 주 지퍼 당김, 옆 주머니의 검정 짧은 띠가 보인다. 어깨끈은 손에 든 본체 뒤로 가려지는 구도다. 보행할 때 허벅지 옆에 놓인 40cm 본체의 크기와 비율이 원본과 맞는다.",
+      "generatedSha256": "b05f68e53974fa2780b9cca69b91480c902d981f02d4b953a1d855b7089dcd48"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-08/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-08/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-08/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-08/accepted-images.json"
+}

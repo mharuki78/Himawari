@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-08-everyday-0423",
+    "date": "2026-12-08",
+    "category": "everyday",
+    "title": "체육관 보관함 앞",
+    "model": "0423",
+    "color": "브라운",
+    "productId": "coupang-e733b49430ffbe4d",
+    "scene": "회색 니트 차림에 갈색 파우치가 달린 백팩을 한쪽 어깨에 걸쳐요.",
+    "alt": "AI 착용 연출. 보관함 앞에서 갈색 강아지 모양 파우치가 달린 No.0423 브라운 백팩을 한쪽 어깨에 걸친 모습",
+    "image": "/assets/lookbook/2026-12-08-everyday-0423.webp",
+    "thumbnail": "/assets/lookbook/2026-12-08-everyday-0423-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-08-city-1208",
+    "date": "2026-12-08",
+    "category": "city",
+    "title": "벽돌길 산책",
+    "model": "1208",
+    "color": "아이보리",
+    "productId": "store-13326577567",
+    "scene": "남색 코트에 아이보리 백팩을 손에 들고 벽돌길을 걸어요.",
+    "alt": "AI 착용 연출. 벽돌길을 걸으며 No.1208 아이보리 백팩의 두 손잡이를 한 손에 잡은 전신 모습",
+    "image": "/assets/lookbook/2026-12-08-city-1208.webp",
+    "thumbnail": "/assets/lookbook/2026-12-08-city-1208-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-07-everyday-194l",
     "date": "2026-12-07",
     "category": "everyday",
