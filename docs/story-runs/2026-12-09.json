@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-09",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-09T08:01:03.706+09:00",
+    "scheduledAt": "2026-12-09T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-09T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "e160b1c2350f0dfc3182204c4838c4d800af32cf",
+  "publicationBaselineEvidence": "backups/story-2026-12-09/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-09.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-drawcord-paper-handle-tangle",
+      "title": "종이가방 손잡이가 백팩 조임끈에 걸렸을 때",
+      "summary": "No.0514 화이트처럼 조임끈이 앞면에 길게 내려오는 백팩에 종이가방 손잡이가 걸렸을 때, 두 가방을 받친 뒤 얽힌 곳을 찾아 푸는 순서입니다.",
+      "model": "No.0514",
+      "color": "화이트",
+      "tags": [
+        "백팩",
+        "조임끈",
+        "가방 사용"
+      ],
+      "coreQuestion": "스트링 백팩의 조임끈에 종이가방 손잡이가 얽혔을 때, 두 가방을 어떻게 받치고 어느 쪽부터 풀까?",
+      "editorialForm": "문구점 계산대에서 가방을 든 순간부터 풀고 다시 들기까지 따라가는 장면 기록",
+      "related": "backpack-drawcord-transit-seat",
+      "productId": "no-0514-4ffd1ec6",
+      "url": "https://himawari.co.kr/story/backpack-drawcord-paper-handle-tangle.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 19페이지의 0514 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-drawcord-paper-handle-tangle.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-09/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-drawcord-paper-handle-tangle.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-2.jpg",
+          "role": "손에 든 백팩과 종이가방의 위치",
+          "alt": "AI 연출. 문구점 작업대에서 흰색 스트링 백팩 위 손잡이를 잡은 손과 옆의 종이가방",
+          "caption": "AI 연출. 백팩을 들어 올리기 전 종이가방 손잡이와 앞면 조임끈이 어디에 있는지 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-0514-hero.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.0514 White, 30 cm wide x 43 cm tall x 15 cm deep, shiny crinkled silver-white fabric, white short handle, exactly two long black center strands and a black adjuster, two black looped side drawcords, front zip below a horizontal covered band, small black triangular white-script logo at bottom front viewer right. Preserve proportions, seams, unchanged logo position and every visible pocket and strap. Natural editorial photograph in a Korean stationery store by a wide used wooden packing counter. An adult in charcoal cardigan stands cropped waist-up in side three-quarter view by the counter, carrying this exact compact luminous metallic-white backpack by its short white sewn top handle with hand visible, bag front facing camera prominently, small kraft paper shopping bag with plain twisted paper handles beside it at same height (keep the handles visibly separate). Muted window light, realistic folds. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "흰 짧은 손잡이, 검은 중앙 조임끈 두 줄과 양옆 고리, 가로 앞주머니와 오른쪽 아래 삼각 로고, 은빛 흰색과 몸통 비율 일치. 왼쪽 손과 어깨끈 윤곽 확인.",
+          "generatedSha256": "42dd1fda76891323f838a92eed7cfb76267245f298b9e39f66ee0691a584679a"
+        },
+        {
+          "image": "assets/story/backpack-drawcord-paper-handle-tangle-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-2.jpg",
+          "role": "긴 조임끈과 종이 손잡이의 간격",
+          "alt": "AI 연출. 작업대 위 흰색 백팩의 검은 조임끈과 옆에 세운 종이가방 손잡이",
+          "caption": "AI 연출. 가방을 내려놓고 긴 조임끈 아래와 종이 손잡이 사이를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-0514-detail.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.0514 White, 30 cm wide x 43 cm tall x 15 cm deep, shiny crinkled silver-white fabric, white short handle, exactly two long black center strands and a black adjuster, two black looped side drawcords, front zip below a horizontal covered band, small black triangular white-script logo at bottom front viewer right. Preserve proportions, seams, unchanged logo position and every visible pocket and strap. Photograph from above and slightly in front of the same backpack set upright on a pale gray packing counter, a plain kraft paper bag alongside. Both closed. Show the original central two black cord strands below their black toggle, the narrow paper handles a few centimeters to the right, neither cut off. Three-quarter shoulder-free product detail, near natural soft daylight, camera ~0.7 m away, retain a little table margin. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 조임쇠와 끝 연결, 삼각 패치의 위치와 글자 형태, 앞주머니 여밈과 옆 조임끈, 흰 어깨끈과 광택 보존. 두 가방이 걸려 있지 않은 비교 사진.",
+          "generatedSha256": "e8ba8790d246411fae4ae1bee0c31490d6e61d7d68402d58b3ba328d8e3e5827"
+        },
+        {
+          "image": "assets/story/backpack-drawcord-paper-handle-tangle-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-09/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0514 화이트 백팩의 앞면",
+          "caption": "No.0514 화이트 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4ffd1ec6-000b-4ab1-9447-48902dc07ccb/main-rL7kz12UMS3kQNB2RXfrYDTFO3Whmk.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2541
+    },
+    {
+      "id": "backpack-cap-pouch-clasp-contact",
+      "title": "백팩 모자 파우치의 흰 고리는 어떻게 닫혔는지 볼까",
+      "summary": "No.9007 베이지 앞에 달린 모자 파우치를 받쳐 올리고, 작은 흰 고리가 맞닿는 자리와 백팩 쪽 띠를 봅니다.",
+      "model": "No.9007",
+      "color": "베이지",
+      "tags": [
+        "백팩",
+        "파우치",
+        "연결 고리"
+      ],
+      "coreQuestion": "모자 파우치가 백팩에 매달려 보일 때 흰 연결 고리가 맞물리는 자리와 가방 쪽 띠를 어떻게 확인할까?",
+      "editorialForm": "가방 사진에서 각 부분을 짚은 뒤 연결 고리의 접점을 읽는 부품 해설",
+      "related": "backpack-hanging-pouch-turns",
+      "productId": "coupang-42bfd784b3247c8b",
+      "url": "https://himawari.co.kr/story/backpack-cap-pouch-clasp-contact.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 10페이지의 9007 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-cap-pouch-clasp-contact.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-09/catalog-4.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-cap-pouch-clasp-contact.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-4.jpg",
+          "role": "멨을 때 파우치의 위치",
+          "alt": "AI 착용 연출. 짙은 코트에 베이지 백팩을 멘 사람과 가방 앞 왼쪽 모자 파우치",
+          "caption": "AI 착용 연출. 가방을 메면 모자 파우치와 흰 고리가 앞면 한쪽에 놓입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-9007-hero.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.9007 Beige, 28 cm wide x 40 cm tall x 17 cm deep, original cream/beige body, coral-pink bottom strip and zip tags, single cream horizontal front zipper, both beige vertical front bands, coral-brim mini baseball cap pouch and white clasp on viewer left, central white Himawari wordmark, keep the exact frontal geometry and pocket lines. Excellent autumn-winter Korean streetwear lifestyle photograph of a fictional adult East Asian woman in a muted navy wool coat at a subway concourse window, stylish bob, natural movement, rear three-quarter torso-to-upper-thigh framing. She wears this exact beige backpack with both beige straps. The backpack's front and the little matching baseball cap pouch with coral brim hang in the exact location from a small white clasp on front viewer left, both clearly legible. Closed bag. Bag fills about half the frame height. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "베이지 몸통, 코럴 바닥과 지퍼 손잡이 및 모자 챙, 흰 연결 고리 왼쪽, 흰 가운데 로고와 가로 앞지퍼 보존. 양쪽 어깨끈과 인체 대비 비율 확인.",
+          "generatedSha256": "df3b7d78ca4fb181970ac1f332cfd3a785e9a5fc5de52eaafc0272b7a1b3710c"
+        },
+        {
+          "image": "assets/story/backpack-cap-pouch-clasp-contact-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-4.jpg",
+          "role": "흰 고리와 가방 띠의 접점",
+          "alt": "AI 연출. 베이지 백팩의 앞면 손잡이 띠와 흰 고리에 매달린 코럴색 챙 모자 파우치",
+          "caption": "AI 연출. 모자 위에서부터 흰 고리와 베이지색 띠가 만나는 곳을 따라가 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-9007-detail.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.9007 Beige, 28 cm wide x 40 cm tall x 17 cm deep, original cream/beige body, coral-pink bottom strip and zip tags, single cream horizontal front zipper, both beige vertical front bands, coral-brim mini baseball cap pouch and white clasp on viewer left, central white Himawari wordmark, keep the exact frontal geometry and pocket lines. Close, upright frontal three-quarter natural editorial still life showing the fully attached, untouched white clasp and whole mini baseball cap pouch, upper front handle tabs and pocket region of this exact beige backpack on a matte wood table. Main bag centered and facing camera, lit gently from viewer left. No hands or extra hardware. Show clasp against beige clear enough to visually locate its closure, keep pouch attached just as reference. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "앞면 띠 두 줄, 두 흰 점, 아래 가로지퍼, 왼쪽 장식과 흰 고리 위치 확인. 닫힌 상태의 부품 배치만 참고.",
+          "generatedSha256": "d791f053c45b566c32638cc7fd44891d255fe36dab795607f26eaf60e5a1781c"
+        },
+        {
+          "image": "assets/story/backpack-cap-pouch-clasp-contact-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-09/catalog-4.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9007 베이지 백팩의 앞면",
+          "caption": "No.9007 베이지 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-42bfd784b3247c8b/main-GORqso7CScHtD1TDA6lu5fnlyuxlsj.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2581
+    },
+    {
+      "id": "backpack-curved-front-zip-side-clearance",
+      "title": "벽 옆에 세운 백팩, 곡선 지퍼를 열 때 손은 어디로 들어갈까",
+      "summary": "No.1208 민트의 마주 보는 곡선 지퍼를 예로, 벽 옆 선반에서 손잡이를 잡을 자리와 물건을 꺼낼 공간을 살펴봅니다.",
+      "model": "No.1208",
+      "color": "민트",
+      "tags": [
+        "백팩",
+        "곡선 지퍼",
+        "앞주머니"
+      ],
+      "coreQuestion": "곡선 지퍼 앞주머니가 둘인 백팩을 벽 옆 선반에 세웠을 때 손잡이를 잡고 손과 물건을 넣고 뺄 자리를 어떻게 확인할까?",
+      "editorialForm": "벽이 오른쪽인 경우와 좌우가 바뀐 경우를 비교하는 배치 안내",
+      "related": "backpack-left-right-front-pockets",
+      "productId": "coupang-8f1a698ef69afd63",
+      "url": "https://himawari.co.kr/story/backpack-curved-front-zip-side-clearance.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-curved-front-zip-side-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-09/catalog-6.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-curved-front-zip-side-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-6.jpg",
+          "role": "벽 옆 선반에서 가방이 차지하는 자리",
+          "alt": "AI 연출. 도서관의 흰 옆판에 가까이 놓인 민트 백팩과 앞면의 검은 곡선 지퍼 두 줄",
+          "caption": "AI 연출. 한쪽에 벽이 있으면 가방이 놓이는 자리와 손이 들어갈 자리를 함께 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-1208-hero.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.1208 Mint, 29 cm wide x 40 cm tall x 17 cm deep, pale cool mint body, matching upright carry handles tied by black band, two black rivets per front tab, centered small black Himawari logo, two curved symmetrical black front zippers, two pulls, black shoulder straps with black buckles and black accents at the side pockets. No added pockets or straps. Editorial lifestyle still life in a quiet Korean library, straight eye-level front three-quarter view of this exact mint backpack upright on a pale wood shelf beside the end of a white vertical cabinet wall, wall at camera right with visible small clear gap. Opposite side has lots of open access space. Both front pockets closed; show both mirror curved black zipper traces and black pulls. No person, no other bag. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "민트 몸통, 검은 곡선 지퍼 두 줄과 손잡이, 검은 중앙 로고, 민트 윗손잡이와 검은 끈·버클, 손잡이 탭마다 검은 리벳 두 개 확인.",
+          "generatedSha256": "8b35e386ad9f0010df4fb3faa5547d985038f322c72aa824b5f52ad7e1eb1086"
+        },
+        {
+          "image": "assets/story/backpack-curved-front-zip-side-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-09/catalog-6.jpg",
+          "role": "높은 시점에서 곡선 지퍼의 길 비교",
+          "alt": "AI 연출. 위에서 비스듬히 본 민트 백팩의 앞주머니 지퍼 두 줄과 오른쪽 흰 벽",
+          "caption": "AI 연출. 두 지퍼는 윗부분에서는 바깥쪽에 놓이고 아래로 내려가며 가운데에 가까워집니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-09/generated-1208-detail.png",
+          "prompt": "Using the supplied product photo as the strict source for the bag, create one new realistic landscape 3:2 article photograph. No.1208 Mint, 29 cm wide x 40 cm tall x 17 cm deep, pale cool mint body, matching upright carry handles tied by black band, two black rivets per front tab, centered small black Himawari logo, two curved symmetrical black front zippers, two pulls, black shoulder straps with black buckles and black accents at the side pockets. No added pockets or straps. Photograph from higher, slightly off-center forty-five degree above the front of this exact mint backpack on a desk. Both closed mirrored curved black zippers visible, with viewer-left pull and surrounding front bulge leading composition, plus front center label, mint handle and black shoulder straps partly visible behind. Figure-free graphic detail, side lighting and surface distance to a plain vertical board several inches at frame edge. Do not open or invent pocket interior. Product accuracy above styling, natural photographic perspective. Do not add lettering, props with readable text, graphics, instructional labels, borders or watermarks.",
+          "generator": "imagegen",
+          "fidelityNotes": "검은 손잡이가 양쪽 윗부분에 있고 곡선이 안쪽을 향하며 색상, 로고, 윗손잡이, 검은 어깨끈과 옆주머니 검은 띠 일치. 사이드와 깊이 비율 확인.",
+          "generatedSha256": "79e8247dc7a8d3e5cab07a598b29ba6c0aee3f92f6c96d4fbfbe2d79cee2bc4c"
+        },
+        {
+          "image": "assets/story/backpack-curved-front-zip-side-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-09/catalog-6.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1208 민트 백팩의 앞면",
+          "caption": "No.1208 민트 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8f1a698ef69afd63/main-xYOdLv3elmRJvQmHsLKYbMydDAYlsv.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2608
+    }
+  ]
+}
