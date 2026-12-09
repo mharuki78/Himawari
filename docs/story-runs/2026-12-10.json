@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-10",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-10T07:59:42.682+09:00",
+    "scheduledAt": "2026-12-10T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-10T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "cf96db61249f43b43e6c5f88adba59e25a268b09",
+  "publicationBaselineEvidence": "backups/story-2026-12-10/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-10.deployment.json",
+  "posts": [
+    {
+      "id": "laptop-pouch-handle-inside-backpack",
+      "title": "노트북 파우치를 백팩에 넣을 때 손잡이는 어디로 둘까",
+      "summary": "No.2513 민트의 줄 손잡이와 양쪽 연결 부품을 살펴봅니다. 파우치를 백팩에 넣고 닫은 뒤 다시 꺼낼 때 줄이 놓일 자리도 정해 봅니다.",
+      "model": "No.2513",
+      "color": "민트",
+      "tags": [
+        "노트북 파우치",
+        "백팩",
+        "손잡이"
+      ],
+      "coreQuestion": "줄 손잡이가 달린 노트북 파우치를 백팩에 옮겨 넣을 때 줄과 연결 부품을 어느 면에 두어야 지퍼를 닫고 다시 꺼내기 쉬울까?",
+      "editorialForm": "공용 책상에서 두 가방을 펼친 후 닫고 다시 꺼내는 동작을 따라가는 장면 기록",
+      "related": "laptop-pouch-meeting-room",
+      "productId": "coupang-6c09e607c31fa331",
+      "url": "https://himawari.co.kr/story/laptop-pouch-handle-inside-backpack.html",
+      "dimensionsCm": {
+        "width": 36.5,
+        "height": 28,
+        "depth": 2
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 11페이지의 2513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/laptop-pouch-handle-inside-backpack.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-10/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/laptop-pouch-handle-inside-backpack.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-1.jpg",
+          "role": "두 가방을 작업대에 함께 놓는 상황",
+          "alt": "AI 연출. 공용 책상에서 검은 백팩 옆에 민트색 노트북 파우치를 줄 손잡이로 든 모습",
+          "caption": "AI 연출. 파우치를 백팩에 넣기 전 줄 손잡이와 두 가방의 입구를 함께 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-2513-hero.png",
+          "prompt": "Create one natural editorial photograph, landscape 3:2. The reference is the strict verified product photo. No.2513 Mint laptop pouch, 36.5 × 28 × 2 cm. Mint face with unchanged quilted motif, slim closed black piping and zipper, centered embroidered navy Himawari wordmark, navy braided arch handle linked on both original top corners with small silver clips, original dangling braid ends at viewer left. It is a thin laptop sleeve, not a tall bag. No pockets or additions. An adult in a charcoal cardigan and dark blue jeans prepares to put this exact closed pouch inside a plain tall dark gray backpack, in a quiet shared workspace. They hold the closed mint pouch upright by its rope handle beside the unbranded outer backpack, both completely separate outside each other, at a roomy pale birch desk. Chest-to-hip crop, shot from front quarter, bag dominates while spatial relationship is evident. No depiction of actual fit. Use realistic camera perspective; do not add graphics, brand names, text or watermarks except the unchanged existing product labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "민트 직사각 몸통과 검정 테두리, 누빔 무늬, 중앙 남색 로고와 양쪽 은색 연결부, 남색 줄 손잡이와 왼쪽 매듭 아래 두 줄의 비율 및 위치를 원본과 대조했다.",
+          "generatedSha256": "2075eba07b3b1a6d7a9e443b180346091c02e3b3cca2b105a96d1366e245c04a"
+        },
+        {
+          "image": "assets/story/laptop-pouch-handle-inside-backpack-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-1.jpg",
+          "role": "파우치의 줄 손잡이와 금속 연결부",
+          "alt": "AI 연출. 책상에 눕힌 민트색 노트북 파우치의 짙은 줄 손잡이와 양끝 은색 연결부",
+          "caption": "AI 연출. 줄을 어디에 접어 둘지 보려면 손잡이의 양쪽 끝도 같이 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-2513-detail.png",
+          "prompt": "Create one natural editorial photograph, landscape 3:2. The reference is the strict verified product photo. No.2513 Mint laptop pouch, 36.5 × 28 × 2 cm. Mint face with unchanged quilted motif, slim closed black piping and zipper, centered embroidered navy Himawari wordmark, navy braided arch handle linked on both original top corners with small silver clips, original dangling braid ends at viewer left. It is a thin laptop sleeve, not a tall bag. No pockets or additions. Close slightly elevated diagonal still life. Closed mint pouch lies flat on a clean matte ash desk while the braided handle and both attached clips are visible and the cords rest beside the edge, with the separate unbranded outer backpack just partly in soft focus at edge of frame. Keep both fixtures visibly attached at top corners. Focus on the hardware and pouch edge. Use realistic camera perspective; do not add graphics, brand names, text or watermarks except the unchanged existing product labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "위에서 비스듬히 본 몸통과 밝은 민트색, 검정 테두리, 누빔, 로고, 줄 재질과 양끝 모서리 연결, 열린 포켓이 생기지 않았음을 확인했다.",
+          "generatedSha256": "f388dfd3498ea98e309698115d06b871c1bc9a8d8530a5f26193774848a72998"
+        },
+        {
+          "image": "assets/story/laptop-pouch-handle-inside-backpack-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-10/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.2513 민트 노트북 파우치의 앞면",
+          "caption": "No.2513 민트 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c09e607c31fa331/main-6gVCtxywyhvmUsVIGgVwZKV6MYXaHZ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2701
+    },
+    {
+      "id": "backpack-crossbody-front-connection-photo",
+      "title": "백팩 앞에 달린 크로스백, 사진에서 연결부는 어디를 볼까",
+      "summary": "No.0403 민트의 상품 사진에서 작은 가방의 테두리와 본체에 닿는 곳을 살펴봅니다. 따로 멜 가방을 고를 때 더 필요한 사진도 짚습니다.",
+      "model": "No.0403",
+      "color": "민트",
+      "tags": [
+        "백팩",
+        "크로스백",
+        "연결부"
+      ],
+      "coreQuestion": "백팩 앞에 겹쳐 있는 작은 크로스백이 본체와 어디에서 연결되는지 상품 사진에서 어떤 순서로 살필까?",
+      "editorialForm": "판매 사진에서 확인할 수 있는 부분을 질문별로 짚는 사진 판독 문답",
+      "related": "backpack-detachable-shoulder-bag-spec",
+      "productId": "coupang-ae9fd0c86784de82",
+      "url": "https://himawari.co.kr/story/backpack-crossbody-front-connection-photo.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "image": "assets/story/backpack-crossbody-front-connection-photo.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-10/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-crossbody-front-connection-photo.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-2.jpg",
+          "role": "착용 중 본체 앞의 작은 가방 위치",
+          "alt": "AI 착용 연출. 짙은 코트 위에 멘 민트색 백팩 앞에 검은 테두리의 작은 가방이 달린 모습",
+          "caption": "AI 착용 연출. 백팩 앞에 얹힌 작은 가방의 윤곽과 위쪽 연결 위치를 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-0403-hero.png",
+          "prompt": "Create one natural editorial photograph, landscape 3:2. The reference is the strict verified product photo. No.0403 Mint backpack, 28 × 40 × 17 cm, mint rectangular rounded body, black carry handles and black shoulder straps, black bottom border, exact pale mint rectangular front small bag with dark edging, little round black detail above centered black label, small black link at top between front piece and the backpack, black brand patch behind lower right, side slip pocket and black hardware. Keep small bag attached with exact visible details. Do not invent buckles, additional straps, or hidden connectors. Fictional stylish Korean adult in a dark coat and pale shirt standing at an arcade transit stop, wearing this exact backpack on both black shoulder straps. Shoulder-to-hip three-quarter rear view, person glances across the sunlit walkway in natural posture. Product occupies half the height, front small bag squarely visible, no other bag with the person, realistic lighting. Use realistic camera perspective; do not add graphics, brand names, text or watermarks except the unchanged existing product labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "민트 본체의 각진 형태와 검은 어깨끈 두 줄, 윗손잡이, 밑단, 옆주머니, 앞에 나온 작은 가방의 검은 가장자리와 검은 로고 위치를 확인했다.",
+          "generatedSha256": "7285b9990d326deb6666e4f3fbdd4c41f17186f0693f11eb3365a23eba09a656"
+        },
+        {
+          "image": "assets/story/backpack-crossbody-front-connection-photo-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-2.jpg",
+          "role": "작은 가방의 상단 연결과 경계",
+          "alt": "AI 연출. 정면에서 본 민트 백팩의 작은 가방 위 검은 연결부와 두 개의 검은 브랜드 패치",
+          "caption": "AI 연출. 작은 몸통 위 검은 부품과 그 뒤 본체의 경계를 구분해 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-0403-detail.png",
+          "prompt": "Create one natural editorial photograph, landscape 3:2. The reference is the strict verified product photo. No.0403 Mint backpack, 28 × 40 × 17 cm, mint rectangular rounded body, black carry handles and black shoulder straps, black bottom border, exact pale mint rectangular front small bag with dark edging, little round black detail above centered black label, small black link at top between front piece and the backpack, black brand patch behind lower right, side slip pocket and black hardware. Keep small bag attached with exact visible details. Do not invent buckles, additional straps, or hidden connectors. Slightly elevated close front view on ivory-painted wood, still life facing directly toward the camera with central top link that joins the small front piece and its piping visibly clear, both labels in original positions, closed bag and small piece untouched. Include enough of the fabric face and base strip to orient the viewer. Side natural light, neutral studio texture. Use realistic camera perspective; do not add graphics, brand names, text or watermarks except the unchanged existing product labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "정면에 보이는 작은 가방 테두리와 둥근 검은 부분, 위쪽 연결 자리, 본체와 작은 가방의 각 로고, 검은 손잡이와 밑단, 민트 원단 색과 포켓 위치를 대조했다.",
+          "generatedSha256": "8247d7ee4ae86c426d5e1c32c677df4f8030db9ec724fff198adc441a18fb904"
+        },
+        {
+          "image": "assets/story/backpack-crossbody-front-connection-photo-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-10/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0403 민트 백팩의 앞면",
+          "caption": "No.0403 민트 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2699
+    },
+    {
+      "id": "backpack-rain-cover-front-pocket-access",
+      "title": "백팩에 레인커버를 씌운 채 앞주머니를 열 수 있을까",
+      "summary": "No.9290의 앞주머니 지퍼를 예로 듭니다. 레인커버가 여밈을 가렸을 때 가방을 받칠 곳과 물건을 꺼낼 순서를 살펴봅니다.",
+      "model": "No.9290",
+      "color": "블랙",
+      "tags": [
+        "백팩",
+        "레인커버",
+        "앞주머니"
+      ],
+      "coreQuestion": "백팩 앞주머니 지퍼가 레인커버에 가려졌을 때 어디에 가방을 두고 커버와 여밈을 움직일까?",
+      "editorialForm": "지붕 아래에서 가방을 받칠 수 있는 경우와 이동을 이어가는 경우를 가른 상황별 안내",
+      "related": "backpack-raincover-fit-coverage",
+      "productId": "coupang-4861cd80cf7fce0c",
+      "url": "https://himawari.co.kr/story/backpack-rain-cover-front-pocket-access.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 42,
+        "depth": 18
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 42페이지의 9290 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-rain-cover-front-pocket-access.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-10/catalog-5.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-rain-cover-front-pocket-access.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-5.jpg",
+          "role": "비를 피해 가방을 둘 자리",
+          "alt": "AI 연출. 비 오는 바깥이 보이는 지붕 아래에서 검은 백팩 옆에 접힌 레인커버를 놓은 모습",
+          "caption": "AI 연출. 지붕 아래의 받침에 가방을 세우고 커버를 옆에 둔 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-9290-hero.png",
+          "prompt": "Create one natural editorial photograph, landscape 3:2. The reference is the strict verified product photo. No.9290 black backpack, exterior 30 × 42 × 18 cm. Exact curved top and black webbing top loop, both black shoulder straps, white rectangular Himawari wordmark at upper front and one thin white horizontal zipper on lower front pocket with white pull at viewer left. Small pale hardware on both sides per original, black plain fabric, identical proportions. No new patches, no pockets or straps. Quiet covered transit waiting area on a drizzly day. Closed backpack stands upright on a long dry stone bench, with a separate soft folded muted slate rain cover laid flat next to it without touching the bag. Front oblique medium view shows the white zip and covered location / outdoor wet pavement can be seen in distance, backpack in sharp focus and completely dry. Do not fit the cover to the bag. Use realistic camera perspective; do not add graphics, brand names, text or watermarks except the unchanged existing product labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 곡선 몸통, 윗쪽 흰 로고, 낮은 가로 흰색 앞주머니 지퍼와 왼쪽 손잡이, 양옆의 밝은 부품 및 상단 검은 손잡이와 어깨끈을 원본과 대조했다.",
+          "generatedSha256": "68233ac3e0ac769d8c71bd51b7a58af9fb6ee7c8aba05b62d0120ad5a9c54f24"
+        },
+        {
+          "image": "assets/story/backpack-rain-cover-front-pocket-access-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-10/catalog-5.jpg",
+          "role": "앞주머니의 흰 가로 지퍼 위치",
+          "alt": "AI 연출. 검은 백팩의 앞주머니를 비스듬히 본 흰색 지퍼와 왼쪽 지퍼 손잡이",
+          "caption": "AI 연출. 커버를 들어 올리기 전 앞주머니 지퍼가 어느 높이에 있는지 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-10/generated-9290-detail.png",
+          "prompt": "One photorealistic 3:2 landscape editorial detail, cropped tight from above at 35 degrees. Match the provided Himawari No.9290 Black exactly. Its exterior is 30 by 42 by 18 cm. Show only the original lower front and upper center, from the viewer-left diagonal so the bright white horizontal front-pocket zipper runs diagonally across the frame and its white pull exactly at viewer-left is large and sharply legible. Show the white original Himawari rectangular logo, part of the rounded black top and both pale side buckles where naturally visible. Visible original seams, black fabric, white zip and slider shape and orientation are essential. The bag is upright against a plain dry bench, camera very close, and tabletop in an opposite diagonal at the far bottom edge. In a far corner of the frame a separate slate-gray folded rain cover is recognisable. Keep front fabric geometry faithful, no invented hardware, straps, lettering or accessories. Some bag perimeter may naturally extend beyond the frame; particular emphasis on zipper path and the nearby edge of the folded cover. Indirect cool daylight with a gentle shadow, unlike a wide straight-on product portrait.",
+          "generator": "imagegen",
+          "fidelityNotes": "흰색 앞주머니 지퍼 선과 왼쪽 손잡이, 검은 원단, 원본 로고와 옆 부품의 위치를 비교했다. 분리된 커버가 가방 구조를 가리지 않는다.",
+          "generatedSha256": "1da389695aca8d743befe6b775b3a2ca97259b3a47e931ac800025d4a41d2122"
+        },
+        {
+          "image": "assets/story/backpack-rain-cover-front-pocket-access-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-10/catalog-5.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9290 블랙 백팩의 앞면",
+          "caption": "No.9290 블랙 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4861cd80cf7fce0c/main-yXSjjIlJ9Fo5IBOAANpwjCu50SK8rJ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2858
+    }
+  ]
+}

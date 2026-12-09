@@ -1,5 +1,74 @@
 [
   {
+    "id": "laptop-pouch-handle-inside-backpack",
+    "title": "노트북 파우치를 백팩에 넣을 때 손잡이는 어디로 둘까",
+    "date": "2026-12-10",
+    "summary": "No.2513 민트의 줄 손잡이와 양쪽 연결 부품을 살펴봅니다. 파우치를 백팩에 넣고 닫은 뒤 다시 꺼낼 때 줄이 놓일 자리도 정해 봅니다.",
+    "description": "No.2513 민트의 줄 손잡이와 양쪽 연결 부품을 살펴봅니다. 파우치를 백팩에 넣고 닫은 뒤 다시 꺼낼 때 줄이 놓일 자리도 정해 봅니다.",
+    "tags": [
+      "노트북 파우치",
+      "백팩",
+      "손잡이"
+    ],
+    "image": "../assets/story/laptop-pouch-handle-inside-backpack.webp",
+    "imageAlt": "AI 연출. 공용 책상에서 검은 백팩 옆에 민트색 노트북 파우치를 줄 손잡이로 든 모습",
+    "images": [
+      "../assets/story/laptop-pouch-handle-inside-backpack.webp",
+      "../assets/story/laptop-pouch-handle-inside-backpack-detail.webp",
+      "../assets/story/laptop-pouch-handle-inside-backpack-reference.webp"
+    ],
+    "url": "laptop-pouch-handle-inside-backpack.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "공용 책상에서 두 가방을 펼친 후 닫고 다시 꺼내는 동작을 따라가는 장면 기록",
+    "coreQuestion": "줄 손잡이가 달린 노트북 파우치를 백팩에 옮겨 넣을 때 줄과 연결 부품을 어느 면에 두어야 지퍼를 닫고 다시 꺼내기 쉬울까?"
+  },
+  {
+    "id": "backpack-crossbody-front-connection-photo",
+    "title": "백팩 앞에 달린 크로스백, 사진에서 연결부는 어디를 볼까",
+    "date": "2026-12-10",
+    "summary": "No.0403 민트의 상품 사진에서 작은 가방의 테두리와 본체에 닿는 곳을 살펴봅니다. 따로 멜 가방을 고를 때 더 필요한 사진도 짚습니다.",
+    "description": "No.0403 민트의 상품 사진에서 작은 가방의 테두리와 본체에 닿는 곳을 살펴봅니다. 따로 멜 가방을 고를 때 더 필요한 사진도 짚습니다.",
+    "tags": [
+      "백팩",
+      "크로스백",
+      "연결부"
+    ],
+    "image": "../assets/story/backpack-crossbody-front-connection-photo.webp",
+    "imageAlt": "AI 착용 연출. 짙은 코트 위에 멘 민트색 백팩 앞에 검은 테두리의 작은 가방이 달린 모습",
+    "images": [
+      "../assets/story/backpack-crossbody-front-connection-photo.webp",
+      "../assets/story/backpack-crossbody-front-connection-photo-detail.webp",
+      "../assets/story/backpack-crossbody-front-connection-photo-reference.webp"
+    ],
+    "url": "backpack-crossbody-front-connection-photo.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "판매 사진에서 확인할 수 있는 부분을 질문별로 짚는 사진 판독 문답",
+    "coreQuestion": "백팩 앞에 겹쳐 있는 작은 크로스백이 본체와 어디에서 연결되는지 상품 사진에서 어떤 순서로 살필까?"
+  },
+  {
+    "id": "backpack-rain-cover-front-pocket-access",
+    "title": "백팩에 레인커버를 씌운 채 앞주머니를 열 수 있을까",
+    "date": "2026-12-10",
+    "summary": "No.9290의 앞주머니 지퍼를 예로 듭니다. 레인커버가 여밈을 가렸을 때 가방을 받칠 곳과 물건을 꺼낼 순서를 살펴봅니다.",
+    "description": "No.9290의 앞주머니 지퍼를 예로 듭니다. 레인커버가 여밈을 가렸을 때 가방을 받칠 곳과 물건을 꺼낼 순서를 살펴봅니다.",
+    "tags": [
+      "백팩",
+      "레인커버",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-rain-cover-front-pocket-access.webp",
+    "imageAlt": "AI 연출. 비 오는 바깥이 보이는 지붕 아래에서 검은 백팩 옆에 접힌 레인커버를 놓은 모습",
+    "images": [
+      "../assets/story/backpack-rain-cover-front-pocket-access.webp",
+      "../assets/story/backpack-rain-cover-front-pocket-access-detail.webp",
+      "../assets/story/backpack-rain-cover-front-pocket-access-reference.webp"
+    ],
+    "url": "backpack-rain-cover-front-pocket-access.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "지붕 아래에서 가방을 받칠 수 있는 경우와 이동을 이어가는 경우를 가른 상황별 안내",
+    "coreQuestion": "백팩 앞주머니 지퍼가 레인커버에 가려졌을 때 어디에 가방을 두고 커버와 여밈을 움직일까?"
+  },
+  {
     "id": "backpack-drawcord-paper-handle-tangle",
     "title": "종이가방 손잡이가 백팩 조임끈에 걸렸을 때",
     "date": "2026-12-09",
