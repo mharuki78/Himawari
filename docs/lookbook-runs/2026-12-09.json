@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-09",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-09T09:00:34.549+09:00",
+    "scheduledAt": "2026-12-09T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-09/deployment.json",
+  "baselineCommit": "8acfdee59b978ded72ebcc81c60e1afcbff66fcf",
+  "baselineEvidence": "backups/lookbook-2026-12-09/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-09/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-09/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-09-everyday-124s",
+      "date": "2026-12-09",
+      "category": "everyday",
+      "title": "레코드 가게에서",
+      "model": "124S",
+      "color": "옐로우",
+      "productId": "coupang-89f32d8ebba306ec",
+      "scene": "한 손에 연노란 백팩을 들고 진열대의 음반을 넘겨 봐요.",
+      "alt": "AI 착용 연출. 버건디색 니트를 입고 연노란 No.124S 백팩을 손에 든 채 진열대에서 음반을 고르는 모습",
+      "image": "/assets/lookbook/2026-12-09-everyday-124s.webp",
+      "thumbnail": "/assets/lookbook/2026-12-09-everyday-124s-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close-handheld-activity",
+        "angle": "high-front-oblique",
+        "framing": "head-to-thigh",
+        "activity": "holding the backpack by its top handles while browsing records",
+        "setting": "record shop with wooden record bins"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-09/reference-124s.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-89f32d8ebba306ec/main-RZbO1NbGDv0opC3TEzfRgp5JrIzNtG.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-89f32d8ebba306ec",
+      "dimensionsCm": [
+        22,
+        33,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 34페이지의 124S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-09/generated-124s.png",
+      "prompt": "Generate one realistic vertical 2:3 full-bleed street-style LookBook photograph, 1024×1536, no graphics. The attached product photo is the strict source: Himawari No.124S Yellow, a small backpack with verified exterior width 22 cm, height 33 cm, depth 14 cm. Reproduce the very pale butter-yellow body, compact taper, slim cinnamon-brown base, exact central black rectangular white Himawari wordmark, two single matching light-yellow carry handles joined by one small black wrap, two black round rivets on each handle tab, exact horizontal black front pocket zip with pull at viewer left, two open yellow side slip pockets, side zipper hardware; keep the genuine straps staying mostly behind the bag, no decoration or extra pockets. An elegant fictional Korean woman around 50 with short salt-and-pepper hair in a burgundy knit and dark charcoal slacks browses unsleeved record-bin dividers in a small modern Seoul record shop. One hand near a plain record sleeve, other hand carries the bag by its paired original short top handles, kept in its normal upright position directly at hip, front and brown base visible. Natural two-handed anatomy, show one hand for each job, no duplicate fingers, straps clear of the floor. Shot from a deliberately raised camera, about 30° downward, oblique front-side view with chest-to-upper-thigh framing, face edge can appear naturally toward the top but focus is hands, bin and bag. Bag fills roughly 38% of the frame height, consistent with actual dimensions. Warm window light, textured sleeves and casually styled clothes, candid Korean street editorial. Integrate real surroundings, mute sleeve artwork and keep all shop lettering blurred. Preserve the bag design and original logo above everything.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물을 나란히 보고 연노랑 본체, 갈색 밑단, 중앙 검은 Himawari 패치, 리벳 두 개씩 달린 손잡이 탭, 검은 가로 지퍼와 왼쪽 지퍼 손잡이, 양쪽 주머니와 옆 여밈을 확인했다. 손이 잡은 중앙 손잡이 띠와 가방 뒤 어깨끈은 이 각도에서 일부 가려진다. 손가락과 그립이 자연스럽고 소형 백팩의 비율이 원본 치수에 맞는다.",
+      "generatedSha256": "25cd477bf2997def3ae66fd937af91c00634e9d3ed7b074b99756f45540f8854"
+    },
+    {
+      "id": "2026-12-09-city-9018",
+      "date": "2026-12-09",
+      "category": "city",
+      "title": "야외 공연장 통로",
+      "model": "9018",
+      "color": "그레이",
+      "productId": "coupang-e83b4d0462ee81cf",
+      "scene": "회색 백팩을 멘 채 계단식 객석 옆 통로를 지나가요.",
+      "alt": "AI 착용 연출. 검은 재킷과 청바지에 회색 No.9018 백팩을 메고 야외 공연장 통로를 걷는 모습",
+      "image": "/assets/lookbook/2026-12-09-city-9018.webp",
+      "thumbnail": "/assets/lookbook/2026-12-09-city-9018-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental-full-body-walking",
+        "angle": "low-side-rear-three-quarter",
+        "framing": "full-body",
+        "activity": "walking across the curved aisle wearing both backpack straps",
+        "setting": "sunlit outdoor concrete amphitheater"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-09/reference-9018.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e83b4d0462ee81cf/main-QIfoQAKslZdolC7IpPm7GLwapMvxAk.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-e83b4d0462ee81cf",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 40페이지의 9018 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-09/generated-9018.png",
+      "prompt": "Generate a realistic 2:3 portrait-format LookBook photograph 1024×1536. Reference is the exact Himawari No.9018 Grey backpack, confirmed exterior 28 cm width × 40 cm height × 17 cm depth. Keep all proportions, grey face color and black upper edge and bottom, beige shoulder straps and tan sides, pair of grey top handles joined by small tan band, upper handle metal rings with tan stitched tabs, horizontal gray zip above lower pouch, large taupe flap and gray front pouch, centered rectangular beige Himawari label, two tan front straps each with exactly one silver buckle and one top rivet. No invented pockets, markings, or attachment. Full human scale. A stylish fictional Korean man in his late twenties, charcoal cropped jacket with visible light gray hem, straight dark indigo jeans, casual neutral trainers, crosses a side aisle in a contemporary open-air concrete amphitheater in winter sunlight. Wears the bag on both original beige shoulder straps. Candid mid-step in side/rear-three-quarter, not straight rear. Bag faces viewer enough to clearly show front flap, both straps and centered original logo, dimensions relative to adult torso, not oversized. Camera low at about waist height from several meters away with a moderate telephoto editorial look, full body with both shoes, back and face three-quarter profile visible and surrounding stepped seating prominent as layered graphic lines. Product occupies about one quarter of the frame height; face in candid side profile, no posing for the camera. Muted pale cement, blue winter shadows, long graphic sunlight, no railing or signage in front of the bag. Documentary fashion, no text except the authentic brand label, no watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물의 회색 앞판, 상하단의 검은 테두리, 베이지 어깨끈과 옆주머니, 회색 손잡이와 베이지 연결 띠, 은색 링, 상단 가로 지퍼, 아래 덮개와 로고, 은색 버클 두 개 및 세로 띠를 직접 대조했다. 앞 포켓 형태와 몸통 비율이 유지됐고 어깨끈 두 줄의 움직임과 전신의 걸음이 자연스럽다.",
+      "generatedSha256": "924b5845bfe7355599783d639eb99ce646e66a81ba99211fed4637f420d3da4f"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-09/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-09/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-09/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-09/accepted-images.json"
+}

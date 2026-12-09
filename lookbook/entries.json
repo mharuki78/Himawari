@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-09-everyday-124s",
+    "date": "2026-12-09",
+    "category": "everyday",
+    "title": "레코드 가게에서",
+    "model": "124S",
+    "color": "옐로우",
+    "productId": "coupang-89f32d8ebba306ec",
+    "scene": "한 손에 연노란 백팩을 들고 진열대의 음반을 넘겨 봐요.",
+    "alt": "AI 착용 연출. 버건디색 니트를 입고 연노란 No.124S 백팩을 손에 든 채 진열대에서 음반을 고르는 모습",
+    "image": "/assets/lookbook/2026-12-09-everyday-124s.webp",
+    "thumbnail": "/assets/lookbook/2026-12-09-everyday-124s-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-09-city-9018",
+    "date": "2026-12-09",
+    "category": "city",
+    "title": "야외 공연장 통로",
+    "model": "9018",
+    "color": "그레이",
+    "productId": "coupang-e83b4d0462ee81cf",
+    "scene": "회색 백팩을 멘 채 계단식 객석 옆 통로를 지나가요.",
+    "alt": "AI 착용 연출. 검은 재킷과 청바지에 회색 No.9018 백팩을 메고 야외 공연장 통로를 걷는 모습",
+    "image": "/assets/lookbook/2026-12-09-city-9018.webp",
+    "thumbnail": "/assets/lookbook/2026-12-09-city-9018-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-08-everyday-0423",
     "date": "2026-12-08",
     "category": "everyday",
