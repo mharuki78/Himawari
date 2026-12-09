@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-10T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-10T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "cf96db61249f43b43e6c5f88adba59e25a268b09",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c09e607c31fa331/main-6gVCtxywyhvmUsVIGgVwZKV6MYXaHZ.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2701
+      "publicationStatus": "verified",
+      "bodyChars": 2701,
+      "publication": {
+        "publishedAt": "2026-12-09T23:16:45.406Z",
+        "modifiedAt": "2026-12-09T23:16:45.406Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "articleSha256": "8568e95429441f7a14333d9c4d8d4bd97654d94e7ce7cfc479b5ac69c8025d6d"
+      }
     },
     {
       "id": "backpack-crossbody-front-connection-photo",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2699
+      "publicationStatus": "verified",
+      "bodyChars": 2699,
+      "publication": {
+        "publishedAt": "2026-12-09T23:16:45.406Z",
+        "modifiedAt": "2026-12-09T23:16:45.406Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "articleSha256": "b21b15a95ab0a468d244ef5a6bc3b54543dc9ef8bfedaa206cb44d6b2a0eeae8"
+      }
     },
     {
       "id": "backpack-rain-cover-front-pocket-access",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4861cd80cf7fce0c/main-yXSjjIlJ9Fo5IBOAANpwjCu50SK8rJ.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2858
+      "publicationStatus": "verified",
+      "bodyChars": 2858,
+      "publication": {
+        "publishedAt": "2026-12-09T23:16:45.406Z",
+        "modifiedAt": "2026-12-09T23:16:45.406Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-10/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-10/first-deployment-history.json",
+        "articleSha256": "0d4332073a46116d9aa19baba3625a71299f84ed075d23068469033ec12e3c9d"
+      }
     }
   ]
 }
