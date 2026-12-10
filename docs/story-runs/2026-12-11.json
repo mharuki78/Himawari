@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-11T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-11T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "3f7ef8e8cc79198847e7420489439c812e1481ae",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9e8b28e0fab8e07a/main-wpAadi227TDPkjv9fuXx8jOOQVqiSn.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2649
+      "publicationStatus": "verified",
+      "bodyChars": 2649,
+      "publication": {
+        "publishedAt": "2026-12-10T23:15:13.765Z",
+        "modifiedAt": "2026-12-10T23:15:13.765Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "articleSha256": "b67d2fde4793ed2780dac2035906ad5b98e1a17f1bd0b0b1064f3a649136eb60"
+      }
     },
     {
       "id": "backpack-behind-door-clearance",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5984791b8c6c5fb2/main-eLSgNwsdKSc9Fgpg6vgF9FXMvc3jNr.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2596
+      "publicationStatus": "verified",
+      "bodyChars": 2596,
+      "publication": {
+        "publishedAt": "2026-12-10T23:15:13.765Z",
+        "modifiedAt": "2026-12-10T23:15:13.765Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "articleSha256": "275b5b3f32530fabbcd1d31af3426529cdcf7309cea9625662a9621611849af3"
+      }
     },
     {
       "id": "backpack-front-cradle-carry",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6a508e0278ce77c7/main-1wCnmPgXRW2CCzmKbnOnXIgW1j9CGH.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2668
+      "publicationStatus": "verified",
+      "bodyChars": 2668,
+      "publication": {
+        "publishedAt": "2026-12-10T23:15:13.765Z",
+        "modifiedAt": "2026-12-10T23:15:13.765Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-11/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-11/first-deployment-history.json",
+        "articleSha256": "b22708be16a650f94368f9289e4d33056874b3f3cc6e38d2f3216456ea83afbb"
+      }
     }
   ]
 }

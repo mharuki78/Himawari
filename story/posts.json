@@ -20,7 +20,10 @@
     "url": "backpack-packing-tape-residue.html",
     "author": "히마와리 편집팀",
     "editorialForm": "붙은 위치와 관리 문의를 묻고 답하는 문답",
-    "coreQuestion": "포장 테이프의 자국이 백팩 천에만 남았을 때와 지퍼나 봉제선에 걸쳤을 때, 무엇을 다르게 확인할까?"
+    "coreQuestion": "포장 테이프의 자국이 백팩 천에만 남았을 때와 지퍼나 봉제선에 걸쳤을 때, 무엇을 다르게 확인할까?",
+    "publishedAt": "2026-12-10T23:15:13.765Z",
+    "modifiedAt": "2026-12-10T23:15:13.765Z",
+    "dateModified": "2026-12-11"
   },
   {
     "id": "backpack-behind-door-clearance",
@@ -43,7 +46,10 @@
     "url": "backpack-behind-door-clearance.html",
     "author": "히마와리 편집팀",
     "editorialForm": "벽걸이와 문걸이의 움직임, 선반 대안을 맞춰 보는 비교",
-    "coreQuestion": "백팩을 방문 뒤에 보관할 때 벽에 걸거나 문에 걸면 각각 어느 위치에서 여닫을 여유를 확인할까?"
+    "coreQuestion": "백팩을 방문 뒤에 보관할 때 벽에 걸거나 문에 걸면 각각 어느 위치에서 여닫을 여유를 확인할까?",
+    "publishedAt": "2026-12-10T23:15:13.765Z",
+    "modifiedAt": "2026-12-10T23:15:13.765Z",
+    "dateModified": "2026-12-11"
   },
   {
     "id": "backpack-front-cradle-carry",
@@ -66,7 +72,10 @@
     "url": "backpack-front-cradle-carry.html",
     "author": "히마와리 편집팀",
     "editorialForm": "가방을 몸 앞으로 옮겨 받치고 다시 메는 동작을 시간순으로 따라가는 사용 기록",
-    "coreQuestion": "백팩을 잠시 몸 앞으로 옮겨 안을 때 앞포켓을 바깥에 둘지 몸 쪽에 둘지 어떤 순서로 판단할까?"
+    "coreQuestion": "백팩을 잠시 몸 앞으로 옮겨 안을 때 앞포켓을 바깥에 둘지 몸 쪽에 둘지 어떤 순서로 판단할까?",
+    "publishedAt": "2026-12-10T23:15:13.765Z",
+    "modifiedAt": "2026-12-10T23:15:13.765Z",
+    "dateModified": "2026-12-11"
   },
   {
     "id": "laptop-pouch-handle-inside-backpack",
