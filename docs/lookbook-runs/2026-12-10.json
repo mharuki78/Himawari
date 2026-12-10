@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-10",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-10T08:59:47.732+09:00",
+    "scheduledAt": "2026-12-10T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-10/deployment.json",
+  "baselineCommit": "16b41344c1ca61c8693ba798904454a0d03c7a49",
+  "baselineEvidence": "backups/lookbook-2026-12-10/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-10/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-10/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-10-everyday-1208",
+      "date": "2026-12-10",
+      "category": "everyday",
+      "title": "도예 작업실에서",
+      "model": "1208",
+      "color": "버건디",
+      "productId": "coupang-4c7e75a83bf2319b",
+      "scene": "버건디 백팩을 메고 선반에서 그릇을 꺼내요.",
+      "alt": "AI 착용 연출. 크림색 누빔 조끼에 버건디 No.1208 백팩을 메고 도예 작업실 선반의 그릇을 집는 뒷모습",
+      "image": "/assets/lookbook/2026-12-10-everyday-1208.webp",
+      "thumbnail": "/assets/lookbook/2026-12-10-everyday-1208-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close-wearable-activity",
+        "angle": "high-rear-oblique",
+        "framing": "head-to-hip",
+        "activity": "reaching for a ceramic bowl while wearing both backpack straps",
+        "setting": "ceramics studio with wooden drying shelves"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-10/reference-1208.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4c7e75a83bf2319b/main-wRdC3nOAX5jQex1M1Gikmke1lkafDR.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4c7e75a83bf2319b",
+      "dimensionsCm": [
+        29,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-10/generated-1208.png",
+      "prompt": "Create one full-bleed 2:3 portrait (1024×1536) for a Korean bag lookbook. High-oblique documentary close view across the back of a fictional Korean woman in her early 40s, dark hair tied high, cream quilted vest over navy long sleeves, standing at an indoor ceramics studio drying rack and reaching with her right hand toward a single pale ceramic bowl on the shelf. Camera high behind her from the rear-left, looking gently downward, tight from crown to waist. Her back is almost square to the camera so the full outer face of the bag is readable, including both shaped front pockets. Bag fills about 38–42 percent of frame height, worn on both shoulder straps, natural scale for 29cm wide × 40cm high × 17cm deep, against a bright simple studio with clean terracotta and neutral tones. Use the original precisely: Himawari No.1208 Burgundy, deep muted brick burgundy material, squared top and softly rounded base, two genuine short burgundy carry handles with small black central wrap and two black rivets per stitched rectangular strap tab, small centered rectangular black label with white Himawari wordmark, two distinctly mirrored front pouches each with curved black zipper along its inner edge and original metal pull toward the outside upper corner. Preserve both pockets as the reference shows them, vertical burgundy side pockets with a narrow dark edge, black shoulder straps with factory clips, top side zipper pulls as pictured. No new pockets, parts or hardware, no changes to the genuine mark. Image must be a clearly believable everyday moment, rear view from above, not a staged studio product portrait. Keep hands natural and never obscure front pockets. No signage, text overlay or watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성물을 직접 대조했다. 버건디 색과 각진 몸통, 손잡이 묶음과 탭마다 두 개의 리벳, 가운데 검은 로고, 앞주머니 두 개의 안쪽 곡선 지퍼와 손잡이 방향, 옆 포켓과 지퍼 부품을 확인했다. 검은 어깨끈과 버클이 두 줄 모두 보이며 가방의 가로세로 비율과 등에서 차지하는 크기가 확인된 외부 치수에 맞는다.",
+      "generatedSha256": "f0839ed2c8730ea2209a2ce60920b1157468f07dd1ebfef7a158050dd4c41d2e"
+    },
+    {
+      "id": "2026-12-10-city-1084h",
+      "date": "2026-12-10",
+      "category": "city",
+      "title": "스케이트 타기 전",
+      "model": "1084H",
+      "color": "오렌지",
+      "productId": "coupang-912f0aaa8d56d28b",
+      "scene": "빙상장 벤치에 앉아 스케이트 끈을 묶어요. 회색 플리스에 주황색 백팩을 멨어요.",
+      "alt": "AI 착용 연출. 회색 플리스에 주황색 No.1084H 백팩을 메고 빙상장 벤치에 앉아 스케이트 끈을 묶는 옆모습",
+      "image": "/assets/lookbook/2026-12-10-city-1084h.webp",
+      "thumbnail": "/assets/lookbook/2026-12-10-city-1084h-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental-seated-activity",
+        "angle": "low-side-rear-three-quarter",
+        "framing": "seated-full-body",
+        "activity": "tying an ice skate while seated and wearing both backpack straps",
+        "setting": "covered ice rink with a bench and snowy trees visible outside"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-10/reference-1084h.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8b5a3c53-c459-4f90-947a-961c43a0ff1a/main-jt9vitQqqTYVmJ6sQ1mDvMM6w1NfM7.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-912f0aaa8d56d28b",
+      "dimensionsCm": [
+        28.5,
+        39,
+        12
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-10/generated-1084h.png",
+      "prompt": "Create one realistic vertical full-bleed 2:3 photograph (1024×1536) for a Korean bag LookBook. A fictional adult Korean man about 28 in a light grey loose fleece and black trousers sits in profile at the end of a simple bench beside a covered outdoor ice rink before skating, bending slightly to tighten the laces on one white ice skate, his other skate rests on the mat. On both shoulders he wears the exact reference Himawari No.1084H Orange backpack, angled with the front fully readable from the camera-side rear three-quarter; camera positioned from the side/rear of the seated person, low at bench level, looking across, from about 4 meters. A medium-wide full seated figure, including skates and a large area of pale-blue rink beyond him through the low rink partition. Bag should occupy around one quarter of the height or slightly more, with true depth and 28.5 cm width × 39 cm height × 12 cm depth. Preserve the simple vivid muted orange rectangular body, brown base, original pair of brown woven carry handles joined by a small tan wrap, both long brown single handle tabs, exactly one centered beige round Himawari patch with orange inset and white Himawari letters, one large flat orange front pocket with its long horizontal upper protective orange lip and single tan pull at viewer left, and the correct tan long main zipper pull along the viewer-right lower side. Keep orange padded shoulder straps that transition to brown webbing, the original seams and the reference silhouette. No extra pocket, new hardware, invented writing, or glare over the logo. Natural winter daylight, textured real floor and crisp cool background. Keep the scene visually quiet, bag clearly identifiable, and hands with believable anatomy. No text overlay or added logos.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성물의 주황색 몸통과 갈색 밑단, 갈색 손잡이 두 개와 중앙 띠, 원형 히마와리 패치, 덮개 아래 왼쪽 손잡이가 달린 큰 앞주머니, 오른쪽 긴 지퍼 손잡이를 직접 비교했다. 주황색 어깨끈과 갈색 아래 끈의 연결이 보이며 가방의 폭과 높이, 깊이가 원본의 비율을 유지한다.",
+      "generatedSha256": "e6d0157a8b7a53d253116ea1c4d1a4e7a50b37d0f1e547b1c4cab8851257556d"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-10/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-10/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-10/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-10/accepted-images.json"
+}

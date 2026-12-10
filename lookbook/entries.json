@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-10-everyday-1208",
+    "date": "2026-12-10",
+    "category": "everyday",
+    "title": "도예 작업실에서",
+    "model": "1208",
+    "color": "버건디",
+    "productId": "coupang-4c7e75a83bf2319b",
+    "scene": "버건디 백팩을 메고 선반에서 그릇을 꺼내요.",
+    "alt": "AI 착용 연출. 크림색 누빔 조끼에 버건디 No.1208 백팩을 메고 도예 작업실 선반의 그릇을 집는 뒷모습",
+    "image": "/assets/lookbook/2026-12-10-everyday-1208.webp",
+    "thumbnail": "/assets/lookbook/2026-12-10-everyday-1208-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-10-city-1084h",
+    "date": "2026-12-10",
+    "category": "city",
+    "title": "스케이트 타기 전",
+    "model": "1084H",
+    "color": "오렌지",
+    "productId": "coupang-912f0aaa8d56d28b",
+    "scene": "빙상장 벤치에 앉아 스케이트 끈을 묶어요. 회색 플리스에 주황색 백팩을 멨어요.",
+    "alt": "AI 착용 연출. 회색 플리스에 주황색 No.1084H 백팩을 메고 빙상장 벤치에 앉아 스케이트 끈을 묶는 옆모습",
+    "image": "/assets/lookbook/2026-12-10-city-1084h.webp",
+    "thumbnail": "/assets/lookbook/2026-12-10-city-1084h-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-09-everyday-124s",
     "date": "2026-12-09",
     "category": "everyday",
