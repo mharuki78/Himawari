@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-11",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-11T08:01:21.203+09:00",
+    "scheduledAt": "2026-12-11T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-11T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "3f7ef8e8cc79198847e7420489439c812e1481ae",
+  "publicationBaselineEvidence": "backups/story-2026-12-11/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-11.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-packing-tape-residue",
+      "title": "백팩에 테이프 자국이 남았다면 어디에 닿았는지부터",
+      "summary": "No.124 오렌지의 앞포켓을 보며 포장 테이프가 몸판 천에 붙었을 때와 지퍼나 봉제선에 걸쳤을 때 확인할 곳을 짚습니다.",
+      "model": "No.124",
+      "color": "오렌지",
+      "tags": [
+        "백팩",
+        "가방 관리",
+        "지퍼"
+      ],
+      "coreQuestion": "포장 테이프의 자국이 백팩 천에만 남았을 때와 지퍼나 봉제선에 걸쳤을 때, 무엇을 다르게 확인할까?",
+      "editorialForm": "붙은 위치와 관리 문의를 묻고 답하는 문답",
+      "related": "backpack-fabric-care-guide",
+      "productId": "coupang-9e8b28e0fab8e07a",
+      "url": "https://himawari.co.kr/story/backpack-packing-tape-residue.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-packing-tape-residue.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-11/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-packing-tape-residue.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-1.jpg",
+          "role": "작업대 위의 테이프와 백팩",
+          "alt": "AI 연출. 주황색 백팩이 놓인 나무 작업대 왼쪽에 포장 테이프가 따로 놓인 모습",
+          "caption": "AI 연출. 주황색 몸판, 검은 앞포켓 지퍼, 갈색 밑단이 서로 다른 자리에 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-124-hero.png",
+          "prompt": "Landscape 3:2 at 1536×1024. On a light wood packing counter a closed orange backpack upright, full front and slight side visible at chest-level, with a separate strip of beige paper tape left on a piece of plain white cardboard 10 cm away on the counter. Neutral indirect window light, real-looking product editorial. Tape must not touch the backpack. No graphic text or human figures. Exact actual No.124 Orange backpack, verified exterior 28 cm wide × 40 cm high × 17 cm deep. Burnt orange rectangular body, tan-brown horizontal base strip, black wide shoulder straps, two orange arched top handles joined by the tiny black center wrap, two dark rivets per orange rectangular handle tab, small central black rectangle with faithful white Himawari logotype, a single large squared orange front pocket with horizontal black zipper and black pull at viewer-left, exact narrow matching side pockets, original black zipper ends. Every visible seam, proportion, logo and hardware belongs to the reference. Never invent a stain or change the bag. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "주황색 각진 몸통, 갈색 밑단, 검은 어깨끈과 가운데 손잡이 묶음, 탭마다 두 개의 리벳, 중앙 로고와 앞주머니 및 양옆 포켓을 원본과 직접 비교했다. 테이프는 가방에 닿지 않는다.",
+          "generatedSha256": "2a8fc7d418649b387c21913f7dd3bbf72cbe6cd3b802a58a6521a97ebdae0234"
+        },
+        {
+          "image": "assets/story/backpack-packing-tape-residue-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-1.jpg",
+          "role": "앞포켓 원단과 지퍼의 경계",
+          "alt": "AI 연출. 주황색 백팩의 앞포켓 봉제선과 검은 지퍼 및 왼쪽 손잡이를 비스듬히 본 모습",
+          "caption": "AI 연출. 앞포켓 위에서 원단과 지퍼 테이프가 맞닿는 선을 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-124-detail.png",
+          "prompt": "Landscape 3:2 close editorial crop at 1536×1024, viewed diagonally from 35 degrees above and left. Feature the original orange front pocket, orange stitched edge and the short segment of black horizontal zipper with its left pull. Crisp transitions of fabric, stitching and dark zipper with the tan bottom strip appearing below. No props in this close-up, no tape, no added marks, no people. Show only the geometry on the reference from a close angle. Exact actual No.124 Orange backpack, verified exterior 28 cm wide × 40 cm high × 17 cm deep. Burnt orange rectangular body, tan-brown horizontal base strip, black wide shoulder straps, two orange arched top handles joined by the tiny black center wrap, two dark rivets per orange rectangular handle tab, small central black rectangle with faithful white Himawari logotype, a single large squared orange front pocket with horizontal black zipper and black pull at viewer-left, exact narrow matching side pockets, original black zipper ends. Every visible seam, proportion, logo and hardware belongs to the reference. Never invent a stain or change the bag. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "사선 근접 컷에서 앞포켓의 가로 검은 지퍼와 왼쪽 검은 손잡이, 주황색 봉제선, 갈색 밑단과 로고를 직접 비교했다. 윗손잡이와 어깨끈 일부는 구도 밖에 있다.",
+          "generatedSha256": "1e48a283efbe974f41bfdc114090f9e5ede5a32e2f354fd33a8fb45eb75b3ac6"
+        },
+        {
+          "image": "assets/story/backpack-packing-tape-residue-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-11/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.124 오렌지 백팩의 앞면",
+          "caption": "No.124 오렌지 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9e8b28e0fab8e07a/main-wpAadi227TDPkjv9fuXx8jOOQVqiSn.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2649
+    },
+    {
+      "id": "backpack-behind-door-clearance",
+      "title": "문 뒤에 백팩을 걸 때 어디까지 공간을 살필까",
+      "summary": "No.1089 블루의 외부 치수와 돌출된 포켓을 예로, 벽에 걸 때와 문에 달린 걸이를 쓸 때 여유가 필요한 곳을 비교합니다.",
+      "model": "No.1089",
+      "color": "블루",
+      "tags": [
+        "백팩",
+        "가방 보관",
+        "포켓"
+      ],
+      "coreQuestion": "백팩을 방문 뒤에 보관할 때 벽에 걸거나 문에 걸면 각각 어느 위치에서 여닫을 여유를 확인할까?",
+      "editorialForm": "벽걸이와 문걸이의 움직임, 선반 대안을 맞춰 보는 비교",
+      "related": "backpack-wall-hook-storage",
+      "productId": "coupang-5984791b8c6c5fb2",
+      "url": "https://himawari.co.kr/story/backpack-behind-door-clearance.html",
+      "dimensionsCm": {
+        "width": 29.5,
+        "height": 42,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-behind-door-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-11/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-behind-door-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-3.jpg",
+          "role": "열린 문과 백팩 보관 자리",
+          "alt": "AI 연출. 흰 방문 옆의 나무 신발장 위에 연파랑 백팩을 세워 둔 모습",
+          "caption": "AI 연출. 가방이 놓인 자리와 문이 움직이는 자리를 함께 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-1089-hero.png",
+          "prompt": "Landscape 3:2 1536×1024 wide interior editorial. In a small tidy Korean entryway, a closed ice-blue backpack stands on a wooden shoe bench with a plain hinged interior door in the background open to roughly 65 degrees. The backpack remains clearly separate from the door and hinge. Show its full front three-quarter outline and considerable negative space to the right revealing the white door and jamb. Soft natural daylight, eye-level camera. No drawn markings or overlay, no people. Exact Himawari No.1089 Blue catalog backpack, verified 29.5 cm width × 42 cm height × 12 cm depth. Copy pale ice blue body, rounded square upper corners, two matching woven loop handles with actual small wrap, two flat matching woven handle bands on the front above the pocket, central pale circular patch with its original faint Himawari lettering, large rectangular front pocket with cloth flap, pale zipper pulls and visible silver hardware, matching visible side pouch and flap and matching strips, bag front and side seams. Keep upper and lower edges and side depth true to source, no extra straps, pockets or embellishments. Bag stays closed. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "연파랑 색, 둥근 윗모서리와 몸통 비율, 짠 손잡이와 띠, 흰 원형 로고, 앞포켓의 덮개와 밝은 끈, 옆포켓과 지퍼 위치를 원본과 직접 대조했다.",
+          "generatedSha256": "c04a1b17cf4b969f8bf4592cd1012dbad6dd13c5b2fee52e74ed770098e28ab1"
+        },
+        {
+          "image": "assets/story/backpack-behind-door-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-3.jpg",
+          "role": "가방 손잡이 높이와 옆포켓 돌출",
+          "alt": "AI 연출. 위쪽에서 비스듬히 본 연파랑 백팩의 손잡이와 옆주머니",
+          "caption": "AI 연출. 거는 높이와 가방에서 옆으로 나온 부분은 따로 확인합니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-1089-detail.png",
+          "prompt": "Landscape 3:2 1536×1024 close still life on bench, camera above and slightly at right with a strong side-front angle looking down. Show the original pale blue handle wrap and two woven handles, curved top, visible side panel depth and matching side pouch and some front with white round logo, exactly like the product. A nearby white vertical wall in distant soft focus only; no door in frame. Product is not hung, upright on bench. No graphics. Exact Himawari No.1089 Blue catalog backpack, verified 29.5 cm width × 42 cm height × 12 cm depth. Copy pale ice blue body, rounded square upper corners, two matching woven loop handles with actual small wrap, two flat matching woven handle bands on the front above the pocket, central pale circular patch with its original faint Himawari lettering, large rectangular front pocket with cloth flap, pale zipper pulls and visible silver hardware, matching visible side pouch and flap and matching strips, bag front and side seams. Keep upper and lower edges and side depth true to source, no extra straps, pockets or embellishments. Bag stays closed. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "하늘색 몸판, 손잡이의 가운데 묶음과 원형 로고, 사각 덮개 포켓, 옆주머니 밝은 끈과 지퍼 머리, 밑단 비율을 원본과 비교했다. 등판 쪽 어깨끈은 원본과 같은 이유로 보이지 않는다.",
+          "generatedSha256": "5ba6b60e7f08bdfea7c39645ab92fa859524e53f39694c11bd9d8b42e6bda33a"
+        },
+        {
+          "image": "assets/story/backpack-behind-door-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-11/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1089 블루 백팩의 앞면",
+          "caption": "No.1089 블루 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5984791b8c6c5fb2/main-eLSgNwsdKSc9Fgpg6vgF9FXMvc3jNr.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2596
+    },
+    {
+      "id": "backpack-front-cradle-carry",
+      "title": "백팩을 앞에 안고 서면 어느 면을 몸에 댈까",
+      "summary": "No.1208 네이비의 두 앞주머니를 보며 백팩을 앞에 들어 옮길 때 손으로 받치는 곳, 옷에 닿는 면, 남는 어깨끈을 살펴봅니다.",
+      "model": "No.1208",
+      "color": "네이비",
+      "tags": [
+        "백팩",
+        "앞주머니",
+        "어깨끈"
+      ],
+      "coreQuestion": "백팩을 잠시 몸 앞으로 옮겨 안을 때 앞포켓을 바깥에 둘지 몸 쪽에 둘지 어떤 순서로 판단할까?",
+      "editorialForm": "가방을 몸 앞으로 옮겨 받치고 다시 메는 동작을 시간순으로 따라가는 사용 기록",
+      "related": "backpack-left-right-front-pockets",
+      "productId": "coupang-6a508e0278ce77c7",
+      "url": "https://himawari.co.kr/story/backpack-front-cradle-carry.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-cradle-carry.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-11/catalog-6.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-cradle-carry.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-6.jpg",
+          "role": "몸 앞으로 옮긴 가방을 받치는 두 손",
+          "alt": "AI 착용 연출. 역 통로에서 네이비 백팩의 윗손잡이와 밑단을 받쳐 몸 앞에 든 모습",
+          "caption": "AI 착용 연출. 가방 밑을 받치고 앞포켓을 바깥으로 향하게 했습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-1208-hero.png",
+          "prompt": "Landscape 3:2 1536×1024 documentary lifestyle. Attractive fictional adult Korean commuter in a light stone coat stands in a quiet station concourse in contemporary Korean streetwear, framed shoulders to above knee at front three-quarter angle. One forearm supports the closed navy backpack under its broad base, the other hand steadies its paired top handles, carrying backpack close in front of their torso without wearing the straps, with the two navy front pockets facing the camera fully legible. Show plausible grip with no duplication and let the unused black shoulder straps fall naturally behind the bag. Soft ambient station daylight. No identifiable faces of real people, no signage or captions. Exact Himawari No.1208 Navy backpack, exterior 29 cm wide × 40 cm high × 17 cm deep. Dark navy square frame with rounded bottom edge, two navy short top handles with a tiny black wrap and two dark rivets per handle tab, small centered black label with exact small white Himawari lettering, two separate roomy navy front pockets with mirrored inward-curved black zips and dark zipper pulls at the outer upper corners, black side pocket edging and original end tabs, and broad black backpack straps with original clips. Do not add parts or change bag proportions, pocket contours or zip routes. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 네이비 몸통, 로고, 손잡이 양쪽 리벳과 묶음, 검은 끈, 두 앞포켓의 곡선 지퍼와 옆 부품을 대조했다. 등판 쪽 끈은 가방 양옆으로 늘어진 부분만 보인다.",
+          "generatedSha256": "b097c6925ae6efea3f75aa54743f05c420c51cc6352abc65e53e3a3d28de0fae"
+        },
+        {
+          "image": "assets/story/backpack-front-cradle-carry-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-11/catalog-6.jpg",
+          "role": "비스듬히 본 두 앞포켓의 돌출",
+          "alt": "AI 연출. 낮은 받침에 세운 네이비 백팩의 두 곡선 지퍼와 앞주머니 가장자리",
+          "caption": "AI 연출. 몸 쪽으로 돌리기 전에 포켓이 몸판 앞에서 얼마나 나오는지 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-11/generated-1208-detail.png",
+          "prompt": "Landscape 3:2 1536×1024 detail editorial. Single navy backpack standing on a bench, close from above at about 25 degrees, its narrow side edge, the right curved zipper with its pull, both pocket borders at their center meeting line, and some of the rectangular logo above visible. Main body and front pockets naturally raised exactly to original design, proof of relative contours from oblique view. Clean warm gray bench, plain background, no hands, no text overlay. Exact Himawari No.1208 Navy backpack, exterior 29 cm wide × 40 cm high × 17 cm deep. Dark navy square frame with rounded bottom edge, two navy short top handles with a tiny black wrap and two dark rivets per handle tab, small centered black label with exact small white Himawari lettering, two separate roomy navy front pockets with mirrored inward-curved black zips and dark zipper pulls at the outer upper corners, black side pocket edging and original end tabs, and broad black backpack straps with original clips. Do not add parts or change bag proportions, pocket contours or zip routes. Preserve the manufacturer's wordmark. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "위에서 비스듬히 본 네이비 몸통과 검은 어깨끈 및 양쪽 버클, 검은 라벨과 손잡이 묶음, 앞포켓 두 곳의 곡선과 손잡이 및 옆포켓을 직접 확인했다.",
+          "generatedSha256": "585b6f2a834f9a3389922b5ef49cfc024273bb533ae3c6784a8cef9d9b954a73"
+        },
+        {
+          "image": "assets/story/backpack-front-cradle-carry-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-11/catalog-6.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1208 네이비 백팩의 앞면",
+          "caption": "No.1208 네이비 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6a508e0278ce77c7/main-1wCnmPgXRW2CCzmKbnOnXIgW1j9CGH.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2668
+    }
+  ]
+}
