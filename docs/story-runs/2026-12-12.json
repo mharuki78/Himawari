@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-12",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-12T07:58:58.699+09:00",
+    "scheduledAt": "2026-12-12T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-12T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "79df2fa55b22ac6dcc65407c77cd5619dbb1ed69",
+  "publicationBaselineEvidence": "backups/story-2026-12-12/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-12.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-coat-pocket-elbow-clearance",
+      "title": "백팩을 멘 채 코트 주머니에 손을 넣을 때 어디가 걸릴까",
+      "summary": "No.1010 화이트블랙의 옆면과 밑단을 보며 코트 주머니에서 물건을 꺼낼 때 팔이 가방 어디에 닿는지 확인합니다.",
+      "model": "No.1010",
+      "color": "화이트블랙",
+      "tags": [
+        "백팩",
+        "겨울 코트",
+        "착용"
+      ],
+      "coreQuestion": "백팩을 멘 채 코트 주머니에 손을 넣거나 물건을 꺼낼 때 팔이 가방에 닿는 위치를 어떻게 찾을까?",
+      "editorialForm": "코트 단독 착용, 가벼운 백팩, 평소 짐을 담은 백팩의 세 단계 착용 비교",
+      "related": "coat-fitting-backpack-off",
+      "productId": "coupang-736480187d83f362",
+      "url": "https://himawari.co.kr/story/backpack-coat-pocket-elbow-clearance.html",
+      "dimensionsCm": {
+        "width": 33,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-coat-pocket-elbow-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-12/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-coat-pocket-elbow-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-1.jpg",
+          "role": "코트 주머니에 손을 댄 착용 장면",
+          "alt": "AI 착용 연출. 회청색 코트에 검은 백팩을 메고 코트 옆주머니에 손을 넣은 모습",
+          "caption": "AI 착용 연출. 백팩을 멘 상태에서 팔꿈치와 코트 옆주머니가 놓이는 자리를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-1010-hero.png",
+          "prompt": "Photoreal 3:2 horizontal photo 1536×1024. Stylish fictional Korean adult woman in a long muted blue-gray winter wool coat on a quiet Seoul street sidewalk, back slightly toward camera in rear-right three-quarter view, head to above knee. Standing still with the bag on both shoulders, she comfortably slides the nearer right hand toward the diagonal pocket on the side of the coat, hand below and well clear of the bag. Full outer face of the bag visible, arms and hair never obscure it. Emphasize relative placement of long coat pocket and bag without any overlays or staged claim. Soft sunny midmorning, real editorial not a catalog cutout, no words besides actual logo. Match the actual Himawari No.1010 White Black bag, 33 cm wide x 45 cm high x 15 cm deep. Black rectangular shell with softly rounded top and bottom corners, double black webbing carry handles joined at the top by a short black wrap, black rectangular connecting tabs with original X stitching and black rings. The single large front pocket has a broad creamy off-white flap above a muted light olive-green squared lower pocket, two parallel black vertical strap details and original black buckles with circular top fasteners and holes. Centered rectangular original Himawari label, black edge, silver gray wordmark on cream. True black padded straps and black main zipper as shown. Keep original silhouette, dimensions, hardware, color and logos, no additional parts. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 몸판과 어깨끈, 윗손잡이 묶음과 두 사각 연결 탭, 밝은 덮개와 올리브 포켓, 검정 세로 띠와 버클, 가운데 로고 및 몸통 비율을 원본과 대조했다.",
+          "generatedSha256": "de864b55acfdf50379aed5b48a8b25cf2d683da0f0555cd3781889a0ca6d480c"
+        },
+        {
+          "image": "assets/story/backpack-coat-pocket-elbow-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-1.jpg",
+          "role": "옆으로 드러나는 포켓과 밑단",
+          "alt": "AI 연출. 받침에 세운 검은 백팩을 낮은 사선에서 본 옆면과 앞주머니",
+          "caption": "AI 연출. 팔이 가방을 스칠 때에는 옆면과 밑단, 앞으로 나온 포켓을 각각 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-1010-detail.png",
+          "prompt": "Photoreal landscape 3:2 1536×1024. Backpack upright on a neutral low bench by a window, tight low front-side three-quarter view emphasizing black bottom outline and forward pocket projection. The white flap, olive-green lower pocket, two black buckles and label all readable; original bag's upper handles may be partly outside the frame. Part of a dark blue-gray folded winter coat lies separately beyond, no contact. Gentle natural side light. No text overlay. Match the actual Himawari No.1010 White Black bag, 33 cm wide x 45 cm high x 15 cm deep. Black rectangular shell with softly rounded top and bottom corners, double black webbing carry handles joined at the top by a short black wrap, black rectangular connecting tabs with original X stitching and black rings. The single large front pocket has a broad creamy off-white flap above a muted light olive-green squared lower pocket, two parallel black vertical strap details and original black buckles with circular top fasteners and holes. Centered rectangular original Himawari label, black edge, silver gray wordmark on cream. True black padded straps and black main zipper as shown. Keep original silhouette, dimensions, hardware, color and logos, no additional parts. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "앞포켓 덮개와 올리브색 몸체, 검은 띠와 버클, 원래의 사각 로고와 윗손잡이 연결, 어깨끈 및 밑단의 비율을 확인했다. 윗손잡이 일부는 구도 밖에 있다.",
+          "generatedSha256": "eea4fc7b1c98bb8d8e06ef0f70d90416c5a93c427c85217d61a877006a1204ee"
+        },
+        {
+          "image": "assets/story/backpack-coat-pocket-elbow-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-12/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1010 화이트블랙 백팩의 앞면",
+          "caption": "No.1010 화이트블랙 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-736480187d83f362/main-wTc57zaawH9Rn47sDLgul9cf1vroAg.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2589
+    },
+    {
+      "id": "backpack-pocket-flap-edge-curl",
+      "title": "백팩 앞주머니 덮개가 한쪽만 말려 올라올 때",
+      "summary": "No.1084H 카키의 지퍼 위 덮개를 살펴봅니다. 짐을 빼면 천이 내려오는 경우와 비운 뒤에도 한쪽이 접히는 경우를 나눴습니다.",
+      "model": "No.1084H",
+      "color": "카키",
+      "tags": [
+        "백팩",
+        "앞주머니",
+        "가방 관리"
+      ],
+      "coreQuestion": "백팩 앞주머니 지퍼 위 덮개 천이 한쪽만 말릴 때 짐이 주는 눌림과 비운 뒤에도 남는 접힘을 어떻게 구분할까?",
+      "editorialForm": "주머니를 비웠을 때와 비운 뒤에도 접힌 상태를 각각 확인하는 상황별 진단",
+      "related": "backpack-covered-pocket-zip-closure-check",
+      "productId": "coupang-0aadc0839ff0eeec",
+      "url": "https://himawari.co.kr/story/backpack-pocket-flap-edge-curl.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-pocket-flap-edge-curl.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-12/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-pocket-flap-edge-curl.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-2.jpg",
+          "role": "앞주머니 덮개가 고르게 놓인 정면",
+          "alt": "AI 연출. 나무 책상에 세운 카키 백팩 정면의 넓은 앞주머니와 가로 덮개",
+          "caption": "AI 연출. 앞주머니 위 천이 어느 높이에서 지퍼를 덮는지 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-1084H-hero.png",
+          "prompt": "Photoreal 3:2 landscape 1536×1024 product care editorial, slightly above eye-level with a folded towel on a warm light wooden desk beside the whole upright backpack. Full front view with a little right side visible; focus on flat khaki front lip and black zipper pulls without showing damage or modifying structure. Diffuse overcast window light. No hands, no text overlay. Exact ref Himawari No.1084H Khaki, exterior 28.5 × 39 × 12 cm. Olive khaki rectangular backpack with soft rounded corners, black bottom edging, genuine black handle loops joined by a small black wrap, two black flat handle tabs and centered original black round Himawari patch with khaki mark and dark lettering. One large matching khaki front pouch with a horizontal lip of fabric above its zipper and original black pull with one light rivet at viewer-left; perimeter zipper and its long black pull at viewer-right, khaki shoulder pads and black lower straps. Preserve matching khaki fabric color and all verified seams/pocket contours. No invented damage, hidden construction, pockets, embellishment or additional straps. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "카키 각진 본체와 검은 밑단, 원형 로고와 검은 손잡이, 가로 덮개 천, 왼쪽 검은 손잡이, 오른쪽 본체 손잡이와 카키 어깨끈을 원본과 대조했다.",
+          "generatedSha256": "1ab5c4ed35fce6e2f8272d6e1bff3a95cac1e1e6293bc0b8d99225c3b83aa84a"
+        },
+        {
+          "image": "assets/story/backpack-pocket-flap-edge-curl-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-2.jpg",
+          "role": "덮개 끝과 두 지퍼 손잡이",
+          "alt": "AI 연출. 카키 앞주머니 가로 덮개 아래 왼쪽 손잡이와 오른쪽 본체 지퍼가 보이는 근접 사진",
+          "caption": "AI 연출. 덮개 아래의 앞주머니 손잡이와 본체 지퍼 손잡이를 나누어 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-1084H-detail.png",
+          "prompt": "Photoreal 3:2 landscape crop 1536×1024. Photograph the center and left side of the same bag from a low oblique angle on a grey table with indirect side lighting. Feature the original khaki sewn-over horizontal fabric lip covering the zipper and the long black zipper pull beneath it at viewer-left. Part of original black round logo above, black bottom just visible, carefully preserve exact flap contour, seams and fabric. No fingers or invented fold, sharp knife, added mark or text. Exact ref Himawari No.1084H Khaki, exterior 28.5 × 39 × 12 cm. Olive khaki rectangular backpack with soft rounded corners, black bottom edging, genuine black handle loops joined by a small black wrap, two black flat handle tabs and centered original black round Himawari patch with khaki mark and dark lettering. One large matching khaki front pouch with a horizontal lip of fabric above its zipper and original black pull with one light rivet at viewer-left; perimeter zipper and its long black pull at viewer-right, khaki shoulder pads and black lower straps. Preserve matching khaki fabric color and all verified seams/pocket contours. No invented damage, hidden construction, pockets, embellishment or additional straps. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 앞주머니 덮개 끝과 봉제선, 왼쪽 검은 손잡이의 밝은 리벳, 오른쪽 본체 지퍼, 검은 밑단, 카키 몸체의 비율을 비교했다. 전체 손잡이와 어깨끈은 일부만 보인다.",
+          "generatedSha256": "5a511b8672c52635778be5dc0d876654d3201433c2ae84e8f4e1c933c82a435e"
+        },
+        {
+          "image": "assets/story/backpack-pocket-flap-edge-curl-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-12/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1084H 카키 백팩의 앞면",
+          "caption": "No.1084H 카키 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d0b19f4d-5b81-4227-b1e3-dda24f41713a/main-wVYZf5PgZhz0fIBD9m7znW9Gn539v0.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2594
+    },
+    {
+      "id": "backpack-found-snap-part-check",
+      "title": "백팩 옆에 검은 단추가 떨어져 있으면 어디부터 볼까",
+      "summary": "No.2505 블랙의 손잡이 띠와 지퍼를 살펴봅니다. 주운 조각을 끼우기 전에 가방에서 달라진 자리를 찾아 수선 문의에 남기는 법입니다.",
+      "model": "No.2505",
+      "color": "블랙",
+      "tags": [
+        "백팩",
+        "손잡이",
+        "부품 점검"
+      ],
+      "coreQuestion": "백팩 옆에서 단추처럼 보이는 조각을 발견했을 때 손잡이 띠·지퍼·끈 중 어느 곳에서 떨어졌는지 어떻게 확인할까?",
+      "editorialForm": "원본에 드러난 부품의 위치에서 출발해 떨어진 조각의 출처 후보를 좁히는 관찰 기록",
+      "related": "backpack-handle-connector",
+      "productId": "coupang-e16e6315910fdd6b",
+      "url": "https://himawari.co.kr/story/backpack-found-snap-part-check.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 5페이지의 2505 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-found-snap-part-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-12/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-found-snap-part-check.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-3.jpg",
+          "role": "손잡이 띠와 지퍼 부품이 보이는 정면",
+          "alt": "AI 연출. 회색 탁자에 세운 검은 백팩의 크림색 손잡이 띠, 가운데 로고와 옆의 검은 지퍼",
+          "caption": "AI 연출. 손잡이 띠 윗부분의 검은 동그라미와 지퍼 손잡이는 다른 자리에 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-2505-hero.png",
+          "prompt": "Realistic 3:2 landscape 1536×1024 clean editorial angle demonstration. Camera level at the central logo, straight on centered, full exterior and small visible amount of side edge, use a medium lens and true-to-scale bag upright on a dark light-gray table with neutral concrete wall and a soft square window shadow. Keep both front vertical cream bands and lower seam perfectly readable, no lines, arrows or added labels. Exact Himawari No.2505 Black exterior 30 × 43 × 14 cm, rounded dark body and black bottom, two wide cream canvas handle strips pass vertically down the front to the horizontal bottom seam, top joined with the existing cream wrap and one black snap, crossed stitching patches, tiny centered white original Himawari logo text. Curved black main zipper and original black pulls, dark side pockets and original black shoulder straps. Reproduce cream strips, stitches, edges, proportions and bag color exactly with no added compartments or hardware. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 둥근 몸판과 검은 밑단, 크림색 세로 띠의 길이와 교차 봉제, 가운데 흰 로고, 위쪽 흰 띠와 검은 스냅, 옆주머니와 어깨끈을 원본과 확인했다.",
+          "generatedSha256": "c7ad56ba1768596cb33c8150548a22c662d2b671868c07e7f1aa6e04619eda4e"
+        },
+        {
+          "image": "assets/story/backpack-found-snap-part-check-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-12/catalog-3.jpg",
+          "role": "높은 각도에서 본 손잡이 띠와 원형 부품",
+          "alt": "AI 연출. 검은 백팩의 두 크림색 손잡이를 묶은 띠 위에 검은 원형 부품이 보이는 사진",
+          "caption": "AI 연출. 손잡이 두 개에 감긴 띠 바깥쪽에서 검은 부품을 찾습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-12/generated-2505-detail.png",
+          "prompt": "Realistic 3:2 landscape 1536×1024 photographed high and diagonally from above about 45 degrees, close enough that the top carry wrap and nearest shoulders occupy more of the frame than the base, but keep the entire bag in frame on a mid-gray table. Bag upright with closed black zipper, top handle facing the camera, front cream strips and center logo visible at naturally foreshortened angle. Exact product geometry, no illustration, no fake dimensions, no captions. Soft indirect light. Exact Himawari No.2505 Black exterior 30 × 43 × 14 cm, rounded dark body and black bottom, two wide cream canvas handle strips pass vertically down the front to the horizontal bottom seam, top joined with the existing cream wrap and one black snap, crossed stitching patches, tiny centered white original Himawari logo text. Curved black main zipper and original black pulls, dark side pockets and original black shoulder straps. Reproduce cream strips, stitches, edges, proportions and bag color exactly with no added compartments or hardware. Keep the product exactly the same as reference. No watermark.",
+          "generator": "imagegen",
+          "fidelityNotes": "크림색 묶음 띠 앞면의 검은 원형 부품, 아래의 두 넓은 띠와 교차 봉제, 검은 지퍼와 옆주머니, 흰 로고, 본체 색과 어깨끈을 원본과 대조했다. 띠 안쪽 결합 형태는 사진에서 확인하지 않았다.",
+          "generatedSha256": "546f8974bdf55a3b51fe7b5210c0083dde26039a1aa4ea965fc2ce8a5e0f6a4d"
+        },
+        {
+          "image": "assets/story/backpack-found-snap-part-check-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-12/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.2505 블랙 백팩의 앞면",
+          "caption": "No.2505 블랙 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e16e6315910fdd6b/main-rgxtYpMoAPOljowvNuFsQn7QcDh936.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2716
+    }
+  ]
+}

@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-coat-pocket-elbow-clearance",
+    "title": "백팩을 멘 채 코트 주머니에 손을 넣을 때 어디가 걸릴까",
+    "date": "2026-12-12",
+    "summary": "No.1010 화이트블랙의 옆면과 밑단을 보며 코트 주머니에서 물건을 꺼낼 때 팔이 가방 어디에 닿는지 확인합니다.",
+    "description": "No.1010 화이트블랙의 옆면과 밑단을 보며 코트 주머니에서 물건을 꺼낼 때 팔이 가방 어디에 닿는지 확인합니다.",
+    "tags": [
+      "백팩",
+      "겨울 코트",
+      "착용"
+    ],
+    "image": "../assets/story/backpack-coat-pocket-elbow-clearance.webp",
+    "imageAlt": "AI 착용 연출. 회청색 코트에 검은 백팩을 메고 코트 옆주머니에 손을 넣은 모습",
+    "images": [
+      "../assets/story/backpack-coat-pocket-elbow-clearance.webp",
+      "../assets/story/backpack-coat-pocket-elbow-clearance-detail.webp",
+      "../assets/story/backpack-coat-pocket-elbow-clearance-reference.webp"
+    ],
+    "url": "backpack-coat-pocket-elbow-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "코트 단독 착용, 가벼운 백팩, 평소 짐을 담은 백팩의 세 단계 착용 비교",
+    "coreQuestion": "백팩을 멘 채 코트 주머니에 손을 넣거나 물건을 꺼낼 때 팔이 가방에 닿는 위치를 어떻게 찾을까?"
+  },
+  {
+    "id": "backpack-pocket-flap-edge-curl",
+    "title": "백팩 앞주머니 덮개가 한쪽만 말려 올라올 때",
+    "date": "2026-12-12",
+    "summary": "No.1084H 카키의 지퍼 위 덮개를 살펴봅니다. 짐을 빼면 천이 내려오는 경우와 비운 뒤에도 한쪽이 접히는 경우를 나눴습니다.",
+    "description": "No.1084H 카키의 지퍼 위 덮개를 살펴봅니다. 짐을 빼면 천이 내려오는 경우와 비운 뒤에도 한쪽이 접히는 경우를 나눴습니다.",
+    "tags": [
+      "백팩",
+      "앞주머니",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-pocket-flap-edge-curl.webp",
+    "imageAlt": "AI 연출. 나무 책상에 세운 카키 백팩 정면의 넓은 앞주머니와 가로 덮개",
+    "images": [
+      "../assets/story/backpack-pocket-flap-edge-curl.webp",
+      "../assets/story/backpack-pocket-flap-edge-curl-detail.webp",
+      "../assets/story/backpack-pocket-flap-edge-curl-reference.webp"
+    ],
+    "url": "backpack-pocket-flap-edge-curl.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "주머니를 비웠을 때와 비운 뒤에도 접힌 상태를 각각 확인하는 상황별 진단",
+    "coreQuestion": "백팩 앞주머니 지퍼 위 덮개 천이 한쪽만 말릴 때 짐이 주는 눌림과 비운 뒤에도 남는 접힘을 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-found-snap-part-check",
+    "title": "백팩 옆에 검은 단추가 떨어져 있으면 어디부터 볼까",
+    "date": "2026-12-12",
+    "summary": "No.2505 블랙의 손잡이 띠와 지퍼를 살펴봅니다. 주운 조각을 끼우기 전에 가방에서 달라진 자리를 찾아 수선 문의에 남기는 법입니다.",
+    "description": "No.2505 블랙의 손잡이 띠와 지퍼를 살펴봅니다. 주운 조각을 끼우기 전에 가방에서 달라진 자리를 찾아 수선 문의에 남기는 법입니다.",
+    "tags": [
+      "백팩",
+      "손잡이",
+      "부품 점검"
+    ],
+    "image": "../assets/story/backpack-found-snap-part-check.webp",
+    "imageAlt": "AI 연출. 회색 탁자에 세운 검은 백팩의 크림색 손잡이 띠, 가운데 로고와 옆의 검은 지퍼",
+    "images": [
+      "../assets/story/backpack-found-snap-part-check.webp",
+      "../assets/story/backpack-found-snap-part-check-detail.webp",
+      "../assets/story/backpack-found-snap-part-check-reference.webp"
+    ],
+    "url": "backpack-found-snap-part-check.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "원본에 드러난 부품의 위치에서 출발해 떨어진 조각의 출처 후보를 좁히는 관찰 기록",
+    "coreQuestion": "백팩 옆에서 단추처럼 보이는 조각을 발견했을 때 손잡이 띠·지퍼·끈 중 어느 곳에서 떨어졌는지 어떻게 확인할까?"
+  },
+  {
     "id": "backpack-packing-tape-residue",
     "title": "백팩에 테이프 자국이 남았다면 어디에 닿았는지부터",
     "date": "2026-12-11",
