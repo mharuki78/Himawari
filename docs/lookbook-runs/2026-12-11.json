@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-11T09:00:22.214+09:00",
+    "scheduledAt": "2026-12-11T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-11/deployment.json",
+  "baselineCommit": "bd162349bd6384d0bc6250bc41dc900cad846a92",
+  "baselineEvidence": "backups/lookbook-2026-12-11/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-11/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-11/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-11-travel-2505",
+      "date": "2026-12-11",
+      "category": "travel",
+      "title": "옥상 전망대에서",
+      "model": "2505",
+      "color": "블랙",
+      "productId": "coupang-e16e6315910fdd6b",
+      "scene": "검은 백팩을 메고 전망대에 섰어요. 쌍안경으로 도심을 바라봐요.",
+      "alt": "AI 착용 연출. 남색 재킷에 검은 No.2505 백팩을 메고 옥상 전망대에서 쌍안경으로 도심을 보는 모습",
+      "image": "/assets/lookbook/2026-12-11-travel-2505.webp",
+      "thumbnail": "/assets/lookbook/2026-12-11-travel-2505-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental-standing-portrait",
+        "angle": "rear-three-quarter",
+        "framing": "full-body",
+        "activity": "standing at a roof railing and looking through binoculars with both backpack straps on",
+        "setting": "winter rooftop observation garden overlooking the city"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-11/reference-2505.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e16e6315910fdd6b/main-rgxtYpMoAPOljowvNuFsQn7QcDh936.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-e16e6315910fdd6b",
+      "dimensionsCm": [
+        30,
+        43,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 5페이지의 2505 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-11/generated-2505.png",
+      "prompt": "One photoreal editorial 1024×1536 vertical 2:3, an environmental long portrait from a slightly raised deck. A fictional stylish Korean man in his 40s stands still in a public rooftop observation garden in winter, facing a city skyline and looking through small binoculars. Side-rear diagonally behind from about four meters, full height including shoes. Crisp cold oblique daylight. The bag is centered on his back with both original padded shoulder straps; his elbows and the railing do not cover the bag. Its front is fully legible from a gentle oblique angle. Wear a slate-blue wool jacket and pale stone trousers, simple urban Korean styling. Bag approximately one quarter frame height, true 30 cm wide × 43 cm high × 14 cm deep. The attached source is EXACT No.2505 Black: matte deep-black soft rounded-top pack, rounded quadrangular base, two thick natural cream canvas vertical strips flat against the front running exactly from the joined carry loops down to the horizontal lower front seam, small cream loop wrap with one black snap at the top, the two original square crossed stitches, tiny white centered Himawari lettering, very subtle black curved zipper lines and visible black side slip pockets, original black rear shoulder straps. Match the pocket arrangement and the lengths and spacing of ivory strips exactly. No added pocket, buckles, bright zips or changed logo. Pale blue skyline and a planted rooftop railing are integrated in the upper part of the shot, realistic low-key fashion reportage. No text overlay, no watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 검은 몸통의 둥근 윗선과 밑단, 크림색 세로 띠 두 개와 손잡이의 검은 스냅, 띠의 교차 봉제, 가운데 작게 들어간 흰 Himawari 로고를 직접 비교했다. 검은 지퍼와 옆의 낮은 주머니, 두 어깨에 놓인 검은 끈이 보이고 높이와 폭의 비율이 원본에 맞는다.",
+      "generatedSha256": "63e2597a9e9dcea815150fb8e5e04c1d14cd08cbd4d0e58a937d2c29f05a5c37"
+    },
+    {
+      "id": "2026-12-11-city-9004",
+      "date": "2026-12-11",
+      "category": "city",
+      "title": "직물 전시에서",
+      "model": "9004",
+      "color": "민트",
+      "productId": "coupang-07ec396be4fa6753",
+      "scene": "민트색 백팩을 한쪽 어깨에 걸치고 직물 작품을 살펴봐요.",
+      "alt": "AI 착용 연출. 밝은 니트에 민트색 No.9004 백팩을 한쪽 어깨에 걸치고 직물 작품을 보는 옆모습",
+      "image": "/assets/lookbook/2026-12-11-city-9004.webp",
+      "thumbnail": "/assets/lookbook/2026-12-11-city-9004-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close-single-shoulder-portrait",
+        "angle": "side-oblique",
+        "framing": "head-to-thigh",
+        "activity": "resting a hand on the worn shoulder strap while looking at a woven work",
+        "setting": "small craft gallery with a neutral woven hanging"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-11/reference-9004.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-07ec396be4fa6753/main-2WLPROfkFWHazRkvzHqfOSxbcr4qPH.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-07ec396be4fa6753",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 49페이지의 9004 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-11/generated-9004.png",
+      "prompt": "Photoreal 2:3 vertical fashion editorial portrait, 1024×1536. Tight three-quarter from slightly below shoulder level, a fictional stylish East Asian Korean woman around 55 examines a large plain woven textile hanging in a small contemporary craft gallery, seen from shoulder to hip with side profile partly seen. Ivory knit with sleeves, charcoal wide-leg trousers, understated modern clothing. She is wearing a pale mint backpack correctly on the nearer single shoulder, hand gently resting on its actual shoulder strap, the full bag facing the camera from the front-side three-quarter angle of the product reference. She is stationary and looking toward the hanging textile. Bag occupies about 42 percent of the frame height and is true to 28 cm width × 40 cm height × 17 cm depth. Reproduce exactly the attached genuine Himawari No.9004 Mint: very pale mint front and sides, unchanged dark gray tilted diamond patch with the original mint arch emblem, exact dual top mint handles joined by one tiny beige snap wrap, two exposed silver rivets per front handle tab, large gray rectangular lower-front pocket with its exact horizontal gray zipper and mint pull at viewer-left, small white rectangle original Himawari label at viewer-right lower pocket, mint side slip pocket, original black side patch and light matching zip pulls, mint shoulder straps with no added buckles, no charm, no extra compartment. Preserve square silhouette and colors; the underarm does not hide the logo or pockets. Warm cream gallery wall, soft side light, textile enters faintly from the right, no signage. Candid street-style fashion, no caption text, no watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 사진과 연한 민트 몸판, 회색 앞포켓과 왼쪽 민트색 지퍼 손잡이, 오른쪽 아래 흰 로고 라벨, 회색 마름모 패치를 대조했다. 손잡이의 베이지 묶음과 은색 리벳 두 개씩, 어깨끈, 옆주머니와 검은 옆면 부품 및 위 지퍼 장식도 확인했다. 사선에서 본 앞면과 옆면 비례가 원본과 맞는다.",
+      "generatedSha256": "0e537608cde17e178c98bac7145e6d52a277a2adbdfeeb306eb285a3ff1d4ae9"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-11/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-11/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-11/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-11/accepted-images.json"
+}

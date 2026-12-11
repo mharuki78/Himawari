@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-11-travel-2505",
+    "date": "2026-12-11",
+    "category": "travel",
+    "title": "옥상 전망대에서",
+    "model": "2505",
+    "color": "블랙",
+    "productId": "coupang-e16e6315910fdd6b",
+    "scene": "검은 백팩을 메고 전망대에 섰어요. 쌍안경으로 도심을 바라봐요.",
+    "alt": "AI 착용 연출. 남색 재킷에 검은 No.2505 백팩을 메고 옥상 전망대에서 쌍안경으로 도심을 보는 모습",
+    "image": "/assets/lookbook/2026-12-11-travel-2505.webp",
+    "thumbnail": "/assets/lookbook/2026-12-11-travel-2505-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-11-city-9004",
+    "date": "2026-12-11",
+    "category": "city",
+    "title": "직물 전시에서",
+    "model": "9004",
+    "color": "민트",
+    "productId": "coupang-07ec396be4fa6753",
+    "scene": "민트색 백팩을 한쪽 어깨에 걸치고 직물 작품을 살펴봐요.",
+    "alt": "AI 착용 연출. 밝은 니트에 민트색 No.9004 백팩을 한쪽 어깨에 걸치고 직물 작품을 보는 옆모습",
+    "image": "/assets/lookbook/2026-12-11-city-9004.webp",
+    "thumbnail": "/assets/lookbook/2026-12-11-city-9004-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-10-everyday-1208",
     "date": "2026-12-10",
     "category": "everyday",
