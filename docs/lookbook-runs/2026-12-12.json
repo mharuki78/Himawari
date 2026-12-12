@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-12",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-12T08:58:41.888+09:00",
+    "scheduledAt": "2026-12-12T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-12/deployment.json",
+  "baselineCommit": "0a60cda9c1686aa3b726243b6a5d9379dceb71c8",
+  "baselineEvidence": "backups/lookbook-2026-12-12/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-12/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-12/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-12-travel-1884",
+      "date": "2026-12-12",
+      "category": "travel",
+      "title": "정류장 벤치에서 꺼낸 엽서",
+      "model": "1884",
+      "color": "네이비",
+      "productId": "coupang-6cde94ba94a88a40",
+      "scene": "네이비 백팩을 멘 채 정류장 벤치에 앉아 수첩 사이의 엽서를 꺼내요.",
+      "alt": "AI 착용 연출. 회색 코트에 No.1884 네이비 백팩을 메고 정류장 벤치에 앉아 수첩에서 엽서를 꺼내는 모습",
+      "image": "/assets/lookbook/2026-12-12-travel-1884.webp",
+      "thumbnail": "/assets/lookbook/2026-12-12-travel-1884-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "seated environmental portrait",
+        "angle": "elevated rear three-quarter",
+        "framing": "head-to-knee seated portrait",
+        "activity": "opening a notebook and handling a postcard with both backpack straps on",
+        "setting": "covered winter tram stop with a wooden bench and tiled wall"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-12/reference-1884.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/f457ca9b-09b7-489b-9f85-594d9c855c52/main-oiZxcw1dxDjFMEecXVSUhyMH2rDjTG.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6cde94ba94a88a40",
+      "dimensionsCm": [
+        30,
+        45,
+        20
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 31페이지의 1884 대형(1884L) 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-12/generated-1884.png",
+      "prompt": "Create one new 1024×1536 portrait editorial lifestyle photograph for the Korean bag brand Himawari. Use the attached image as strict product reference only; do not recreate the person, clothes or pose. Model No.1884 Navy full-size backpack, verified W30 × H45 × D20 cm. Keep the backpack visually dominant and entirely within frame, reproduced in exact deep navy smooth lightly matte fabric with squared-off rounded upper corners, tall rectangular silhouette, navy double short grab handles with the visible two small dark rivets in each rectangular panel, small centered black rectangular patch reading Himawari in white, one large lower front pocket with a horizontal black zipper and dark pull reaching from the left, slim open side slip pockets at the lower sides, black hardware, no extra compartments or ornaments. Two original backpack straps are worn correctly and the top handles remain visible. CAMERA: high oblique rear three-quarter from behind the subject's right side, gently looking down, knees-up seated environmental portrait. See nearly all the front outer face of the backpack plus a narrow part of the side. The model is an adult Korean woman wearing a warm gray wool jacket and dark straight trousers, seated sideways on an unmarked covered tram-platform bench, looking down and sliding a blank cream postcard into her open pocket notebook with both hands, head in profile and turned away from the camera. Bordered by the bench on one side and a pale winter platform and subtle glazed ceramic grid on the other. A light frost outdoors with quiet overcast morning daylight. Deliberate diagonal composition, backpack near lower-left center in sharp focus, foreground clear. Keep navy accurate, avoid heavily stylized colors. With the backpack vertical and unobstructed, show enough of its bottom, handles, full zipper and small brand patch to identify the exact product. One single image, no typography overlays, no unrelated signage or brand marks.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본을 생성 사진과 나란히 놓고 네이비 몸판의 모서리와 세로 비율, 위 손잡이와 양쪽 고정부의 검은 리벳 두 개씩, 가운데 검은 Himawari 명판을 확인했다. 아래의 가로 지퍼 포켓과 좌우 옆주머니, 회색 코트 위로 보이는 네이비 어깨끈의 위치를 직접 비교했다. 가방의 높이와 너비는 확인된 30 × 45 × 20cm 제품 비율에 맞는다.",
+      "generatedSha256": "35baf4998cd370d8c56e1e67853e9d6260e213d38651ab3ccf66f400066ae54d"
+    },
+    {
+      "id": "2026-12-12-city-1027",
+      "date": "2026-12-12",
+      "category": "city",
+      "title": "골목을 걷는 손에 든 백팩",
+      "model": "1027",
+      "color": "옐로우브라운",
+      "productId": "coupang-4540e517b3fe904a",
+      "scene": "짙은 코트 차림에 노란 손잡이를 잡고 겨울 골목을 걸어요. 갈색 앞주머니 옆에 노란 파우치가 달려 있어요.",
+      "alt": "AI 착용 연출. 겨울 골목에서 No.1027 옐로우브라운 백팩의 노란 손잡이를 잡고 걷는 모습",
+      "image": "/assets/lookbook/2026-12-12-city-1027.webp",
+      "thumbnail": "/assets/lookbook/2026-12-12-city-1027-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "walking detail focused on a hand-carried bag",
+        "angle": "low side-front at thigh height",
+        "framing": "chest-to-boots crop without face",
+        "activity": "walking with the backpack held by its yellow grab handles",
+        "setting": "winter market lane with paving stones and shuttered wooden storefront"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-12/reference-1027.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4540e517b3fe904a/main-8cw4tsE4wRFiOwunP0vmz7aoz3ldst.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4540e517b3fe904a",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 28페이지의 1027 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-12/generated-1027.png",
+      "prompt": "Create one new 1024×1536 portrait Korean fashion editorial photograph for Himawari, with a large sharply visible bag that faithfully matches the attached product catalog original. No.1027 Yellow Brown, verified W28 × H40 × D17 cm. The actual bag has a pale mint main upper panel and straps, warm medium camel-brown side upper gussets and big brown lower front zipper compartment, pale mint lower side sleeves, bright clean yellow slim base and two yellow original grab handles joined by the small matching loop, silver round rivet at the foot of each yellow handle, pale small centered Himawari on upper panel and a single yellow rectangular zip pouch hanging from the ring under the viewer-right yellow handle, small white Himawari on that pouch. Brown front zipper is a single horizontal line with the brown loop zipper pull on viewer-left. Match exact shape, pocket positions, panel dividing lines and logo scale. Do not invent straps, pockets, motifs or hardware; let the two mint padded shoulder straps rest naturally behind the bag, visible as short sections without obstructing the product. Low side-front viewpoint around thigh height, crop subject from chest to just below boots, no face. Adult Korean man in a dark olive winter coat over charcoal straight trousers and brown boots is mid-stride from left to right across a quiet outdoor neighborhood market arcade, holding both actual attached yellow grab handles in one hand beside his thigh. The bag's front face is turned almost square to camera, silhouette and bottom clear, side sleeve trace visible in natural perspective. Correct hand anatomy, true backpack scale, focus on bag with gentle falloff to a winter pavement with a simple rhythm of muted tile joints and a closed wooden stall in the distance. Midmorning diffuse winter light, natural photographic color and motion from stride only, no blur on bag. Bag occupies about 40% of frame width. One image, no added text or signage.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본의 민트색 윗판과 어깨끈, 양옆 주머니, 갈색 앞판의 가로 지퍼와 고리형 손잡이, 노란 밑단을 생성 사진에서 직접 비교했다. 노란 손잡이의 은색 리벳과 착용자 손 아래로 이어지는 손잡이, 정면의 옅은 Himawari 글자와 오른쪽 고리에 달린 노란 파우치의 로고를 확인했다. 파우치와 몸판의 배치, 가방의 폭과 높이는 확인된 28 × 40 × 17cm 제품 비율에 맞는다.",
+      "generatedSha256": "ecdb9ee6ae264aa6ee62cbb8c260f90dbc50730266b1e79ffcf7700044422b1f"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-12/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-12/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-12/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-12/accepted-images.json"
+}

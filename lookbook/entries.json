@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-12-travel-1884",
+    "date": "2026-12-12",
+    "category": "travel",
+    "title": "정류장 벤치에서 꺼낸 엽서",
+    "model": "1884",
+    "color": "네이비",
+    "productId": "coupang-6cde94ba94a88a40",
+    "scene": "네이비 백팩을 멘 채 정류장 벤치에 앉아 수첩 사이의 엽서를 꺼내요.",
+    "alt": "AI 착용 연출. 회색 코트에 No.1884 네이비 백팩을 메고 정류장 벤치에 앉아 수첩에서 엽서를 꺼내는 모습",
+    "image": "/assets/lookbook/2026-12-12-travel-1884.webp",
+    "thumbnail": "/assets/lookbook/2026-12-12-travel-1884-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-12-city-1027",
+    "date": "2026-12-12",
+    "category": "city",
+    "title": "골목을 걷는 손에 든 백팩",
+    "model": "1027",
+    "color": "옐로우브라운",
+    "productId": "coupang-4540e517b3fe904a",
+    "scene": "짙은 코트 차림에 노란 손잡이를 잡고 겨울 골목을 걸어요. 갈색 앞주머니 옆에 노란 파우치가 달려 있어요.",
+    "alt": "AI 착용 연출. 겨울 골목에서 No.1027 옐로우브라운 백팩의 노란 손잡이를 잡고 걷는 모습",
+    "image": "/assets/lookbook/2026-12-12-city-1027.webp",
+    "thumbnail": "/assets/lookbook/2026-12-12-city-1027-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-11-travel-2505",
     "date": "2026-12-11",
     "category": "travel",
