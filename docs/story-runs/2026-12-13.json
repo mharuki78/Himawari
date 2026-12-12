@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-13",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-13T08:00:06.688+09:00",
+    "scheduledAt": "2026-12-13T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-13T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "9e65a3e95b2fd9b7b3b041f17a57cfe46f9f6c39",
+  "publicationBaselineEvidence": "backups/story-2026-12-13/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-13.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-strap-adjuster-underarm-contact",
+      "title": "백팩 어깨끈을 줄인 뒤 조절 버클이 팔에 닿을 때",
+      "summary": "No.9001 네이비의 어깨끈과 조절 부품을 보며 가방을 멘 높이, 겉옷 두께, 팔이 닿는 위치를 함께 살핍니다.",
+      "model": "No.9001",
+      "color": "네이비",
+      "tags": [
+        "백팩",
+        "어깨끈",
+        "착용"
+      ],
+      "coreQuestion": "백팩 어깨끈을 줄인 뒤 조절 버클이 팔 안쪽에 닿을 때 착용 높이와 닿는 위치를 어떻게 함께 확인할까?",
+      "editorialForm": "팔을 내렸을 때, 걸을 때, 겉옷을 바꿨을 때를 비교하는 착용 관찰",
+      "related": "backpack-strap-adjustment-guide",
+      "productId": "no-9001-d60dec59",
+      "url": "https://himawari.co.kr/story/backpack-strap-adjuster-underarm-contact.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-strap-adjuster-underarm-contact.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-13/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-strap-adjuster-underarm-contact.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-1.jpg",
+          "role": "코트 위에 멘 백팩과 어깨끈 조절 부품",
+          "alt": "AI 착용 연출. 갈색 코트 위 No.9001 네이비 백팩과 오른팔 뒤쪽 조절 부품이 보이는 모습",
+          "caption": "AI 착용 연출. 어깨끈 아래 조절 부품이 팔과 어느 높이에서 만나는지 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-9001-hero.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached Himawari product catalog photo as exact reference for No.9001 Navy, external dimensions width 28 × height 40 × depth 17 cm. Preserve same squared rounded navy silhouette, two navy upper carry handles with navy attachment tabs and two small silver rivets each, central square dark Himawari label with modest white wordmark, one projecting lower navy front pocket with a single light ivory horizontal zipper line beneath its rolled lip, a slender tan zipper pull on viewer left, navy open side slip pocket and small tan side tab, dark navy padded straps with dark mechanical adjuster clips and loose narrow navy webbing. Do not add pockets, buckles or embroidery. Preserve colors and proportions. Landscape 1536×1024. Korean street-style editorial photo of a fictional adult woman in a navy-differentiating taupe wool coat, standing still in softly lit limewashed studio hallway. Show her from just below nose to hips, rear three-quarter towards right with slight side view, both backpack straps worn. Main visible surface is distinctive backpack face, and the adjuster visible at the near side below the arm with free webbing naturally trailing. Near arm is relaxed and slightly away from body, not pulling the adjuster. Faithful bag, no added annotations. Neutral light, elegant natural hairstyle, real editorial style.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 네이비 본체 비율, 손잡이를 잡아주는 작은 묶음과 각 고정부의 은색 리벳 두 개, 검은 사각 로고, 밝은 가로 지퍼와 갈색 손잡이, 옆주머니와 조절 부품의 위치를 확인했다.",
+          "generatedSha256": "6c0c6cd04572f698c86dce90dfcbfa9868605a58bd065866e96304cf56482d67"
+        },
+        {
+          "image": "assets/story/backpack-strap-adjuster-underarm-contact-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-1.jpg",
+          "role": "옆주머니 뒤로 내려오는 조절끈",
+          "alt": "AI 연출. 사선에서 본 No.9001 네이비 백팩의 옆주머니와 뒤쪽 어깨끈 및 조절 부품",
+          "caption": "AI 연출. 옆주머니 뒤에서 좁은 조절끈이 내려오는 위치를 확인합니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-9001-detail.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached Himawari product catalog photo as exact reference for No.9001 Navy, external dimensions width 28 × height 40 × depth 17 cm. Preserve same squared rounded navy silhouette, two navy upper carry handles with navy attachment tabs and two small silver rivets each, central square dark Himawari label with modest white wordmark, one projecting lower navy front pocket with a single light ivory horizontal zipper line beneath its rolled lip, a slender tan zipper pull on viewer left, navy open side slip pocket and small tan side tab, dark navy padded straps with dark mechanical adjuster clips and loose narrow navy webbing. Do not add pockets, buckles or embroidery. Preserve colors and proportions. Landscape 1536×1024. Object-only reference study photographed at right side-front three-quarter from tabletop height. Entire navy bag is in frame, standing on pale gray plinth. Align it like the reference and show a clearly separate side slip pocket and side silhouette, plus the nearest navy padded shoulder strap and its dark adjuster below the padded section. Natural downward webbing stays behind the side pocket and away from the horizontal light front-pocket zipper. Sharply focused seam and strap fabric, quiet daylight. Nothing attached or detached.",
+          "generator": "imagegen",
+          "fidelityNotes": "긴 네이비 어깨끈과 검은 조절 부품 및 좁은 끈 끝, 옆주머니의 입구와 갈색 옆 탭, 밝은 가로 지퍼와 앞쪽 로고, 모서리와 상하 비율을 원본과 직접 대조했다.",
+          "generatedSha256": "c0364a0cabd60e9a0bd8de9827093a046c26d1753680e19d820f168a38f574c8"
+        },
+        {
+          "image": "assets/story/backpack-strap-adjuster-underarm-contact-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-13/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9001 네이비 백팩의 앞면",
+          "caption": "No.9001 네이비 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2572
+    },
+    {
+      "id": "backpack-front-pocket-lining-lifts",
+      "title": "백팩 앞주머니에서 물건을 꺼낼 때 안감도 따라 나오면",
+      "summary": "No.1223 베이지 앞판의 두 지퍼를 살펴보고, 안감이 물건에 잠깐 걸리는 경우와 빈 주머니에서도 천이 나오는 경우를 확인합니다.",
+      "model": "No.1223",
+      "color": "베이지",
+      "tags": [
+        "백팩",
+        "앞주머니",
+        "안감"
+      ],
+      "coreQuestion": "백팩 앞주머니에서 물건을 꺼낼 때 안감이 따라 나오면 물건과의 접촉, 입구의 주름, 봉제선을 어떤 순서로 확인할까?",
+      "editorialForm": "두 앞 지퍼 중 문제가 난 입구를 찾고 빈 상태의 반응에 따라 이어가는 문답",
+      "related": "backpack-lining-cleaning-guide",
+      "productId": "no-1223-fc798f71",
+      "url": "https://himawari.co.kr/story/backpack-front-pocket-lining-lifts.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-front-pocket-lining-lifts.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-13/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-pocket-lining-lifts.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-2.jpg",
+          "role": "앞판의 두 지퍼 위치",
+          "alt": "AI 연출. 나무 상판에 세운 No.1223 베이지 백팩 정면의 두 검은 지퍼",
+          "caption": "AI 연출. 앞판의 짧은 가로 지퍼와 가장자리를 돌아 내려가는 지퍼가 따로 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-1223-hero.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached catalog product photo strictly for Himawari No.1223 beige backpack, external dimensions 29 × 40 × 14 cm. Tall softly squared rectangular main beige body, single narrow black top grab loop, plain upper beige panel with shallow wrinkles, black main zipper/trim visible at the two top corners, projecting lower rectangular beige front pocket with rounded top and a black U-shaped boundary running around the top and down both sides, additional straight short black horizontal zipper high on the front panel with small pull on viewer-left, tiny rectangular black centered Himawari label beneath that zipper, left outer pocket pulls, muted beige side sleeves and base. Keep zipper location, trimming, logo scale, color and shape exact. Keep lining hidden in any view, as catalog does not show the lining for this pocket. Landscape 1536×1024. Bag-forward still life on light-patina wooden table against softly sunlit gray wall, photographed almost dead-on at the height of the front pouch, truly realistic. Entire backpack, from black top grab loop to beige base, with its front lower pocket and black zipper paths crisp. Both zippers closed. Soft directional light puts a readable shadow on the seam edge. Single object, no text, no hands, no extra zip lines.",
+          "generator": "imagegen",
+          "fidelityNotes": "베이지 몸통의 비율과 검은 윗손잡이, 양옆의 검은 본체 지퍼, 볼록한 앞주머니의 짧은 가로 지퍼와 바깥쪽 검은 U자형 지퍼, 왼쪽 당김 손잡이, 작은 검은 로고와 옆주머니 위치를 확인했다. 정면에서 뒤 어깨끈은 보이지 않는다.",
+          "generatedSha256": "f326f3532b65e056b35a1514916cd4e488f152cb499cf2886f935615b6ac02c3"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-lining-lifts-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-2.jpg",
+          "role": "짧은 가로 지퍼 아래의 겉감",
+          "alt": "AI 연출. No.1223 베이지 앞판의 짧은 지퍼와 그 아래 천을 손가락으로 가볍게 받친 모습",
+          "caption": "AI 연출. 짧은 지퍼 아래의 겉감을 받친 모습입니다. 앞판 가장자리를 지나가는 지퍼도 함께 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-1223-detail.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached catalog product photo strictly for Himawari No.1223 beige backpack, external dimensions 29 × 40 × 14 cm. Tall softly squared rectangular main beige body, single narrow black top grab loop, plain upper beige panel with shallow wrinkles, black main zipper/trim visible at the two top corners, projecting lower rectangular beige front pocket with rounded top and a black U-shaped boundary running around the top and down both sides, additional straight short black horizontal zipper high on the front panel with small pull on viewer-left, tiny rectangular black centered Himawari label beneath that zipper, left outer pocket pulls, muted beige side sleeves and base. Keep zipper location, trimming, logo scale, color and shape exact. Keep lining hidden in any view, as catalog does not show the lining for this pocket. Landscape 1536×1024. Editorial photographic view from a slight diagonal above, close focus on the LOWER beige front pocket, on a linen-covered desk. One adult hand lightly supports the beige exterior fabric with two fingers immediately below the left half of the SHORT straight horizontal black zipper, one of two visibly different tracks. Keep this horizontal zipper closed and unchanged with its pull on the left. Do not open the pouch or expose its inside. The U-shaped black zipper boundary is visible around all upper and left sides, with tiny black product wordmark below horizontal zipper, as in reference. Portion of plain upper panel still visible, top handle may be cropped. No other hands or accessories. Neutral window light. Exactly the catalog construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본의 베이지 겉감, 짧은 검은 지퍼와 왼쪽 손잡이, 앞주머니 둘레의 검은 지퍼와 중앙 검은 로고, 바깥쪽 주머니를 확인했다. 앞 주머니의 폭과 높이 관계가 유지됐다. 윗손잡이와 어깨끈은 구도 밖이며 안감은 노출하지 않았다.",
+          "generatedSha256": "6505d5bc76c0c6f17024ae95a145d28a3242529d9c377f5367188c117e81df4c"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-lining-lifts-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-13/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1223 베이지 백팩의 앞면",
+          "caption": "No.1223 베이지 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2587
+    },
+    {
+      "id": "backpack-hand-carry-stair-edge",
+      "title": "백팩을 손에 들고 계단을 오를 때 밑단은 어디를 지날까",
+      "summary": "갈색 밑단이 보이는 No.124 그린을 예로, 계단에 닿는 자리를 찾고 손에 든 가방의 위치를 살핍니다.",
+      "model": "No.124",
+      "color": "그린",
+      "tags": [
+        "백팩",
+        "손잡이",
+        "계단"
+      ],
+      "coreQuestion": "백팩을 손에 들고 계단을 오를 때 가방 밑단과 다음 계단 모서리의 간격을 어디에서 확인할까?",
+      "editorialForm": "계단 앞 바닥부터 한 단을 오른 직후, 층계참까지 이어지는 동선 해설",
+      "related": "backpack-top-handle-moving",
+      "productId": "coupang-8b1c3c32f9737b82",
+      "url": "https://himawari.co.kr/story/backpack-hand-carry-stair-edge.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-hand-carry-stair-edge.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-13/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-hand-carry-stair-edge.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-3.jpg",
+          "role": "계단 한 단을 오르며 손에 든 백팩",
+          "alt": "AI 연출. 베이지 바지 차림으로 계단을 오르며 No.124 그린 백팩을 손에 든 모습",
+          "caption": "AI 연출. 발이 한 단 위로 갈 때 갈색 밑단과 계단 모서리의 거리를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-124-hero.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached product reference exactly for Himawari No.124 green backpack, external dimensions 28 × 40 × 17 cm. Deep shaded evergreen nearly rectangular fabric body, dark webbing backpack shoulder straps behind, two short matching green carry handles with a small center keeper, two green fastening tabs and dark rivets near top, small central black rectangular Himawari logo with white letters, one large lower front green pocket with single horizontal BLACK zipper line across it (not a flap detail or double zipper), side pockets low at both outer edges, a distinct narrow warm brown orange band across the base, as seen in reference. Preserve all placements, color blocks, hardware and aspect ratio. In scenes with a hand, both carry handles are held together. Landscape 1536×1024. Fashion editorial winter daylight in a restrained building stairwell with a short run of wide limestone steps. Fictional adult Korean man ascending carefully, hand holding the original paired green handles beside the outer thigh, framing from lower ribs to footwear, viewed from side and slightly ahead, bag face fully visible in mid-foreground, entirely in frame. Plain charcoal coat and straight tan chinos, natural human proportions. One foot on the next stair, bag base visibly clear of the next stair lip, no physical overlap. No added signage, no diagrams.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 짙은 녹색 각진 몸통과 좁은 오렌지빛 갈색 밑단, 녹색 손잡이와 어두운 리벳, 검은 사각 명판, 검은 가로 지퍼와 옆주머니, 앞면과 밑단의 비율을 확인했다. 뒤의 검은 어깨끈 대부분은 몸통에 가려졌다.",
+          "generatedSha256": "bb109b06bbb9fdbe60128dc301c52746dd2d70d203300d8ed61f4ee0ae440bdf"
+        },
+        {
+          "image": "assets/story/backpack-hand-carry-stair-edge-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-13/catalog-3.jpg",
+          "role": "계단 끝과 갈색 밑단 사이의 간격",
+          "alt": "AI 연출. 계단 앞에서 No.124 그린 백팩을 손으로 들어 갈색 밑단과 계단 모서리 사이가 보이는 사진",
+          "caption": "AI 연출. 낮은 각도에서 보면 가방 밑단과 계단 모서리 사이가 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-13/generated-124-detail.png",
+          "prompt": "Create one new photorealistic horizontal Korean bag magazine photograph. Use attached product reference exactly for Himawari No.124 green backpack, external dimensions 28 × 40 × 17 cm. Deep shaded evergreen nearly rectangular fabric body, dark webbing backpack shoulder straps behind, two short matching green carry handles with a small center keeper, two green fastening tabs and dark rivets near top, small central black rectangular Himawari logo with white letters, one large lower front green pocket with single horizontal BLACK zipper line across it (not a flap detail or double zipper), side pockets low at both outer edges, a distinct narrow warm brown orange band across the base, as seen in reference. Preserve all placements, color blocks, hardware and aspect ratio. In scenes with a hand, both carry handles are held together. Landscape 1536×1024. Tight low slightly upward still-life photographic viewpoint from the edge of a stair looking at a bag held just above and in front of the next stair nosing. Still camera, with a person's charcoal sleeve/hand from upper left lifting original handles naturally. Show whole identifiable bag in near frontal three-quarter, especially the narrow orange brown bottom strip and its visible gap over the pale limestone nosing. Include one stair riser and the horizontal tread only. Keep backpack color and handle geometry exact. Cropped person without head, distinguish from larger scene focused on steps and legs. No printed labels except actual small brand.",
+          "generator": "imagegen",
+          "fidelityNotes": "녹색 윗손잡이와 양쪽 연결 탭, 가운데 검정 로고, 앞주머니 가로 지퍼와 얇은 갈색 밑단, 뒤쪽 검은 어깨끈과 몸통 비율을 실제 원본과 대조했다. 가방 밑단과 발판 모서리가 가려지지 않는 구도다.",
+          "generatedSha256": "2c06cbdee9372b1270d538e5fd395b78ed176d05bc6ed1b18a6c3ab32c33948e"
+        },
+        {
+          "image": "assets/story/backpack-hand-carry-stair-edge-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-13/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.124 그린 백팩의 앞면",
+          "caption": "No.124 그린 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8b1c3c32f9737b82/main-tMDkOi5DHD6LH5ZGmVwECKAknoILYf.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2560
+    }
+  ]
+}
