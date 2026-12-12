@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-13T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-13T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "9e65a3e95b2fd9b7b3b041f17a57cfe46f9f6c39",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2572
+      "publicationStatus": "verified",
+      "bodyChars": 2572,
+      "publication": {
+        "publishedAt": "2026-12-12T23:14:58.581Z",
+        "modifiedAt": "2026-12-12T23:14:58.581Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "articleSha256": "8f02f00356a3a0b1f1d23c6b21aadd914554d8122b791991a633fe01d4fe963f"
+      }
     },
     {
       "id": "backpack-front-pocket-lining-lifts",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2587
+      "publicationStatus": "verified",
+      "bodyChars": 2587,
+      "publication": {
+        "publishedAt": "2026-12-12T23:14:58.581Z",
+        "modifiedAt": "2026-12-12T23:14:58.581Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "articleSha256": "d175750143745639e2b71acdeab42e671b49e943b1460bee5eb61ba0242ee123"
+      }
     },
     {
       "id": "backpack-hand-carry-stair-edge",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8b1c3c32f9737b82/main-tMDkOi5DHD6LH5ZGmVwECKAknoILYf.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2560
+      "publicationStatus": "verified",
+      "bodyChars": 2560,
+      "publication": {
+        "publishedAt": "2026-12-12T23:14:58.581Z",
+        "modifiedAt": "2026-12-12T23:14:58.581Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-13/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-13/first-deployment-history.json",
+        "articleSha256": "507abb141dbc7d2d89af224b418d03f8d0a4f466647c6d251279a77939853683"
+      }
     }
   ]
 }
