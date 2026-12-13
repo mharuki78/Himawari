@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-13-everyday-0403",
+    "date": "2026-12-13",
+    "category": "everyday",
+    "title": "작업대에 종이를 펼칠 때",
+    "model": "0403",
+    "color": "브라운",
+    "productId": "coupang-2fecb77f47b7a8f8",
+    "scene": "나무 작업대에 브라운 백팩을 올려두고 흰 종이를 한 장 집어요. 검은 손잡이 아래로 작은 앞 파우치가 보여요.",
+    "alt": "AI 착용 연출. 작업대 위 No.0403 브라운 백팩의 손잡이를 잡고 옆의 흰 종이를 집는 모습",
+    "image": "/assets/lookbook/2026-12-13-everyday-0403.webp",
+    "thumbnail": "/assets/lookbook/2026-12-13-everyday-0403-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-13-city-9291",
+    "date": "2026-12-13",
+    "category": "city",
+    "title": "다리 아래 자전거길",
+    "model": "9291",
+    "color": "라벤더",
+    "productId": "store-13408069845",
+    "scene": "라벤더 백팩을 메고 다리 아래에서 자전거를 끌어요. 겨울 햇살에 자전거 그림자가 길게 드리워져요.",
+    "alt": "AI 착용 연출. No.9291 라벤더 백팩을 양어깨에 메고 다리 아래 자전거를 끌고 걷는 모습",
+    "image": "/assets/lookbook/2026-12-13-city-9291.webp",
+    "thumbnail": "/assets/lookbook/2026-12-13-city-9291-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-12-travel-1884",
     "date": "2026-12-12",
     "category": "travel",

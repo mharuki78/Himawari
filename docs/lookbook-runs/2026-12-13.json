@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-13",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-13T08:59:37.421+09:00",
+    "scheduledAt": "2026-12-13T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-13/deployment.json",
+  "baselineCommit": "3b585ea348e33457d8cadad5e12ae11caf4edbb0",
+  "baselineEvidence": "backups/lookbook-2026-12-13/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-13/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-13/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-13-everyday-0403",
+      "date": "2026-12-13",
+      "category": "everyday",
+      "title": "작업대에 종이를 펼칠 때",
+      "model": "0403",
+      "color": "브라운",
+      "productId": "coupang-2fecb77f47b7a8f8",
+      "scene": "나무 작업대에 브라운 백팩을 올려두고 흰 종이를 한 장 집어요. 검은 손잡이 아래로 작은 앞 파우치가 보여요.",
+      "alt": "AI 착용 연출. 작업대 위 No.0403 브라운 백팩의 손잡이를 잡고 옆의 흰 종이를 집는 모습",
+      "image": "/assets/lookbook/2026-12-13-everyday-0403.webp",
+      "thumbnail": "/assets/lookbook/2026-12-13-everyday-0403-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "overhead worktable photograph with hand on the bag",
+        "angle": "steep overhead diagonal",
+        "framing": "torso and hands tightly cropped above a worktable",
+        "activity": "holding the bag handles and picking up a sheet of paper",
+        "setting": "sunlit print studio with a wooden worktable"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-13/reference-0403.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-2fecb77f47b7a8f8/main-mPeRzgTAkVAAd1p67jGbjKaon4EdI1.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-2fecb77f47b7a8f8",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "generatedSource": "backups/lookbook-2026-12-13/generated-0403.png",
+      "prompt": "Create a single realistic 1024 × 1536 vertical photo for an independent Korean backpack fashion magazine. Match the attached original product photograph exactly. Himawari No.0403 Brown, catalog dimensions W28 × H40 × D17 cm. Keep the warm taupe brown rectangular narrow bag with side gussets and side sleeve pocket, black bottom edge, black webbing carrying handles and black padded backpack straps, black center hanging clip, tan hanging square pouch with round bottom corners, black zipper border, tan front slip panel, center little dark snap and small black square Himawari label near its lower right. The main bag has its own small black brand label partly below the pouch as in the reference. Keep every clipping point, edge, shape and color. The brief is an overhead, tabletop everyday editorial: a fictional Korean adult in a herringbone charcoal overshirt over a pale top stands beside an unvarnished workshop table. Camera looks down at a very steep diagonal around 65–75 degrees from horizontal. Frame from upper torso to the table edge, face not shown. Place the bag close and diagonally along the left half, laid gently with its front face upward and all edges in view; preserve depth and make the bag's separate front pouch, both labels and straps visually legible. The person lightly holds its genuine black top carry handles in one hand while using the other to bring a small blank print proof to the edge of a sheet at the right side. The print studio only has a stack of unmarked warm white paper and subtle daylight reflection, no logo or words outside existing bag labels. Relaxed authentic set, side winter sunlight, tactile canvas fibers and paper texture, sharp true colors. Asymmetrical editorial composition with the product spanning 53 percent of frame width; no extra objects overlapping the backpack.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성 사진을 나란히 보고 브라운 네모 몸판의 비율과 검은 밑단, 검은 손잡이와 검은 어깨끈, 옆주머니 및 측면 지퍼를 확인했다. 중앙 검은 고리와 둥근 모서리 파우치의 검은 테두리, 원형 스냅, 파우치와 본체에 각각 달린 검은 Himawari 라벨의 위치가 원본과 일치한다. 확인된 가로 28 × 세로 40 × 폭 17cm를 참조해 몸판과 파우치 비율을 봤다.",
+      "generatedSha256": "e571d4f0f73984b7bb8e41dcddc245d749fc6b260b25f5006fe3e74cef11bb2b"
+    },
+    {
+      "id": "2026-12-13-city-9291",
+      "date": "2026-12-13",
+      "category": "city",
+      "title": "다리 아래 자전거길",
+      "model": "9291",
+      "color": "라벤더",
+      "productId": "store-13408069845",
+      "scene": "라벤더 백팩을 메고 다리 아래에서 자전거를 끌어요. 겨울 햇살에 자전거 그림자가 길게 드리워져요.",
+      "alt": "AI 착용 연출. No.9291 라벤더 백팩을 양어깨에 메고 다리 아래 자전거를 끌고 걷는 모습",
+      "image": "/assets/lookbook/2026-12-13-city-9291.webp",
+      "thumbnail": "/assets/lookbook/2026-12-13-city-9291-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "low environmental walking photograph with a bicycle",
+        "angle": "low rear three-quarter",
+        "framing": "full body with bicycle wheels and bridge ceiling",
+        "activity": "walking beside and guiding a city bicycle while wearing both shoulder straps",
+        "setting": "winter bicycle path beneath an open-sided concrete bridge"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-13/reference-9291.jpg",
+      "sourceUrl": "https://shop-phinf.pstatic.net/20260416_30/1776315459037ny7Nf_JPEG/108348427949227048_692471493.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=store-13408069845",
+      "dimensionsCm": [
+        31,
+        45,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-13/generated-9291.png",
+      "prompt": "Create a single realistic 1024 × 1536 vertical Korean streetwear LookBook photograph. The only product is exactly the backpack in the attached real Himawari No.9291 Lavender photo, verified W31 × H45 × D15 cm. Preserve the soft dusty lavender tall rounded backpack, pale gray zipper piping and pull strips, real top handle and padded shoulder straps, pale gray side latch strap above mesh side pocket, front pale lavender horizontal zip above large gray-lavender mesh with white Himawari lettering and the small label above it, one small lavender pouch hanging on the viewer-right near that mesh, and separate low front compartment with gray oval loop lacing. Preserve the shapes and scale, mild materials, tiny right pouch and correct navy-free lavender colors. Never invent extra pockets, logos or knots. Use a fictional adult Korean man of lean build with closely cropped dark hair, deep warm espresso wool jacket and slate gray straight trousers. Exterior daylight, wide low knee-height camera angle from three quarters behind and to the right, full figure including shoes in view, person walking a normal dark green city bicycle slowly under an open-sided bare concrete urban overpass. Both feet are on the ground in a natural mid-stride scene; hands guide the bicycle by its handlebar on the far side away from camera, bicycle never overlaps bag. Show the entire backpack worn with both straps at a clear rear three-quarter angle with its front pocket face turned toward camera enough to inspect. Frame to leave a quiet area overhead with overpass beams, and low winter sun filtering from the distant side to cast long shadows along the bike lane. Camera perspective preserves actual bag proportions, bag occupies at least 30 percent of image width. Unbranded bicycle, no other people and no street text. No imitation of original model or setting, no graphic overlays.",
+      "fidelityReviewed": true,
+      "fidelityReview": "라벤더로 둥글게 올라오는 윗선과 윗손잡이, 양어깨에 놓인 끈, 앞 메쉬의 흰 Himawari 글자와 상단 라벨, 오른쪽의 작은 라벤더 파우치, 아래 포켓의 밝은 고리 끈과 옆 버클을 실제 원본과 대조했다. 반대쪽 메쉬 옆주머니는 이 각도에서 가려진다. 확인된 가로 31 × 세로 45 × 폭 15cm를 기준으로 착용 상태에서 가방의 세로 비율을 직접 비교했다.",
+      "generatedSha256": "4bcb0e2f7f015e73b10cc781b1066aba75c1a90f159a14548fc5a45a95b8d6d3"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-13/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-13/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-13/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-13/accepted-images.json"
+}
