@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-14T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-14T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "aaa20997da7a6912f93f9738cafeb956d1bfff68",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2493
+      "publicationStatus": "verified",
+      "bodyChars": 2493,
+      "publication": {
+        "publishedAt": "2026-12-13T23:14:05.995Z",
+        "modifiedAt": "2026-12-13T23:14:05.995Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "articleSha256": "1d19c7ee944f496e4af611a6f7259ec5ac6cadd847462585b54c4bb97e0e2c1f"
+      }
     },
     {
       "id": "backpack-strap-rear-door-sill",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-01bab6bcd7cd5306/main-1kn80rPMgZL0c4zCnLdjQI5HlXCByK.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2447
+      "publicationStatus": "verified",
+      "bodyChars": 2447,
+      "publication": {
+        "publishedAt": "2026-12-13T23:14:05.995Z",
+        "modifiedAt": "2026-12-13T23:14:05.995Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "articleSha256": "2493b03228a485b054802436e60dd08388dbe786abff6f3cb71cddc4ffc67e81"
+      }
     },
     {
       "id": "backpack-desk-hook-knee-clearance",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e0a821c04b799123/main-xriD4xvDiAOzf44NOyt6xuO6QqoaD6.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2589
+      "publicationStatus": "verified",
+      "bodyChars": 2589,
+      "publication": {
+        "publishedAt": "2026-12-13T23:14:05.995Z",
+        "modifiedAt": "2026-12-13T23:14:05.995Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-14/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-14/first-deployment-history.json",
+        "articleSha256": "e945a581242f37cf9bf0b08b72c1f66bf54e4f30667c9c81016f40f62ddad847"
+      }
     }
   ]
 }
