@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-14",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-14T08:00:00.056+09:00",
+    "scheduledAt": "2026-12-14T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-14T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "aaa20997da7a6912f93f9738cafeb956d1bfff68",
+  "publicationBaselineEvidence": "backups/story-2026-12-14/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-14.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-mesh-pocket-glove-fastener",
+      "title": "백팩 메쉬에 장갑의 찍찍이가 붙었을 때",
+      "summary": "No.9291 스카이블루의 망 포켓과 장갑 여밈을 살펴봅니다. 붙은 자리를 확인하고 망이 늘어나는지 보면서 떼는 방법입니다.",
+      "model": "No.9291",
+      "color": "스카이블루",
+      "tags": [
+        "백팩",
+        "메쉬 포켓",
+        "가방 관리"
+      ],
+      "coreQuestion": "장갑의 찍찍이가 백팩 메쉬에 붙었을 때 망의 올을 덜 당기려면 어떤 순서로 확인할까?",
+      "editorialForm": "붙은 자리 관찰에서 분리 직후의 상태까지 이어지는 상황별 점검",
+      "related": "backpack-paper-caught-in-mesh-pocket",
+      "productId": "coupang-6df96140584b67f7",
+      "url": "https://himawari.co.kr/story/backpack-mesh-pocket-glove-fastener.html",
+      "dimensionsCm": {
+        "width": 31,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-mesh-pocket-glove-fastener.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-14/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-mesh-pocket-glove-fastener.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-1.jpg",
+          "role": "망 포켓과 장갑을 나란히 둔 현관",
+          "alt": "AI 연출. 현관 벤치에 둔 No.9291 스카이블루 백팩과 검은 장갑",
+          "caption": "AI 연출. 장갑 손목에 달린 여밈과 앞면의 망 포켓을 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-9291-hero.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.9291 Sky Blue catalog backpack, W31 × H45 × D15 cm. Match attached real reference exactly: pale gray-blue rounded tall backpack and top handle, gray rectangular Himawari chest label, single blue horizontal zip with oval pull on viewer-left, silver-gray central mesh pocket with original white Himawari wordmark, original little blue-gray pouch clipped on viewer-right with rectangular brand label, gray horizontal strip below mesh, separate low front compartment edged in pale gray with horizontal blue zipper and two crossed loops of light cord, genuine gray side buckles and lower mesh side pockets. Keep gray blue color, original construction, exact pocket positions and scale. No extra buckles or labels. Do not attach accessory props to mesh. 1536 by 1024 horizontal editorial still life, the entire bag front fully facing camera on a low warm gray wood bench in an entryway, subtly three-quarter from nearby. A pair of dark fabric winter gloves with black hook-and-loop wrist tabs lies beside it on the bench with tabs folded shut, a visible air gap. Winter side daylight, photographic realism. Prioritize the real mesh, product size and strict original construction. No person.",
+          "generator": "imagegen",
+          "fidelityNotes": "스카이블루의 둥근 몸판과 윗손잡이, 밝은 회색 테두리와 옆 버클, 하얀 Himawari 글자가 보이는 망, 오른쪽 파우치와 아래 포켓의 끈 및 지퍼 위치를 원본과 대조했다. 어깨끈 대부분은 몸판 뒤에 있다.",
+          "generatedSha256": "7b8ec5c984affd9d2b82fbbb5f8cd08920d2491b1665d82f79fca1900fe4b394"
+        },
+        {
+          "image": "assets/story/backpack-mesh-pocket-glove-fastener-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-1.jpg",
+          "role": "망 포켓과 장갑 손목 여밈의 근접 구도",
+          "alt": "AI 연출. 앞쪽 망 포켓과 검은 장갑 손목의 찍찍이가 보이는 근접 사진",
+          "caption": "AI 연출. 장갑 손목의 여밈이 가방 망과 닿는 자리를 가늠해 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-9291-detail.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.9291 Sky Blue catalog backpack, W31 × H45 × D15 cm. Match attached real reference exactly: pale gray-blue rounded tall backpack and top handle, gray rectangular Himawari chest label, single blue horizontal zip with oval pull on viewer-left, silver-gray central mesh pocket with original white Himawari wordmark, original little blue-gray pouch clipped on viewer-right with rectangular brand label, gray horizontal strip below mesh, separate low front compartment edged in pale gray with horizontal blue zipper and two crossed loops of light cord, genuine gray side buckles and lower mesh side pockets. Keep gray blue color, original construction, exact pocket positions and scale. No extra buckles or labels. Do not attach accessory props to mesh. 1536 by 1024 horizontal close diagonal photograph chiefly framing the actual gray-blue mesh and the immediately adjacent blue zip and small existing pouch, in the same natural light. One adult hand places a single dark wool winter glove with a closed hook-and-loop cuff on the tabletop, separated from the bag by a visible gap at image edge. Exact fabric detail and logo. Look slightly down from camera left across the lower half of the front, no deformation, some edges and top handle may be naturally cropped, no cutouts or new hardware.",
+          "generator": "imagegen",
+          "fidelityNotes": "앞지퍼 손잡이의 모양, 망의 흰 로고와 회색 아래 띠, 옆의 파우치와 버클, 아래 포켓의 두 고리 모양을 확인했다. 윗손잡이는 구도 바깥에 있다.",
+          "generatedSha256": "0efae76cdcb76332dfed19252f077fbc693aecfcc10395d35f913545e2d9d8df"
+        },
+        {
+          "image": "assets/story/backpack-mesh-pocket-glove-fastener-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-14/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9291 스카이블루 백팩의 앞면",
+          "caption": "No.9291 스카이블루 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2493
+    },
+    {
+      "id": "backpack-strap-rear-door-sill",
+      "title": "백팩을 차에 실을 때 어깨끈이 문턱에 남는다면",
+      "summary": "No.1211 네이비의 윗손잡이와 어깨끈을 보며 차에 싣는 동안과 차 문을 닫기 직전에 각각 살필 자리를 짚습니다.",
+      "model": "No.1211",
+      "color": "네이비",
+      "tags": [
+        "백팩",
+        "어깨끈",
+        "차량 이동"
+      ],
+      "coreQuestion": "정차한 차 뒷좌석에 백팩을 옮길 때 어깨끈이나 조절끈 끝이 문턱에 남았는지 어디에서 확인할까?",
+      "editorialForm": "인도에서 가방을 들 때부터 좌석에 내려놓고 문을 닫기 전까지 이어지는 동작 해설",
+      "related": "backpack-loose-strap-ends",
+      "productId": "coupang-01bab6bcd7cd5306",
+      "url": "https://himawari.co.kr/story/backpack-strap-rear-door-sill.html",
+      "dimensionsCm": {
+        "width": 26,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 56페이지의 1211 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-strap-rear-door-sill.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-14/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-strap-rear-door-sill.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-2.jpg",
+          "role": "뒷좌석에 백팩을 옮기는 손",
+          "alt": "AI 연출. 정차한 차의 열린 뒷문에서 No.1211 네이비의 손잡이와 몸판을 받쳐 좌석으로 옮기는 모습",
+          "caption": "AI 연출. 가방을 차에 넣을 때 몸판 뒤의 끈이 들어오는 자리를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-1211-hero.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.1211 Navy catalog backpack, W26 × H40 × D17 cm. Exact original product in attached photo: deep navy tall squared-soft body, two small matching carry handles joined at center, fabric tabs with exactly two black round rivets each, small white centered embroidered Himawari wordmark, narrow navy top-zip pull tabs at both top corners, one large navy lower front pocket with black curved zipper and two silver center zipper pulls, low side sleeves and black buckle assemblies on the navy padded shoulder straps. Preserve original colors, shape, rounded lower corners and scale. No added decoration or straps. 1536 by 1024 horizontal cinematic fashion editorial, fictional Korean adult traveler in warm brown wool coat sleeves, face out of frame. Beside an already stationary parked car with its rear passenger door open, one hand holding both genuine top handles of the backpack over the outer edge of the rear seat, safely well inside the door sill, with the other hand gently guiding the bag body. Entire actual bag seen from a moderately front three-quarter direction, nearly square to camera, right strap draping inward. No danger, show still interior with seat, jamb and sill distinct, bright diffuse daylight, no brand on car. Subject outside the open door standing on sidewalk.",
+          "generator": "imagegen",
+          "fidelityNotes": "네이비 몸통과 두 손잡이, 고정 탭의 두 검은 점, 가운데 흰 로고, 곡선 앞주머니의 은색 지퍼 손잡이 두 개, 옆 포켓과 어깨끈의 비율을 확인했다.",
+          "generatedSha256": "c4955571051b6ae65f2f65220de72563242a73e621a9209968e1875d0cb55bd8"
+        },
+        {
+          "image": "assets/story/backpack-strap-rear-door-sill-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-2.jpg",
+          "role": "문턱 안쪽 좌석의 어깨끈",
+          "alt": "AI 연출. No.1211 네이비 백팩의 오른쪽 어깨끈이 차 문턱보다 안쪽에 놓인 모습",
+          "caption": "AI 연출. 문을 닫기 전 어깨끈 끝과 문턱 위치를 함께 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-1211-detail.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.1211 Navy catalog backpack, W26 × H40 × D17 cm. Exact original product in attached photo: deep navy tall squared-soft body, two small matching carry handles joined at center, fabric tabs with exactly two black round rivets each, small white centered embroidered Himawari wordmark, narrow navy top-zip pull tabs at both top corners, one large navy lower front pocket with black curved zipper and two silver center zipper pulls, low side sleeves and black buckle assemblies on the navy padded shoulder straps. Preserve original colors, shape, rounded lower corners and scale. No added decoration or straps. 1536 by 1024 horizontal close image from a slightly lower diagonal across an open rear passenger car doorway. Backpack already resting upright on the dark fabric seat inside the still parked car. Waist-high product at the front of the frame to one side, full navy front and right shoulder strap clear. Original navy shoulder strap rests on the fabric behind the bag; sill visibly clear at bottom edge. Emphasize spatial distinction between car sill and backpack strap. Daylight, no person or hands, framed closely, no vehicle logos.",
+          "generator": "imagegen",
+          "fidelityNotes": "각진 가방 모서리와 밑단의 둥근 선, 앞쪽 은색 지퍼 손잡이, 흰 로고와 네이비 손잡이, 옆주머니 뒤쪽으로 늘어진 어깨끈과 검은 버클을 원본과 대조했다.",
+          "generatedSha256": "a3652c459f680c7f5cee6328a9035eb5fbcee265d2073fc0af79562c8962bb76"
+        },
+        {
+          "image": "assets/story/backpack-strap-rear-door-sill-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-14/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1211 네이비 백팩의 앞면",
+          "caption": "No.1211 네이비 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-01bab6bcd7cd5306/main-1kn80rPMgZL0c4zCnLdjQI5HlXCByK.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2447
+    },
+    {
+      "id": "backpack-desk-hook-knee-clearance",
+      "title": "책상 아래 걸어 둔 백팩이 무릎에 닿을 때",
+      "summary": "No.1089 베이지의 옆면과 앞주머니를 예로, 의자를 당길 때와 서랍을 열 때 가방이 차지하는 자리를 비교합니다.",
+      "model": "No.1089",
+      "color": "베이지",
+      "tags": [
+        "백팩",
+        "수납 공간",
+        "앞주머니"
+      ],
+      "coreQuestion": "책상 아래의 가방 걸이에 백팩을 뒀을 때 무릎과 서랍이 지나갈 자리를 어떻게 확인할까?",
+      "editorialForm": "같은 책상에서 걸이 위치와 가방이 향하는 쪽을 바꿔 보는 배치 비교",
+      "related": "cafe-backpack-placement-guide",
+      "productId": "coupang-e0a821c04b799123",
+      "url": "https://himawari.co.kr/story/backpack-desk-hook-knee-clearance.html",
+      "dimensionsCm": {
+        "width": 29.5,
+        "height": 42,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-desk-hook-knee-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-14/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-desk-hook-knee-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-3.jpg",
+          "role": "책상 옆에 걸린 가방과 의자",
+          "alt": "AI 연출. 책상 끝 가방 걸이에 달린 No.1089 베이지와 그 옆 의자에 앉은 사람의 무릎",
+          "caption": "AI 연출. 의자를 당겼을 때 가방 앞주머니가 무릎에 가까워지는지 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-1089-hero.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.1089 Beige catalog backpack, W29.5 × H42 × D12 cm. Exact reference: softly rectangular beige tall body, two short beige grab handles and beige sewn front handle strips, a small central white circular logo with faint Himawari, a single large projecting rectangular beige front pocket with a horizontal fabric lip above the zipper and dark left pull, pale beige side sleeve with thin black drawcord loop near top and separate vertical seam extending to lower corner, exact color and depth. Keep handles and pale padded shoulder straps correct, no extra pockets, no added logo or text. Body stays closed. 1536 by 1024 horizontal quiet workplace editorial. View from the open side of a simple wood desk at seated knee height, no face. A fictional adult woman in slate chinos is seated normally in her chair at the desk, knees with generous space to move. Beside them, the beige No.1089 backpack hangs by both original top handles from a single small genuine utility bag hook on the outer end of the desk, with the front still facing camera and a visible gap to the nearest knee. Legible whole bag, no distortion. Natural side daylight in a Korean reading room, no signage. The hook is firmly part of the desk side and not a drawer pull.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 베이지 세로 몸판, 윗손잡이와 전면의 두 세로 띠, 밝은 둥근 로고, 앞포켓 덮개와 왼쪽 어두운 지퍼, 오른쪽 옆주머니의 조임끈, 전체 비율을 대조했다. 어깨끈은 뒤에 놓여 일부가 가려진다.",
+          "generatedSha256": "4f1a452b3c8b680230e5f1c998e58c18fcdf6bc5c385909bd3152abf4d916735"
+        },
+        {
+          "image": "assets/story/backpack-desk-hook-knee-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-14/catalog-3.jpg",
+          "role": "앞주머니와 옆주머니 깊이의 차이",
+          "alt": "AI 연출. No.1089 베이지의 앞주머니 덮개와 옆주머니의 검은 조임끈을 본 사선 사진",
+          "caption": "AI 연출. 가방을 돌리면 앞포켓과 옆포켓 중 어느 쪽이 무릎에 가까운지 달라집니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-14/generated-1089-detail.png",
+          "prompt": "Generate one natural, precise photorealistic editorial photograph. Himawari No.1089 Beige catalog backpack, W29.5 × H42 × D12 cm. Exact reference: softly rectangular beige tall body, two short beige grab handles and beige sewn front handle strips, a small central white circular logo with faint Himawari, a single large projecting rectangular beige front pocket with a horizontal fabric lip above the zipper and dark left pull, pale beige side sleeve with thin black drawcord loop near top and separate vertical seam extending to lower corner, exact color and depth. Keep handles and pale padded shoulder straps correct, no extra pockets, no added logo or text. Body stays closed. 1536 by 1024 horizontal, a tight oblique side-front product study at tabletop height. Entire beige bag stands on a pale oak table. Main body width and projecting front pocket lip are distinct, side pocket and its simple black drawcord evident. Focus on the side silhouette and the raised face of the front pocket, original recessed black zipper pull and faint circular badge on front. No model no additional accessories. Natural side light, subtle neutral background, exact product.",
+          "generator": "imagegen",
+          "fidelityNotes": "베이지 몸판과 같은 색 손잡이, 원형 로고, 앞포켓 덮개와 왼쪽 손잡이, 오른쪽의 검은 조임끈 및 베이지 어깨끈의 배치와 비율을 직접 확인했다.",
+          "generatedSha256": "a1a51c244f0ef967d5bc69204a3495537bda331b9ce5399a6ecf4306dbd5920b"
+        },
+        {
+          "image": "assets/story/backpack-desk-hook-knee-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-14/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1089 베이지 백팩의 앞면",
+          "caption": "No.1089 베이지 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e0a821c04b799123/main-xriD4xvDiAOzf44NOyt6xuO6QqoaD6.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2589
+    }
+  ]
+}

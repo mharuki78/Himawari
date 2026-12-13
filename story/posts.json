@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-mesh-pocket-glove-fastener",
+    "title": "백팩 메쉬에 장갑의 찍찍이가 붙었을 때",
+    "date": "2026-12-14",
+    "summary": "No.9291 스카이블루의 망 포켓과 장갑 여밈을 살펴봅니다. 붙은 자리를 확인하고 망이 늘어나는지 보면서 떼는 방법입니다.",
+    "description": "No.9291 스카이블루의 망 포켓과 장갑 여밈을 살펴봅니다. 붙은 자리를 확인하고 망이 늘어나는지 보면서 떼는 방법입니다.",
+    "tags": [
+      "백팩",
+      "메쉬 포켓",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-mesh-pocket-glove-fastener.webp",
+    "imageAlt": "AI 연출. 현관 벤치에 둔 No.9291 스카이블루 백팩과 검은 장갑",
+    "images": [
+      "../assets/story/backpack-mesh-pocket-glove-fastener.webp",
+      "../assets/story/backpack-mesh-pocket-glove-fastener-detail.webp",
+      "../assets/story/backpack-mesh-pocket-glove-fastener-reference.webp"
+    ],
+    "url": "backpack-mesh-pocket-glove-fastener.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "붙은 자리 관찰에서 분리 직후의 상태까지 이어지는 상황별 점검",
+    "coreQuestion": "장갑의 찍찍이가 백팩 메쉬에 붙었을 때 망의 올을 덜 당기려면 어떤 순서로 확인할까?"
+  },
+  {
+    "id": "backpack-strap-rear-door-sill",
+    "title": "백팩을 차에 실을 때 어깨끈이 문턱에 남는다면",
+    "date": "2026-12-14",
+    "summary": "No.1211 네이비의 윗손잡이와 어깨끈을 보며 차에 싣는 동안과 차 문을 닫기 직전에 각각 살필 자리를 짚습니다.",
+    "description": "No.1211 네이비의 윗손잡이와 어깨끈을 보며 차에 싣는 동안과 차 문을 닫기 직전에 각각 살필 자리를 짚습니다.",
+    "tags": [
+      "백팩",
+      "어깨끈",
+      "차량 이동"
+    ],
+    "image": "../assets/story/backpack-strap-rear-door-sill.webp",
+    "imageAlt": "AI 연출. 정차한 차의 열린 뒷문에서 No.1211 네이비의 손잡이와 몸판을 받쳐 좌석으로 옮기는 모습",
+    "images": [
+      "../assets/story/backpack-strap-rear-door-sill.webp",
+      "../assets/story/backpack-strap-rear-door-sill-detail.webp",
+      "../assets/story/backpack-strap-rear-door-sill-reference.webp"
+    ],
+    "url": "backpack-strap-rear-door-sill.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "인도에서 가방을 들 때부터 좌석에 내려놓고 문을 닫기 전까지 이어지는 동작 해설",
+    "coreQuestion": "정차한 차 뒷좌석에 백팩을 옮길 때 어깨끈이나 조절끈 끝이 문턱에 남았는지 어디에서 확인할까?"
+  },
+  {
+    "id": "backpack-desk-hook-knee-clearance",
+    "title": "책상 아래 걸어 둔 백팩이 무릎에 닿을 때",
+    "date": "2026-12-14",
+    "summary": "No.1089 베이지의 옆면과 앞주머니를 예로, 의자를 당길 때와 서랍을 열 때 가방이 차지하는 자리를 비교합니다.",
+    "description": "No.1089 베이지의 옆면과 앞주머니를 예로, 의자를 당길 때와 서랍을 열 때 가방이 차지하는 자리를 비교합니다.",
+    "tags": [
+      "백팩",
+      "수납 공간",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-desk-hook-knee-clearance.webp",
+    "imageAlt": "AI 연출. 책상 끝 가방 걸이에 달린 No.1089 베이지와 그 옆 의자에 앉은 사람의 무릎",
+    "images": [
+      "../assets/story/backpack-desk-hook-knee-clearance.webp",
+      "../assets/story/backpack-desk-hook-knee-clearance-detail.webp",
+      "../assets/story/backpack-desk-hook-knee-clearance-reference.webp"
+    ],
+    "url": "backpack-desk-hook-knee-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "같은 책상에서 걸이 위치와 가방이 향하는 쪽을 바꿔 보는 배치 비교",
+    "coreQuestion": "책상 아래의 가방 걸이에 백팩을 뒀을 때 무릎과 서랍이 지나갈 자리를 어떻게 확인할까?"
+  },
+  {
     "id": "backpack-strap-adjuster-underarm-contact",
     "title": "백팩 어깨끈을 줄인 뒤 조절 버클이 팔에 닿을 때",
     "date": "2026-12-13",
