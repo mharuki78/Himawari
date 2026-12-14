@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-15",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-15T08:01:21.843+09:00",
+    "scheduledAt": "2026-12-15T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-15T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "8ef5551087c921d7156d67f98ff7d364a2944550",
+  "publicationBaselineEvidence": "backups/story-2026-12-15/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-15.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-back-panel-bulge-packing",
+      "title": "백팩을 채운 뒤 등판 한쪽이 불룩해졌을 때",
+      "summary": "No.0403 민트의 옆면을 예로, 등판에 생긴 돌출을 찾고 짐의 방향을 바꿔 다시 메어 봅니다.",
+      "model": "No.0403",
+      "color": "민트",
+      "tags": [
+        "백팩",
+        "등판",
+        "수납"
+      ],
+      "coreQuestion": "짐을 넣은 백팩의 등판 한쪽이 불룩해졌을 때 케이스 모서리와 짐이 쏠린 자리를 어떻게 구분할까?",
+      "editorialForm": "튀어나온 자리가 움직이는 경우와 그대로 남는 경우를 비교하는 수납 관찰",
+      "related": "folding-phone-stand-backpack",
+      "productId": "coupang-ae9fd0c86784de82",
+      "url": "https://himawari.co.kr/story/backpack-back-panel-bulge-packing.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "image": "assets/story/backpack-back-panel-bulge-packing.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-15/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-back-panel-bulge-packing.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-1.jpg",
+          "role": "착용 상태에서 옆선 보기",
+          "alt": "AI 착용 연출. 현관 앞에서 민트색 No.0403을 멘 사람의 비스듬한 뒷모습",
+          "caption": "AI 착용 연출. 가방을 멨을 때 옆주머니와 검은 어깨끈이 놓이는 방향을 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-0403-hero.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.0403 mint backpack, real external dimensions W28 × H40 × D17 cm. Exact soft pale mint rectilinear body with original wide black top grab handles, black padded shoulder straps and black bottom band, matching mint gusset with open side sleeve, small black center clip, front mint square removable pouch with rounded lower corners and black top zipper edging, single dark circular snap above and small rectangular black Himawari label at lower right. Main bag has its original separate black square brand label partly visible below pouch. Correct loop location and panel lines, no new pockets or logos, no invented inside structure. Quiet entryway, fictional Korean adult male shopper in oat wool overcoat checking how his bag rests against his back. Worn on both shoulders, viewed from side/rear three-quarter at chest height, with the complete bag front and mint side profile and strap positions clearly visible. Person's relaxed arm along body, no manipulation of the bag, avoid deformations. Bright winter side daylight, neutral background. 1536×1024 landscape, naturally styled apparel.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 옅은 민트색 몸판, 검은 바닥과 끈, 앞에 단 파우치의 검은 테두리·클립·원형 단추와 두 검은 패치, 옆주머니 및 몸판 비율을 대조했다. 등판 안쪽은 착용자에게 가려진다.",
+          "generatedSha256": "4efcd66f1f6eec0b94d4b0f4cda897757ac178f1ac34c81ee3b02ae5a1e370ba"
+        },
+        {
+          "image": "assets/story/backpack-back-panel-bulge-packing-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-1.jpg",
+          "role": "케이스를 가방과 따로 놓은 장면",
+          "alt": "AI 연출. 나무 선반 위의 민트색 No.0403과 옆에 놓인 단단한 케이스와 접은 니트",
+          "caption": "AI 연출. 단단한 케이스와 접은 니트를 가방 밖에 두고 각각의 모서리와 두께를 살펴보는 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-0403-detail.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.0403 mint backpack, real external dimensions W28 × H40 × D17 cm. Exact soft pale mint rectilinear body with original wide black top grab handles, black padded shoulder straps and black bottom band, matching mint gusset with open side sleeve, small black center clip, front mint square removable pouch with rounded lower corners and black top zipper edging, single dark circular snap above and small rectangular black Himawari label at lower right. Main bag has its original separate black square brand label partly visible below pouch. Correct loop location and panel lines, no new pockets or logos, no invented inside structure. Landscape 1536×1024, precise side-front three-quarter product study at counter height, standing fully visible on natural wood pale entry shelf. Beside it on the same shelf, visibly separate, are an unbranded shallow closed hard-shell pencil case and a flat folded knit. They illustrate comparing shapes near a back panel; the backpack stays closed, do not add bulging, cutaway, interior or hidden features. Deep focus on side sleeve, front pouch and bottom edge. Shadows gently indicate relative depths.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 손잡이와 어깨끈, 민트색 몸판과 옆주머니, 앞 파우치의 연결부·테두리, 로고 패치와 바닥의 위치 및 전체 비율을 확인했다. 소품은 밖에 놓여 있다.",
+          "generatedSha256": "61ce079f29b74791a271b9f59d7bd329f754f50c302c7bf8c34bacd244518f75"
+        },
+        {
+          "image": "assets/story/backpack-back-panel-bulge-packing-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-15/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0403 민트 백팩의 앞면",
+          "caption": "No.0403 민트 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2662
+    },
+    {
+      "id": "backpack-side-pocket-umbrella-loops",
+      "title": "백팩 옆주머니에서 우산 손목끈이 조임끈에 걸렸을 때",
+      "summary": "No.0513 그레이의 옆주머니를 보며 접이식 우산의 손목끈과 가방 조임끈이 겹치는 자리를 확인합니다.",
+      "model": "No.0513",
+      "color": "그레이",
+      "tags": [
+        "백팩",
+        "옆주머니",
+        "조임끈"
+      ],
+      "coreQuestion": "백팩 옆주머니에서 접이식 우산을 꺼낼 때 손목끈과 포켓 조임끈이 함께 올라오면 어디부터 풀어볼까?",
+      "editorialForm": "우산을 꺼내다가 멈춘 장면에서 출발해 걸린 고리를 거슬러 찾는 사용 기록",
+      "related": "backpack-side-pocket-opening-measurement",
+      "productId": "no-0513-8be6ce31",
+      "url": "https://himawari.co.kr/story/backpack-side-pocket-umbrella-loops.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-side-pocket-umbrella-loops.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-15/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-pocket-umbrella-loops.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-2.jpg",
+          "role": "가방 전체와 우산 놓인 위치 보기",
+          "alt": "AI 연출. 나무 탁자 위에 세운 No.0513 그레이 백팩과 옆에 놓인 남색 접이식 우산",
+          "caption": "AI 연출. 가방 가운데의 긴 조임끈과 옆주머니의 짧은 조임끈을 구분해 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-0513-hero.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.0513 Gray backpack, W30 × H43 × D15 cm. Exact dark warm gray rounded body and plain black lower section, wide dark gray front fold, small original black top loop and black padded shoulder straps, pale dusty pink gathered top opening closed with one black circular toggle and two ends of speckled black cord looped down the middle. Match two low gathered side sleeve pockets with pink rims and small individual dark cords at their upper edges. Preserve below the fold the two original small black zip pulls with small light/pink ends toward viewer-left and original white-outlined triangular Himawari logo at lower viewer-right. Keep faithful original silhouette, rivets, seams and proportions. No additional compartments. Landscape 1536×1024 realistic editorial photo in a simple Korean apartment mudroom. Straight front three-quarter with the entire bag standing on a gray oak bench. A separate plain navy compact folded umbrella wrapped in its own strap rests near the bag's viewer-right, outside the pocket and with its closed strap visible, its skinny wrist loop lies fully on the bench and never tangles with the bag. Clean soft daylight. Exact product and visual proportions, no extra accessories.",
+          "generator": "imagegen",
+          "fidelityNotes": "회색 몸판과 검은 하단, 분홍 테두리, 양쪽 옆주머니, 각 조임끈, 앞 지퍼 손잡이와 삼각 로고, 가방의 비율을 원본과 비교했다.",
+          "generatedSha256": "d46f135d126167f85846d740fad22bf6302a4a03c4f5d0942e71311d081b8fc9"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-umbrella-loops-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-2.jpg",
+          "role": "포켓과 우산의 두 끈을 따로 보여 주는 근접 장면",
+          "alt": "AI 연출. No.0513 그레이 옆주머니 옆에서 손으로 접이식 우산의 손목끈을 펼친 모습",
+          "caption": "AI 연출. 우산의 손목끈을 펼쳐 옆주머니 조임끈과 따로 보이게 했습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-0513-detail.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.0513 Gray backpack, W30 × H43 × D15 cm. Exact dark warm gray rounded body and plain black lower section, wide dark gray front fold, small original black top loop and black padded shoulder straps, pale dusty pink gathered top opening closed with one black circular toggle and two ends of speckled black cord looped down the middle. Match two low gathered side sleeve pockets with pink rims and small individual dark cords at their upper edges. Preserve below the fold the two original small black zip pulls with small light/pink ends toward viewer-left and original white-outlined triangular Himawari logo at lower viewer-right. Keep faithful original silhouette, rivets, seams and proportions. No additional compartments. Landscape 1536×1024 tight low oblique close-up of the bag's viewer-right side pocket opening with original pink hem and short black adjustment cord; the triangular white-outlined Himawari logo stays on the bottom-right front panel, not the side pocket. Show the folded compact navy umbrella supported horizontally by one hand on its shaft near the side pocket, wrist loop lifted lightly by fingers, clearly outside and separated from the bag. Main mouth and center cord can be partially visible out of focus, not conflated with side cord. No inserted umbrella or simulated measurements. Warm natural light, clear materials and anatomically correct hand.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 옆주머니 분홍 테두리와 짧은 조임끈, 검은 어깨끈·하단, 삼각 로고, 회색 몸판의 폭을 살폈다. 가방 위쪽은 화면에서 일부 잘린다.",
+          "generatedSha256": "933678bf157be8a2d251a309c54a4f19739f63a000a2efbe57e69d95ccd6a315"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-umbrella-loops-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-15/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0513 그레이 백팩의 앞면",
+          "caption": "No.0513 그레이 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8be6ce31-4392-4fb2-8689-4586d3369b43/main-oEZ5RxO8FWcg1BO85gTA3cRxuJ2tdw.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2638
+    },
+    {
+      "id": "backpack-front-wear-strap-neck-space",
+      "title": "백팩을 잠깐 앞으로 멨을 때 어깨끈이 목에 닿는다면",
+      "summary": "No.194L 라벤더의 어깨끈과 손잡이를 보며 앞으로 멨을 때 목 앞과 팔에 닿는 자리를 살펴봅니다.",
+      "model": "No.194L",
+      "color": "라벤더",
+      "tags": [
+        "백팩",
+        "착용",
+        "어깨끈"
+      ],
+      "coreQuestion": "백팩을 잠깐 앞으로 옮겨 멨을 때 어깨끈이 목 쪽으로 모이면 내려놓기 전에 무엇을 확인할까?",
+      "editorialForm": "앞으로 메는 짧은 순간에 생기는 세 가지 질문과 각각의 확인 방법",
+      "related": "backpack-front-cradle-carry",
+      "productId": "coupang-08039b2ac81db358",
+      "url": "https://himawari.co.kr/story/backpack-front-wear-strap-neck-space.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 44페이지의 194L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-wear-strap-neck-space.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-15/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-wear-strap-neck-space.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-3.jpg",
+          "role": "가방을 앞으로 멘 상태에서 목 주변 보기",
+          "alt": "AI 착용 연출. 역 통로에서 No.194L 라벤더를 앞으로 멘 사람이 가방을 내려다보는 모습",
+          "caption": "AI 착용 연출. 겨울 겉옷 위에 가방을 앞으로 멨을 때 목 옆에 어깨끈이 놓이는 모습을 보여 줍니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-194L-hero.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.194L Lavender backpack, W28 × H39 × D15 cm, exact contents of reference bag: softly squared lavender body, lavender twin short carry handles together with small beige keeper with light snap, two wide lavender mounts and two upper rounded light-metal rings each above a beige cross-stitched rectangular tab, original pale lavender broad shoulder straps and lavender adjustment webbing. Centered light beige-edged Himawari logo on the large lower front lavender flap, the two beige vertical tabs have silver circular rivets above silver square buckles and holes, each extends to the original lower edge. Pale beige side upper zipper pull at viewer-left. Exact flap size, seams and all proportions, no new straps or other pockets. Landscape 1536×1024 editorial floor-to-chest view framed head to hips with nearest side of an ordinary adult Korean woman standing still near a bright station column, wearing a charcoal-gray coat. She has momentarily brought her backpack around onto the FRONT of her upper body so the padded back of the bag rests against her torso, the two original lavender padded straps both run naturally over her two shoulders around her arms to their original bottom attachments. Both her arms relaxed at sides, head slightly looking down, enough space between side of neck and lavender straps, backpack full front faces camera. No chest buckle besides the two original front-pocket buckles. The bag is same scale on body as W28cm and H39cm; do not disguise it as a small chest bag, no extra straps.",
+          "generator": "imagegen",
+          "fidelityNotes": "연보라 몸판과 넓은 어깨끈, 상단 손잡이와 베이지색 고정 띠, 금속 고리 두 개, 앞주머니 덮개와 두 띠·버클, 중앙 로고와 몸판 비율을 확인했다.",
+          "generatedSha256": "5fe42e575a2a7d0078684750930d0df5b0dc76c26914e94a16d727e3c5983e66"
+        },
+        {
+          "image": "assets/story/backpack-front-wear-strap-neck-space-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-15/catalog-3.jpg",
+          "role": "내려놓은 가방의 손잡이와 어깨끈 확인",
+          "alt": "AI 연출. 나무 상판 위에 세운 No.194L 라벤더의 손잡이와 양옆으로 펼친 어깨끈",
+          "caption": "AI 연출. 가방을 내려놓았을 때 위 손잡이와 양옆의 넓은 끈, 아래쪽 조절부를 함께 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-15/generated-194L-detail.png",
+          "prompt": "Create one photorealistic Korean magazine photo. Himawari No.194L Lavender backpack, W28 × H39 × D15 cm, exact contents of reference bag: softly squared lavender body, lavender twin short carry handles together with small beige keeper with light snap, two wide lavender mounts and two upper rounded light-metal rings each above a beige cross-stitched rectangular tab, original pale lavender broad shoulder straps and lavender adjustment webbing. Centered light beige-edged Himawari logo on the large lower front lavender flap, the two beige vertical tabs have silver circular rivets above silver square buckles and holes, each extends to the original lower edge. Pale beige side upper zipper pull at viewer-left. Exact flap size, seams and all proportions, no new straps or other pockets. Landscape 1536×1024 standalone bag at a slightly elevated diagonal on an oak tabletop, softly diffused daylight. Both original lavender padded shoulder straps lie away from either side, their original beginning and lower ends visible where possible. Emphasize the original top carry handles and their two separate beige tabs and light metal rings, and keep the whole front flap, lettering and bottom of bag readable. Quiet neutral home, no other object. Faithful exact reference, no person and no overlay.",
+          "generator": "imagegen",
+          "fidelityNotes": "라벤더 몸판·어깨끈의 폭과 색, 위 손잡이의 베이지 띠, 두 금속 고리와 사각 띠, 중앙 로고, 앞주머니 덮개와 두 버클 및 형태 비율을 확인했다.",
+          "generatedSha256": "794c0d5bd9da8cfac4435b4e70460edb437fafae0ceff5b8aac21738aa37b768"
+        },
+        {
+          "image": "assets/story/backpack-front-wear-strap-neck-space-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-15/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.194L 라벤더 백팩의 앞면",
+          "caption": "No.194L 라벤더 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-08039b2ac81db358/main-mkrOsxkr3orTIBRMVe620YMpIMn39j.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2566
+    }
+  ]
+}

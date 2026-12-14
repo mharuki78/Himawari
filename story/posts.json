@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-back-panel-bulge-packing",
+    "title": "백팩을 채운 뒤 등판 한쪽이 불룩해졌을 때",
+    "date": "2026-12-15",
+    "summary": "No.0403 민트의 옆면을 예로, 등판에 생긴 돌출을 찾고 짐의 방향을 바꿔 다시 메어 봅니다.",
+    "description": "No.0403 민트의 옆면을 예로, 등판에 생긴 돌출을 찾고 짐의 방향을 바꿔 다시 메어 봅니다.",
+    "tags": [
+      "백팩",
+      "등판",
+      "수납"
+    ],
+    "image": "../assets/story/backpack-back-panel-bulge-packing.webp",
+    "imageAlt": "AI 착용 연출. 현관 앞에서 민트색 No.0403을 멘 사람의 비스듬한 뒷모습",
+    "images": [
+      "../assets/story/backpack-back-panel-bulge-packing.webp",
+      "../assets/story/backpack-back-panel-bulge-packing-detail.webp",
+      "../assets/story/backpack-back-panel-bulge-packing-reference.webp"
+    ],
+    "url": "backpack-back-panel-bulge-packing.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "튀어나온 자리가 움직이는 경우와 그대로 남는 경우를 비교하는 수납 관찰",
+    "coreQuestion": "짐을 넣은 백팩의 등판 한쪽이 불룩해졌을 때 케이스 모서리와 짐이 쏠린 자리를 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-side-pocket-umbrella-loops",
+    "title": "백팩 옆주머니에서 우산 손목끈이 조임끈에 걸렸을 때",
+    "date": "2026-12-15",
+    "summary": "No.0513 그레이의 옆주머니를 보며 접이식 우산의 손목끈과 가방 조임끈이 겹치는 자리를 확인합니다.",
+    "description": "No.0513 그레이의 옆주머니를 보며 접이식 우산의 손목끈과 가방 조임끈이 겹치는 자리를 확인합니다.",
+    "tags": [
+      "백팩",
+      "옆주머니",
+      "조임끈"
+    ],
+    "image": "../assets/story/backpack-side-pocket-umbrella-loops.webp",
+    "imageAlt": "AI 연출. 나무 탁자 위에 세운 No.0513 그레이 백팩과 옆에 놓인 남색 접이식 우산",
+    "images": [
+      "../assets/story/backpack-side-pocket-umbrella-loops.webp",
+      "../assets/story/backpack-side-pocket-umbrella-loops-detail.webp",
+      "../assets/story/backpack-side-pocket-umbrella-loops-reference.webp"
+    ],
+    "url": "backpack-side-pocket-umbrella-loops.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "우산을 꺼내다가 멈춘 장면에서 출발해 걸린 고리를 거슬러 찾는 사용 기록",
+    "coreQuestion": "백팩 옆주머니에서 접이식 우산을 꺼낼 때 손목끈과 포켓 조임끈이 함께 올라오면 어디부터 풀어볼까?"
+  },
+  {
+    "id": "backpack-front-wear-strap-neck-space",
+    "title": "백팩을 잠깐 앞으로 멨을 때 어깨끈이 목에 닿는다면",
+    "date": "2026-12-15",
+    "summary": "No.194L 라벤더의 어깨끈과 손잡이를 보며 앞으로 멨을 때 목 앞과 팔에 닿는 자리를 살펴봅니다.",
+    "description": "No.194L 라벤더의 어깨끈과 손잡이를 보며 앞으로 멨을 때 목 앞과 팔에 닿는 자리를 살펴봅니다.",
+    "tags": [
+      "백팩",
+      "착용",
+      "어깨끈"
+    ],
+    "image": "../assets/story/backpack-front-wear-strap-neck-space.webp",
+    "imageAlt": "AI 착용 연출. 역 통로에서 No.194L 라벤더를 앞으로 멘 사람이 가방을 내려다보는 모습",
+    "images": [
+      "../assets/story/backpack-front-wear-strap-neck-space.webp",
+      "../assets/story/backpack-front-wear-strap-neck-space-detail.webp",
+      "../assets/story/backpack-front-wear-strap-neck-space-reference.webp"
+    ],
+    "url": "backpack-front-wear-strap-neck-space.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "앞으로 메는 짧은 순간에 생기는 세 가지 질문과 각각의 확인 방법",
+    "coreQuestion": "백팩을 잠깐 앞으로 옮겨 멨을 때 어깨끈이 목 쪽으로 모이면 내려놓기 전에 무엇을 확인할까?"
+  },
+  {
     "id": "backpack-mesh-pocket-glove-fastener",
     "title": "백팩 메쉬에 장갑의 찍찍이가 붙었을 때",
     "date": "2026-12-14",
