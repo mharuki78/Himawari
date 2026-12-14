@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-14-everyday-0513",
+    "date": "2026-12-14",
+    "category": "everyday",
+    "title": "온실에서 화분에 물 주기",
+    "model": "0513",
+    "color": "그레이",
+    "productId": "no-0513-8be6ce31",
+    "scene": "회색 백팩을 메고 온실의 화분 쪽으로 물뿌리개를 기울여요. 가방 입구에는 분홍색 조임 부분이 보여요.",
+    "alt": "AI 착용 연출. 온실에서 No.0513 그레이 백팩을 양어깨에 메고 화분 쪽으로 물뿌리개를 기울이는 모습",
+    "image": "/assets/lookbook/2026-12-14-everyday-0513.webp",
+    "thumbnail": "/assets/lookbook/2026-12-14-everyday-0513-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-14-city-1208",
+    "date": "2026-12-14",
+    "category": "city",
+    "title": "강아지와 산책길에 잠깐",
+    "model": "1208",
+    "color": "옐로우",
+    "productId": "coupang-2b4e181f9e79c3c0",
+    "scene": "노란 백팩을 내려놓고 강아지와 눈을 맞춰요. 한 손으로 가방 손잡이를 잡고 다른 손에는 리드줄을 들었어요.",
+    "alt": "AI 착용 연출. 벽돌집 앞에 쪼그려 앉아 No.1208 옐로우 백팩의 손잡이를 잡고 강아지를 바라보는 모습",
+    "image": "/assets/lookbook/2026-12-14-city-1208.webp",
+    "thumbnail": "/assets/lookbook/2026-12-14-city-1208-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-13-everyday-0403",
     "date": "2026-12-13",
     "category": "everyday",

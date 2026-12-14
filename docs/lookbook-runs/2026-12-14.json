@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-14",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-14T09:01:00.869+09:00",
+    "scheduledAt": "2026-12-14T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-14/deployment.json",
+  "baselineCommit": "32ca79c34721264836775f9dd682c69875fa6232",
+  "baselineEvidence": "backups/lookbook-2026-12-14/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-14/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-14/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-14-everyday-0513",
+      "date": "2026-12-14",
+      "category": "everyday",
+      "title": "온실에서 화분에 물 주기",
+      "model": "0513",
+      "color": "그레이",
+      "productId": "no-0513-8be6ce31",
+      "scene": "회색 백팩을 메고 온실의 화분 쪽으로 물뿌리개를 기울여요. 가방 입구에는 분홍색 조임 부분이 보여요.",
+      "alt": "AI 착용 연출. 온실에서 No.0513 그레이 백팩을 양어깨에 메고 화분 쪽으로 물뿌리개를 기울이는 모습",
+      "image": "/assets/lookbook/2026-12-14-everyday-0513.webp",
+      "thumbnail": "/assets/lookbook/2026-12-14-everyday-0513-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close wearable activity portrait in a greenhouse",
+        "angle": "shelf-height rear oblique",
+        "framing": "head to upper thighs with large unobstructed backpack",
+        "activity": "standing while tilting a watering can toward the herbs with the bag on both shoulders",
+        "setting": "winter greenhouse with potted herbs and diffuse daylight"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-14/reference-0513.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8be6ce31-4392-4fb2-8689-4586d3369b43/main-oEZ5RxO8FWcg1BO85gTA3cRxuJ2tdw.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-0513-8be6ce31",
+      "dimensionsCm": [
+        30,
+        43,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-14/generated-0513.png",
+      "prompt": "Create a single 1024×1536 portrait Korean fashion LookBook photo. Match the attached real Himawari No.0513 Gray backpack exactly. External dimensions width 30 × height 43 × depth 15 cm. The gray is charcoal cool medium-dark matte fabric above a plain solid black curved base. Preserve the large gray folded upper front with pink softly gathered drawstring collar just visible at top, central black cinch and thin long doubled dark cord with light flecks hanging to lower center, original black top grab loop behind collar, existing muted pink accent at the two cinch side pocket openings, black lower front section and triangular outlined white Himawari brand patch at lower viewer-right, padded matte black shoulder straps. Exact shape, proportions, pocket placements, visible original hardware, no new pockets. Fictional stylish Korean adult woman with soft dark hair gathered back, pale oatmeal quilted jacket, clean appearance, between rows of potted winter herbs in a small airy glass greenhouse. Mid-close rear oblique view from shelf height, crop from shoulders or lower cheek to just below hips, full bag dominating center-left, shoulders and both real straps evident. She lightly tips a plain brushed metal small watering can over a single herb pot to the right. Keep backpack clearly visible and completely unobscured. Subtle blurred green leaves on extreme foreground right edge frame the action without overlapping bag. Bright overcast winter light, tactile real fabric, quiet palette, no signage or visible watermark. The bag should occupy about half the frame width. Photographic realism.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 둥근 회색 몸판의 검은 밑부분, 흰 테두리의 삼각형 Himawari 라벨, 분홍 입구와 양옆 주머니 끝, 가운데 검은 조임 장치와 긴 점무늬 끈을 대조했다. 검은 윗손잡이와 양어깨에 놓인 검은 끈을 확인했다. 확인된 외부 치수 30 × 43 × 15cm를 기준으로 몸통의 세로 비율을 비교했다.",
+      "generatedSha256": "c7026e16710dc71f2e0bf8277d640351ffdde6a41060e3b1bfbad0d83ec03f5e"
+    },
+    {
+      "id": "2026-12-14-city-1208",
+      "date": "2026-12-14",
+      "category": "city",
+      "title": "강아지와 산책길에 잠깐",
+      "model": "1208",
+      "color": "옐로우",
+      "productId": "coupang-2b4e181f9e79c3c0",
+      "scene": "노란 백팩을 내려놓고 강아지와 눈을 맞춰요. 한 손으로 가방 손잡이를 잡고 다른 손에는 리드줄을 들었어요.",
+      "alt": "AI 착용 연출. 벽돌집 앞에 쪼그려 앉아 No.1208 옐로우 백팩의 손잡이를 잡고 강아지를 바라보는 모습",
+      "image": "/assets/lookbook/2026-12-14-city-1208.webp",
+      "thumbnail": "/assets/lookbook/2026-12-14-city-1208-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "ground-level environmental portrait with a dog and bag",
+        "angle": "low front three-quarter",
+        "framing": "full crouched figure and dog beside the whole bag",
+        "activity": "crouching beside a dog while holding the paired top handles of a bag resting on the ground",
+        "setting": "quiet winter residential pavement beside a brick doorway"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-14/reference-1208.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-2b4e181f9e79c3c0/main-98IDwlYPlhvH0tE832ygRIozAqyQMD.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-2b4e181f9e79c3c0",
+      "dimensionsCm": [
+        29,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-14/generated-1208.png",
+      "prompt": "Create a single 1024×1536 vertical real-looking contemporary Korean street-style LookBook photograph. Match attached original Himawari model No.1208 Yellow exact backpack, catalog external dimensions W29 × H40 × D17 cm. Butter yellow body with softly square corners, true yellow paired curved short handles held together by tiny black loop, yellow sewn square upper attachment tabs with two tiny black snaps each, small black centered rectangular Himawari patch with tiny white lettering, two distinctive symmetrical curved dark front-pocket zips arching outward with dark pull tabs near upper outside ends and stopping in their exact original locations, yellow lower side slip pockets with small black trim strips, original matte black backpack straps with upper adjustment hardware tucked naturally behind bag, no other zipper or ornament. The bag is upright at a dry threshold beside a kneeling fictional Korean adult man, his nearer hand lightly holding both authentic yellow top carry handles. He is turning his head toward an attentive small natural tan terrier sitting an arm's length beside him, his other hand holds the slack end of the dog's simple lead. The dog's head and all body fit within frame and do not overlap the bag. This is a wide low front-three-quarter environmental portrait from just above the pavement. Frame the entire kneeling figure, boots, sitting dog and yellow bag as completely visible, balanced against a quiet muted red brick entrance on a residential street, blue winter morning shadow and a little warm side light. The bag must still be 36 percent or more of frame width and visually clear right at the foreground, exact color and construction, accurate human and animal anatomy. Quiet authentic styling, deep navy jacket, faded slate trousers, no storefront lettering or decorative text.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본의 옅은 노란색과 네모난 몸통, 두 윗손잡이 및 양편의 검은 리벳, 가운데 검은 Himawari 라벨과 아래 두 검은 곡선 지퍼를 직접 대조했다. 옆 주머니 입구에 보이는 검은 띠와 지퍼 끝 위치가 원본에 맞는다. 뒤의 어깨끈은 정면 휴대 구도에서 대부분 가려진다. 확인된 29 × 40 × 17cm 외부 치수를 바탕으로 몸판의 폭과 높이를 비교했다.",
+      "generatedSha256": "85c433545348087631d33117c25bb5f3b97dea6f945ce285a9150682849372c4"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-14/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-14/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-14/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-14/accepted-images.json"
+}
