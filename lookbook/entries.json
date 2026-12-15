@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-15-city-1885",
+    "date": "2026-12-15",
+    "category": "city",
+    "title": "세탁소 앞 저녁길",
+    "model": "1885",
+    "color": "블랙",
+    "productId": "no-1885-3a15417b",
+    "scene": "세탁소 불빛 아래에서 갈색 재킷을 입고 검은 백팩을 들었어요.",
+    "alt": "AI 착용 연출. 갈색 재킷을 입고 세탁소 앞에서 No.1885 블랙 백팩의 손잡이를 잡은 모습.",
+    "image": "/assets/lookbook/2026-12-15-city-1885.webp",
+    "thumbnail": "/assets/lookbook/2026-12-15-city-1885-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-15-everyday-1230",
+    "date": "2026-12-15",
+    "category": "everyday",
+    "title": "봉투에 우표 붙이기",
+    "model": "1230",
+    "color": "민트",
+    "productId": "no-1230-4419256b",
+    "scene": "문구점에서 민트색 백팩을 멘 채 봉투에 우표를 붙여요.",
+    "alt": "AI 착용 연출. No.1230 민트 백팩을 양어깨에 메고 초록색 탁자에서 봉투에 우표를 붙이는 모습.",
+    "image": "/assets/lookbook/2026-12-15-everyday-1230.webp",
+    "thumbnail": "/assets/lookbook/2026-12-15-everyday-1230-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-14-everyday-0513",
     "date": "2026-12-14",
     "category": "everyday",
