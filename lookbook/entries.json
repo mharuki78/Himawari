@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-16-travel-1682",
+    "date": "2026-12-16",
+    "category": "travel",
+    "title": "갈대밭 나무길",
+    "model": "1682",
+    "color": "카키",
+    "productId": "coupang-8af93fb01cbb013c",
+    "scene": "카키색 백팩을 메고 갈대밭 사이 나무길을 걸어요. 한 손은 난간에 얹었어요.",
+    "alt": "AI 착용 연출. 갈색 누빔 재킷에 No.1682 카키 백팩을 메고 갈대밭 나무길의 난간을 짚으며 걷는 모습.",
+    "image": "/assets/lookbook/2026-12-16-travel-1682.webp",
+    "thumbnail": "/assets/lookbook/2026-12-16-travel-1682-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-16-everyday-1223",
+    "date": "2026-12-16",
+    "category": "everyday",
+    "title": "버스 창가에서",
+    "model": "1223",
+    "color": "베이지",
+    "productId": "no-1223-fc798f71",
+    "scene": "베이지색 백팩을 무릎에 올리고 승차권을 살펴봐요.",
+    "alt": "AI 착용 연출. 버스 창가 좌석에서 No.1223 베이지 백팩을 무릎에 세워 손잡이를 잡고 다른 손에 승차권을 든 모습.",
+    "image": "/assets/lookbook/2026-12-16-everyday-1223.webp",
+    "thumbnail": "/assets/lookbook/2026-12-16-everyday-1223-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-15-city-1885",
     "date": "2026-12-15",
     "category": "city",

@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-16",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-16T08:58:36.795+09:00",
+    "scheduledAt": "2026-12-16T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-16/deployment.json",
+  "baselineCommit": "777fa6ae5bc8846a9865a50c94cfdd30c2337c75",
+  "baselineEvidence": "backups/lookbook-2026-12-16/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-16/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-16/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-16-travel-1682",
+      "date": "2026-12-16",
+      "category": "travel",
+      "title": "갈대밭 나무길",
+      "model": "1682",
+      "color": "카키",
+      "productId": "coupang-8af93fb01cbb013c",
+      "scene": "카키색 백팩을 메고 갈대밭 사이 나무길을 걸어요. 한 손은 난간에 얹었어요.",
+      "alt": "AI 착용 연출. 갈색 누빔 재킷에 No.1682 카키 백팩을 메고 갈대밭 나무길의 난간을 짚으며 걷는 모습.",
+      "image": "/assets/lookbook/2026-12-16-travel-1682.webp",
+      "thumbnail": "/assets/lookbook/2026-12-16-travel-1682-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "나무길과 갈대밭을 함께 담은 거리감 있는 착용 사진",
+        "angle": "rear",
+        "framing": "full-body",
+        "activity": "양어깨에 가방을 메고 난간에 손을 얹으며 걷기",
+        "setting": "겨울 갈대밭 나무길"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-16/reference-1682.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8af93fb01cbb013c/main-dmPrQ42ZMAohhflhxoOcEjuo82IL7F.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-8af93fb01cbb013c",
+      "dimensionsCm": [
+        30,
+        50,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 39페이지의 1682 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-16/generated-1682.png",
+      "prompt": "One photorealistic 2:3 vertical 1024x1536 Korean winter fashion editorial photograph, using the attached genuine catalog image as exact backpack reference. Himawari No.1682 khaki, exterior 30 cm wide x 50 cm tall x 14 cm deep. Eye-level medium-distance environmental full-body shot from the rear off to her right by about 30 degrees, no downward or upward camera tilt. A fictional stylish Korean woman around 47, dark short bob stirred by a winter breeze, a muted rust quilted jacket, light oatmeal straight trousers and dark boots. She walks away alongside the railing of a wooden boardwalk across a winter reed marsh and lightly rests her right gloved hand on the rail. Full body including feet, elevated wooden walkway, pale gold reeds, flat grey morning sky and open water in background. The figure fills about 75 percent of the frame height, with a clear view of the bag's front panel facing camera and a sliver of its right side. She wears the backpack normally on both shoulders over the jacket. Bag silhouette is tall and slim as in the source and its top sits around shoulder level and bottom around upper hip. Keep khaki body, black rolled fold-over top and black base, exactly two straight black vertical bands with two black side-release buckles high on the bands, printed small dark Himawari wordmark centered on upper flap, subtle curved zipper with paired black pulls meeting in the middle just below the logo panel, distinctive slanted opening of the tall pocket on viewer-right, small black rectangular fitting on viewer-left and two black back straps. No extra pockets, buckles, badges or straps. Natural anatomy, candid walking posture. Soft nearly shadowless light, muted earth colors and weathered wood. No graphic overlays, studio collage or readable signage.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 No.1682 카키 원본과 대조했다. 길쭉한 카키 몸판, 검은 롤탑과 바닥, 검은 버클 두 개와 세로 띠, 중앙 로고, 지퍼 고리 두 개, 오른쪽 사선 포켓과 왼쪽 작은 부품을 확인했다. 어깨끈 두 개가 어깨 위에서 등 뒤로 이어지고 50cm 몸판의 착용 비율이 맞는다. 신발과 난간을 짚은 손을 확인했다.",
+      "generatedSha256": "7cdcd1ec574ca3eda33edf9a721607ff6da9ed21c94916c34fc407e25ebd4928"
+    },
+    {
+      "id": "2026-12-16-everyday-1223",
+      "date": "2026-12-16",
+      "category": "everyday",
+      "title": "버스 창가에서",
+      "model": "1223",
+      "color": "베이지",
+      "productId": "no-1223-fc798f71",
+      "scene": "베이지색 백팩을 무릎에 올리고 승차권을 살펴봐요.",
+      "alt": "AI 착용 연출. 버스 창가 좌석에서 No.1223 베이지 백팩을 무릎에 세워 손잡이를 잡고 다른 손에 승차권을 든 모습.",
+      "image": "/assets/lookbook/2026-12-16-everyday-1223.webp",
+      "thumbnail": "/assets/lookbook/2026-12-16-everyday-1223-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "앉은 인물의 무릎 위 가방과 손동작을 강조한 사진",
+        "angle": "앞 정면",
+        "framing": "턱 아래부터 무릎까지 근접",
+        "activity": "가방을 무릎에 두고 한 손으로 손잡이를 잡은 채 승차권 살피기",
+        "setting": "버스 창가 좌석"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-16/reference-1223.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-1223-fc798f71",
+      "dimensionsCm": [
+        29,
+        40,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-16/generated-1223.png",
+      "prompt": "One photorealistic 2:3 vertical 1024x1536 lifestyle fashion close photograph for Himawari using the attached genuine product photo as the exact reference. No.1223 beige, exterior 29 cm wide x 40 cm tall x 14 cm deep. In a quiet blue-gray coach bus in winter daylight, a fictional Korean adult in a deep plum wool coat and dark indigo jeans sits in a fabric bus seat next to the window. The shot is an elevated high-angle close-up from the FRONT, camera directed down toward the person's lap, tightly framed from below the chin to the knees, face outside the crop. The wearer has the full beige backpack standing upright across both thighs with its front facing the camera. One visible hand rests near the small black top handle to steady the bag, the other holds a pale plain bus ticket off to the side, clear of the zipper and bag silhouette. Both anatomically normal. Frame bag as dominant foreground object around 55 percent of the image height, all its edges visible, real-life scale. Reproduce the original details exactly: satin pale beige front, tall rectangular profile with gently rounded corners and narrow thickness, single short black top loop, black top zipper running down side edges, large front pocket covering the lower half with a black upside-down U-shaped perimeter zipper and its two black pulls near the lower left, slim horizontal black zipper inset in that same lower-half pocket with one pull on the left, narrow rectangular black Himawari label centered directly below that small zipper, beige slip pocket visible at viewer-right. Shoulder straps stay behind the body keeping their original shape, no extra hardware, luggage handle, top closure flap, brand or seam. Cool winter window light from the left, background much quieter than the bag, understated Korean editorial realism. No collage, overlay, or readable ticket text.",
+      "fidelityReviewed": true,
+      "fidelityReview": "No.1223 베이지 원본과 대조했다. 밝은 베이지 몸판과 둥근 모서리, 검은 위 손잡이와 옆 지퍼, 하단 포켓의 검은 역U자 테두리와 왼쪽 아래 두 당김쇠, 가로 지퍼, 검은 사각 로고와 베이지 옆주머니를 확인했다. 어깨끈은 몸판 뒤에 가려져 있다. 가방 전체와 손잡이, 승차권을 든 손의 모양과 비율을 확인했다.",
+      "generatedSha256": "f9f641612d4585d21a79ee1a10c855a8abc4954fca0cfa38803f746ae46c0f85"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-16/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-16/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-16/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-16/accepted-images.json"
+}
