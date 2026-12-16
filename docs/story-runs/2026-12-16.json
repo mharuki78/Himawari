@@ -1,7 +1,7 @@
 {
   "date": "2026-12-16",
   "automationId": "himawari-3",
-  "stage": "prepared",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "892d11c8743b82551bebd9685ce43964e2e2e5d4",
@@ -76,8 +76,17 @@
           "fidelityReviewed": true
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2578
+      "publicationStatus": "verified",
+      "bodyChars": 2578,
+      "publication": {
+        "publishedAt": "2026-12-16T01:47:06.401Z",
+        "modifiedAt": "2026-12-16T01:47:06.401Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "articleSha256": "e6ac3148da0f0cf8f3c513a70d597175abfaac70877ce0c03d5e0118c0783b08"
+      }
     },
     {
       "id": "backpack-front-pocket-loose-powder",
@@ -147,8 +156,17 @@
           "fidelityReviewed": true
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2600
+      "publicationStatus": "verified",
+      "bodyChars": 2600,
+      "publication": {
+        "publishedAt": "2026-12-16T01:47:06.401Z",
+        "modifiedAt": "2026-12-16T01:47:06.401Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "articleSha256": "6121c85cab51c839a4f9c0fa72f925e7d6347396fd330192b06bb0391669553c"
+      }
     },
     {
       "id": "backpack-scarf-tail-caught-under-strap",
@@ -218,8 +236,17 @@
           "fidelityReviewed": true
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2635
+      "publicationStatus": "verified",
+      "bodyChars": 2635,
+      "publication": {
+        "publishedAt": "2026-12-16T01:47:06.401Z",
+        "modifiedAt": "2026-12-16T01:47:06.401Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-16/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-16/first-deployment-history.json",
+        "articleSha256": "f32ae913ebba4d8ea21fb145767b4cb92bc440cead53c4e258a1db4a206320e2"
+      }
     }
   ]
 }
