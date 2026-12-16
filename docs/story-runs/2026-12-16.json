@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-16",
+  "automationId": "himawari-3",
+  "stage": "prepared",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "892d11c8743b82551bebd9685ce43964e2e2e5d4",
+  "publicationBaselineEvidence": "backups/story-2026-12-16/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-16.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-width-at-locker-opening",
+      "title": "백팩이 사물함에 들어갈까, 가로 폭을 재는 두 곳",
+      "summary": "No.2505를 예로 백팩의 가장 넓은 부분과 사물함 문의 가장 좁은 통로를 재고, 넣고 꺼낼 여유까지 확인하는 방법을 살펴봅니다.",
+      "coreQuestion": "백팩이 사물함 문을 통과하고 다시 꺼내기 쉬운지 어떤 폭을 각각 재어 판단할까?",
+      "editorialForm": "사물함과 백팩을 비교하는 구매 가이드",
+      "related": "backpack-depth-including-front-pocket",
+      "model": "No.2505",
+      "productId": "coupang-e16e6315910fdd6b",
+      "url": "https://himawari.co.kr/story/backpack-width-at-locker-opening.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 5페이지의 2505 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "가로 치수",
+        "사물함"
+      ],
+      "image": "assets/story/backpack-width-at-locker-opening.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-16/backpack-width-at-locker-opening-product.webp",
+      "images": [
+        {
+          "image": "assets/story/backpack-width-at-locker-opening.webp",
+          "reference": "backups/story-2026-12-16/backpack-width-at-locker-opening-product.webp",
+          "role": "둥근 윗단과 넓은 아래 외곽",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 둥근 윗단의 검은 No.2505와 나란히 세운 흰 판",
+          "caption": "AI 연출. 몸판이 어느 높이에서 넓어지는지 앞에서 살핍니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-width-at-locker-opening-hero.png",
+          "prompt": "Use case: photorealistic-natural. Create a single horizontal 3:2 Himawari Journal hero photograph using image 1 as the authoritative product reference. In soft daylight the actual Himawari No.2505 black backpack with cream vertical carry straps stands squarely on a pale wood packing counter. Include an unmarked white cardboard rectangle to one side to evoke comparing the backpack's rounded top and broader mid-body in frontal view. Camera face-on and level, full silhouette and edge stitching clear. Preserve exactly the bag in the reference: silhouette, proportions, black fabric, ivory strap positions, original Himawari branding, original zipper paths. The cardboard is loose beside the bag, never covering any part of it. No drawn arrows, copy, ruler markings, extra pockets or watermarks.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "둥근 검정 외곽, 아이보리 웨빙 두 줄, 스냅과 지퍼 위치, 중앙 로고를 기존 공식 정면 사진과 대조했다."
+        },
+        {
+          "image": "assets/story/backpack-width-at-locker-opening-detail.webp",
+          "reference": "backups/story-2026-12-16/backpack-width-at-locker-opening-product.webp",
+          "role": "가로 너비를 양옆에서 비교하는 가까운 구도",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 양옆에 판을 세운 No.2505의 앞면과 둥근 윗단",
+          "caption": "AI 연출. 양옆의 판은 가로 폭을 비교하는 방법을 보여 줍니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-width-at-locker-opening-detail.png",
+          "prompt": "Photorealistic single 3:2 detail photograph for a Himawari editorial on measuring a rounded backpack's outer width. Image 1 is the authoritative actual product model. Put the black Himawari No.2505 upright on a pale neutral table. Photograph the upper half from almost straight in front, with the rounded shoulders and both outer edges of its front panel visible, cream webbing straps descending in the same exact position as the reference. Two blank upright kraft boards are positioned clear of each side of the backpack, showing the idea of bracketing an outside width without pressing it. Do not add rulers, arrows or text. Match original branding, zip placements, dimensions and cloth. Natural window light, no watermark.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "둥근 검정 외곽, 아이보리 웨빙 두 줄, 스냅과 지퍼 위치, 중앙 로고를 기존 공식 정면 사진과 대조했다."
+        },
+        {
+          "image": "assets/story/backpack-width-at-locker-opening-reference.webp",
+          "reference": "backups/story-2026-12-16/backpack-width-at-locker-opening-product.webp",
+          "role": "실제 제품 정면",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.2505 백팩 정면",
+          "caption": "No.2505의 실제 제품 사진입니다.",
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e16e6315910fdd6b/main-rgxtYpMoAPOljowvNuFsQn7QcDh936.jpg",
+          "fidelityReviewed": true
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2578
+    },
+    {
+      "id": "backpack-front-pocket-loose-powder",
+      "title": "백팩 앞주머니에 화장품 가루를 쏟았을 때",
+      "summary": "No.1084H 카키의 앞주머니를 보며 가루를 다른 칸에 옮기지 않고 소지품을 분리한 뒤, 지퍼와 남은 자국을 확인하는 순서를 짚습니다.",
+      "coreQuestion": "앞주머니에서 깨진 화장품 가루가 다른 물건이나 지퍼로 번지지 않도록 무엇부터 옮길까?",
+      "editorialForm": "가루를 더 퍼뜨리지 않는 관리 순서",
+      "related": "backpack-lining-cleaning-guide",
+      "model": "No.1084H",
+      "productId": "coupang-0aadc0839ff0eeec",
+      "url": "https://himawari.co.kr/story/backpack-front-pocket-loose-powder.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "앞주머니",
+        "가방 관리"
+      ],
+      "image": "assets/story/backpack-front-pocket-loose-powder.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-product.webp",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-pocket-loose-powder.webp",
+          "reference": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-product.webp",
+          "role": "소지품을 분리할 준비",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 닫힌 화장품 통과 흰 종이 옆에 세운 카키 No.1084H",
+          "caption": "AI 연출. 주머니에서 꺼낼 소지품과 가방을 둘 공간을 따로 잡았습니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-hero.png",
+          "prompt": "Photorealistic single 3:2 editorial photograph for an article about removing dry compact-powder residue from a bag before it spreads. Image 1 is the authoritative reference for the actual Himawari No.1084H olive backpack, including exact silhouette, color, handle, circular brand label and front flap and zipper. Show the closed original backpack upright next to a plain closed small cosmetics compact and a white sheet of paper, separated from it on a pale wood table. An intimate quiet home setting lit by daylight. Product and existing logo clear and faithful. No visible spills, wear, new pockets, other labels, added text or watermark.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "카키 앞판, 가로 덮개, 검은 손잡이와 은색 장식, 검정 밑단을 공식 정면 사진과 대조했다. 근접 장면은 상단 연결부가 달라진 시안을 제외하고 다시 생성했다."
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-loose-powder-detail.webp",
+          "reference": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-product.webp",
+          "role": "앞주머니 덮개와 손잡이 근접",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. No.1084H 앞주머니 덮개 아래의 검은 손잡이와 은색 장식",
+          "caption": "AI 연출. 덮개가 지퍼를 가리는 자리와 보이는 손잡이입니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-detail.png",
+          "prompt": "Create one photographic horizontal 3:2 close-up editorial detail. Image 1 is the authoritative actual Himawari No.1084H olive backpack. The camera is positioned just above front pocket level. Crop out the carry handles, the top of the bag and all shoulder straps entirely. Fill the scene with the exact reference olive pocket flap and the actual left-side black zipper pull emerging below it with its one small silver fastener. Include the actual lower black base strip if visible and the near edge of a clean folded cream cloth on the table. The flap covers the zipper track as in the reference. Show the actual cloth and zipper construction with no new elements or marks. Natural indirect window light, prominent flap and zipper, realistic restrained textiles. No text, watermark or graphics.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "카키 앞판, 가로 덮개, 검은 손잡이와 은색 장식, 검정 밑단을 공식 정면 사진과 대조했다. 근접 장면은 상단 연결부가 달라진 시안을 제외하고 다시 생성했다."
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-loose-powder-reference.webp",
+          "reference": "backups/story-2026-12-16/backpack-front-pocket-loose-powder-product.webp",
+          "role": "실제 제품 정면",
+          "imageKind": "reference",
+          "width": 720,
+          "height": 720,
+          "alt": "실제 제품 사진. No.1084H 백팩 정면",
+          "caption": "No.1084H의 실제 제품 사진입니다.",
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d0b19f4d-5b81-4227-b1e3-dda24f41713a/main-wVYZf5PgZhz0fIBD9m7znW9Gn539v0.jpg",
+          "fidelityReviewed": true
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2600
+    },
+    {
+      "id": "backpack-scarf-tail-caught-under-strap",
+      "title": "백팩을 벗을 때 목도리 끝이 어깨끈에 끼였다면",
+      "summary": "No.1010 착용 장면을 예로 겨울 목도리가 어깨끈에 끼였을 때 가방을 받쳐 빼는 방법과, 다시 멜 때 끝을 정리하는 위치를 살펴봅니다.",
+      "coreQuestion": "목도리 끝이 백팩 어깨끈 밑으로 들어갔을 때 가방을 어떻게 받쳐 걸린 천을 풀까?",
+      "editorialForm": "서서 벗을 때와 앉아 정리할 때를 비교하는 착용 이야기",
+      "related": "backpack-coat-pocket-elbow-clearance",
+      "model": "No.1010",
+      "productId": "coupang-736480187d83f362",
+      "url": "https://himawari.co.kr/story/backpack-scarf-tail-caught-under-strap.html",
+      "dimensionsCm": {
+        "width": 33,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "tags": [
+        "백팩",
+        "어깨끈",
+        "겨울 착용"
+      ],
+      "image": "assets/story/backpack-scarf-tail-caught-under-strap.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-product.webp",
+      "images": [
+        {
+          "image": "assets/story/backpack-scarf-tail-caught-under-strap.webp",
+          "reference": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-product.webp",
+          "role": "코트와 목도리를 함께 착용한 뒷옆모습",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 착용 연출. 코트와 자주색 목도리를 하고 No.1010을 멘 성인의 옆뒷모습",
+          "caption": "AI 착용 연출. 목도리 끝을 옷 쪽에 정리하고 No.1010을 멘 모습입니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-hero.png",
+          "prompt": "Create one realistic landscape 3:2 Himawari Journal photograph for a story about taking off a backpack when a winter scarf tail could get snagged. Image 1 is the authoritative actual No.1010 product reference. A Korean adult in a wool winter coat wears the exact No.1010 bag over both shoulders, shown from a slightly behind side view with body framed waist-up. An unmistakable plain burgundy knit scarf is tucked safely under the coat with no fabric crossing either strap; bag clearly visible and naturally scaled on the wearer. Bright indirect outdoor light against a quiet stone building. Match all reference model colors, shapes, front flap, closures and brand label faithfully. No added buckles, text, people or watermarks.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "검정 몸판, 아이보리 덮개와 연두색 포켓, 손잡이 고리, 두 앞 여밈과 브랜드 패치의 배치를 공식 사진과 비교했다."
+        },
+        {
+          "image": "assets/story/backpack-scarf-tail-caught-under-strap-detail.webp",
+          "reference": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-product.webp",
+          "role": "가방과 목도리를 각각 내려놓는 실내 장면",
+          "imageKind": "generated",
+          "width": 1440,
+          "height": 960,
+          "alt": "AI 연출. 벤치 위에 따로 놓인 No.1010 백팩과 접은 자주색 목도리",
+          "caption": "AI 연출. 가방을 받침에 내려놓으면 목도리와 끈을 따로 살필 수 있습니다.",
+          "generatedSource": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-detail.png",
+          "prompt": "Create one photorealistic landscape 3:2 editorial photo for a winter scarf and backpack article. Image 1 is an exact product reference for Himawari No.1010. Show the actual backpack upright next to, and clearly separated from, a folded burgundy knit scarf on a hallway bench with warm morning light; slight three-quarter view with product in focus. The fabric of the scarf does not touch the straps or hardware. Keep the bag color blocks, front flap, dark zippers and dual carry handles and original Himawari label exactly as in reference. No edits to bag construction, added text or watermark.",
+          "generator": "imagegen",
+          "fidelityReviewed": true,
+          "fidelityNotes": "검정 몸판, 아이보리 덮개와 연두색 포켓, 손잡이 고리, 두 앞 여밈과 브랜드 패치의 배치를 공식 사진과 비교했다."
+        },
+        {
+          "image": "assets/story/backpack-scarf-tail-caught-under-strap-reference.webp",
+          "reference": "backups/story-2026-12-16/backpack-scarf-tail-caught-under-strap-product.webp",
+          "role": "실제 제품 정면",
+          "imageKind": "reference",
+          "width": 1000,
+          "height": 1000,
+          "alt": "실제 제품 사진. No.1010 백팩 정면",
+          "caption": "No.1010의 실제 제품 사진입니다.",
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-736480187d83f362/main-wTc57zaawH9Rn47sDLgul9cf1vroAg.jpg",
+          "fidelityReviewed": true
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2635
+    }
+  ]
+}

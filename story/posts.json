@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-width-at-locker-opening",
+    "title": "백팩이 사물함에 들어갈까, 가로 폭을 재는 두 곳",
+    "date": "2026-12-16",
+    "summary": "No.2505를 예로 백팩의 가장 넓은 부분과 사물함 문의 가장 좁은 통로를 재고, 넣고 꺼낼 여유까지 확인하는 방법을 살펴봅니다.",
+    "description": "No.2505를 예로 백팩의 가장 넓은 부분과 사물함 문의 가장 좁은 통로를 재고, 넣고 꺼낼 여유까지 확인하는 방법을 살펴봅니다.",
+    "tags": [
+      "백팩",
+      "가로 치수",
+      "사물함"
+    ],
+    "image": "../assets/story/backpack-width-at-locker-opening.webp",
+    "imageAlt": "AI 연출. 둥근 윗단의 검은 No.2505와 나란히 세운 흰 판",
+    "images": [
+      "../assets/story/backpack-width-at-locker-opening.webp",
+      "../assets/story/backpack-width-at-locker-opening-detail.webp",
+      "../assets/story/backpack-width-at-locker-opening-reference.webp"
+    ],
+    "url": "backpack-width-at-locker-opening.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "사물함과 백팩을 비교하는 구매 가이드",
+    "coreQuestion": "백팩이 사물함 문을 통과하고 다시 꺼내기 쉬운지 어떤 폭을 각각 재어 판단할까?"
+  },
+  {
+    "id": "backpack-front-pocket-loose-powder",
+    "title": "백팩 앞주머니에 화장품 가루를 쏟았을 때",
+    "date": "2026-12-16",
+    "summary": "No.1084H 카키의 앞주머니를 보며 가루를 다른 칸에 옮기지 않고 소지품을 분리한 뒤, 지퍼와 남은 자국을 확인하는 순서를 짚습니다.",
+    "description": "No.1084H 카키의 앞주머니를 보며 가루를 다른 칸에 옮기지 않고 소지품을 분리한 뒤, 지퍼와 남은 자국을 확인하는 순서를 짚습니다.",
+    "tags": [
+      "백팩",
+      "앞주머니",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-front-pocket-loose-powder.webp",
+    "imageAlt": "AI 연출. 닫힌 화장품 통과 흰 종이 옆에 세운 카키 No.1084H",
+    "images": [
+      "../assets/story/backpack-front-pocket-loose-powder.webp",
+      "../assets/story/backpack-front-pocket-loose-powder-detail.webp",
+      "../assets/story/backpack-front-pocket-loose-powder-reference.webp"
+    ],
+    "url": "backpack-front-pocket-loose-powder.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "가루를 더 퍼뜨리지 않는 관리 순서",
+    "coreQuestion": "앞주머니에서 깨진 화장품 가루가 다른 물건이나 지퍼로 번지지 않도록 무엇부터 옮길까?"
+  },
+  {
+    "id": "backpack-scarf-tail-caught-under-strap",
+    "title": "백팩을 벗을 때 목도리 끝이 어깨끈에 끼였다면",
+    "date": "2026-12-16",
+    "summary": "No.1010 착용 장면을 예로 겨울 목도리가 어깨끈에 끼였을 때 가방을 받쳐 빼는 방법과, 다시 멜 때 끝을 정리하는 위치를 살펴봅니다.",
+    "description": "No.1010 착용 장면을 예로 겨울 목도리가 어깨끈에 끼였을 때 가방을 받쳐 빼는 방법과, 다시 멜 때 끝을 정리하는 위치를 살펴봅니다.",
+    "tags": [
+      "백팩",
+      "어깨끈",
+      "겨울 착용"
+    ],
+    "image": "../assets/story/backpack-scarf-tail-caught-under-strap.webp",
+    "imageAlt": "AI 착용 연출. 코트와 자주색 목도리를 하고 No.1010을 멘 성인의 옆뒷모습",
+    "images": [
+      "../assets/story/backpack-scarf-tail-caught-under-strap.webp",
+      "../assets/story/backpack-scarf-tail-caught-under-strap-detail.webp",
+      "../assets/story/backpack-scarf-tail-caught-under-strap-reference.webp"
+    ],
+    "url": "backpack-scarf-tail-caught-under-strap.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "서서 벗을 때와 앉아 정리할 때를 비교하는 착용 이야기",
+    "coreQuestion": "목도리 끝이 백팩 어깨끈 밑으로 들어갔을 때 가방을 어떻게 받쳐 걸린 천을 풀까?"
+  },
+  {
     "id": "backpack-back-panel-bulge-packing",
     "title": "백팩을 채운 뒤 등판 한쪽이 불룩해졌을 때",
     "date": "2026-12-15",
