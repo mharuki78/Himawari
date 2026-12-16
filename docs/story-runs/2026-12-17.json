@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-17",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-17T08:00:43.973+09:00",
+    "scheduledAt": "2026-12-17T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-17T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "07ae1442f11ed04df8de8b63463261d68fcd1d52",
+  "publicationBaselineEvidence": "backups/story-2026-12-17/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-17.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-buckle-grit-before-closing",
+      "title": "백팩 버클에 모래가 들어갔을 때",
+      "summary": "No.1682 카키의 앞 버클을 보며 모래가 묻은 위치와 양쪽 버클의 움직임을 확인합니다.",
+      "model": "No.1682",
+      "color": "카키",
+      "tags": [
+        "백팩",
+        "버클",
+        "가방 관리"
+      ],
+      "coreQuestion": "모래가 묻은 백팩의 두 앞 버클이 잘 맞물리지 않을 때 어느 부분부터 보고 언제 사용을 멈출까?",
+      "editorialForm": "좌우 버클의 저항을 비교해 이물질과 닫힘 문제를 구분하는 점검 순서",
+      "related": "backpack-front-buckle-closure-photo",
+      "productId": "coupang-8af93fb01cbb013c",
+      "url": "https://himawari.co.kr/story/backpack-buckle-grit-before-closing.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 50,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 39페이지의 1682 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-buckle-grit-before-closing.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-17/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-buckle-grit-before-closing.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-1.jpg",
+          "role": "앞 버클 두 개 위치",
+          "alt": "AI 연출. 야외 돌 벤치에 No.1682 카키 백팩을 세워 놓은 모습",
+          "caption": "AI 연출. 윗단의 검은 버클 두 개와 그 아래 지퍼는 서로 다른 위치에 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-1682-hero.png",
+          "prompt": "Wide landscape 3:2 realistic product editorial photo, backpack upright on a rough outdoor stone bench under pale late winter light, photographed from front three-quarter angle. One corner of wool glove and a few pale sand grains on the bench well outside bag next to front corner, not an exaggerated spill. The entire tall bag is clearly visible, both buckles attached and front readable. Tone soft, ground blurred, no hands, lettering or overlays except existing logo. Exact real product in the attached original catalog photograph, Himawari No.1682 khaki, external 30 cm wide × 50 cm high × 14 cm deep. Tall olive-khaki body, near-black rolled top and near-black bottom, exactly two black vertical bands and two clip buckles, centered small dark printed Himawari logo, curved zipper below flap with its paired pulls, angled viewer-right front pocket seam, small dark viewer-left fitting. All shapes, trim and panel positions exactly match. No extra buckles or labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "카키 몸판과 검은 윗단·바닥, 두 버클과 세로 띠, 로고, 사선 포켓과 아래 지퍼의 위치, 세로 비율을 대조했다.",
+          "generatedSha256": "e5c3b47df9358d15088d96c9947bfc98bdeb2dc7b7d668f6d5183882be4b1cd9"
+        },
+        {
+          "image": "assets/story/backpack-buckle-grit-before-closing-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-1.jpg",
+          "role": "검은 끈과 두 버클 확대",
+          "alt": "AI 연출. No.1682 카키의 앞 버클 둘과 작은 모래알을 가까이 본 모습",
+          "caption": "AI 연출. 검은 끈 표면에 묻은 알갱이와 버클 입구를 구분해 보는 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-1682-detail.png",
+          "prompt": "Wide landscape 3:2 close product editorial photo. Backpack front upper half alone on a wooden table with a plain white cloth next to it. Camera looking down from one side, both installed dark front buckles visibly latched, left one in sharper focus with two tiny grains of light grit on black webbing adjacent, clean right clip for comparison. Preserve centered real logo and much of its original panel, don't exaggerate sand or invent source damage. Natural window side light, no extra tools or annotations. Exact real product in the attached original catalog photograph, Himawari No.1682 khaki, external 30 cm wide × 50 cm high × 14 cm deep. Tall olive-khaki body, near-black rolled top and near-black bottom, exactly two black vertical bands and two clip buckles, centered small dark printed Himawari logo, curved zipper below flap with its paired pulls, angled viewer-right front pocket seam, small dark viewer-left fitting. All shapes, trim and panel positions exactly match. No extra buckles or labels.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 두 버클과 띠의 위치, 검은 윗단과 카키 몸판, 로고 및 지퍼 경로를 비교했다. 아래쪽 구조는 화면에서 일부 잘린다.",
+          "generatedSha256": "a9ace3f1d176fbb2879fe143d1a9d26e4a6c28b88e73ee15ad018590da67ecd2"
+        },
+        {
+          "image": "assets/story/backpack-buckle-grit-before-closing-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-17/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1682 카키 백팩의 앞면",
+          "caption": "No.1682 카키 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8af93fb01cbb013c/main-dmPrQ42ZMAohhflhxoOcEjuo82IL7F.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2668
+    },
+    {
+      "id": "backpack-handle-forward-tilt-check",
+      "title": "백팩 손잡이를 들었을 때 가방이 앞으로 기울면",
+      "summary": "No.8029 민트아이보리의 윗손잡이와 앞주머니를 보며 들어 올린 백팩이 기우는 이유를 살핍니다.",
+      "model": "No.8029",
+      "color": "민트아이보리",
+      "tags": [
+        "백팩",
+        "손잡이",
+        "수납"
+      ],
+      "coreQuestion": "백팩 손잡이로 들어 올렸을 때 몸판이 앞으로 기울면 짐이 놓인 자리와 손잡이의 상태를 어떻게 구분할까?",
+      "editorialForm": "빈 가방과 짐을 넣은 가방을 같은 높이에서 들어 올리는 비교 관찰",
+      "related": "backpack-forward-tilt-front-pocket",
+      "productId": "coupang-be3846b95efc0237",
+      "url": "https://himawari.co.kr/story/backpack-handle-forward-tilt-check.html",
+      "dimensionsCm": {
+        "width": 27,
+        "height": 39,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 45페이지의 8029 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-handle-forward-tilt-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-17/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-handle-forward-tilt-check.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-2.jpg",
+          "role": "손잡이로 들어 올린 가방",
+          "alt": "AI 착용 연출. 현관에서 No.8029 민트아이보리를 윗손잡이로 살짝 든 모습",
+          "caption": "AI 착용 연출. 손잡이 가운데로 가방을 들었을 때 앞주머니가 어느 방향을 보는지 살펴볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-8029-hero.png",
+          "prompt": "Landscape 3:2 highly realistic editorial scene. Cropped winter-clad adult stands by a pale oak entry bench, holding actual backpack gently by its single mint top handle a small distance above the bench. Straight-ish near front, front facing camera, from shoulder-neck cutoff to knees, whole bag visible. Adult's fingers grip naturally, the bag looks upright in its ordinary everyday carry shape. Warm white clothes, simple muted tile background, no arbitrary angles, no annotation. Exact actual Himawari No.8029 mint ivory in the attached image, external 27 × 39 × 14 cm. Ivory body and light mint outer piping, light mint single short carry handle, beige shoulder straps with beige edges, gray rounded upper zip pouch with small rectangular cream Himawari patch lower right, orange-red lower zip pouch with a smaller centered cream slip pouch and gray flap with one round mint button. Match reference shape, trims and fittings, never add a logo, seam or pocket.",
+          "generator": "imagegen",
+          "fidelityNotes": "아이보리 몸판과 민트 테두리·손잡이, 베이지 어깨끈과 위 회색·아래 주황빛 주머니, 작은 덮개 버튼, 로고 패치 및 비율을 비교했다.",
+          "generatedSha256": "140eeb6eb7835cc46211c87e7ef80b2e01924aead2cef96a0269a67faa753e23"
+        },
+        {
+          "image": "assets/story/backpack-handle-forward-tilt-check-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-2.jpg",
+          "role": "가방에 넣기 전 짐과 옆선",
+          "alt": "AI 연출. 낮은 선반에 세운 No.8029 민트아이보리와 따로 둔 수첩과 장갑",
+          "caption": "AI 연출. 손잡이 위치를 확인하면서 짐을 넣기 전 가방의 옆선을 보는 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-8029-detail.png",
+          "prompt": "Landscape 3:2 product editorial close view from slightly above and to the left, show all the actual backpack standing on a low warm gray shelf. Place a small closed plain slate notebook and folded cream gloves flat on shelf distinctly beside bag as hypothetical everyday items, not inside. Camera shows top handle, the body front and side depth. Morning sidelight, no people or text overlays. Preserve true proportions and colors. Exact actual Himawari No.8029 mint ivory in the attached image, external 27 × 39 × 14 cm. Ivory body and light mint outer piping, light mint single short carry handle, beige shoulder straps with beige edges, gray rounded upper zip pouch with small rectangular cream Himawari patch lower right, orange-red lower zip pouch with a smaller centered cream slip pouch and gray flap with one round mint button. Match reference shape, trims and fittings, never add a logo, seam or pocket.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 색 구획과 윗손잡이, 회색과 주황빛 포켓, 작은 덮개·버튼, 로고와 앞·옆 비율을 확인했다. 소품은 가방 밖에 있다.",
+          "generatedSha256": "7532a01252c34f6c47793b6a38f9827885171b6a0108883226aae5ff607db85a"
+        },
+        {
+          "image": "assets/story/backpack-handle-forward-tilt-check-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-17/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.8029 민트아이보리 백팩의 앞면",
+          "caption": "No.8029 민트아이보리 실물 제품 사진입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-be3846b95efc0237/main-SDOd5VUWokWBvV5lBRW9vAh8bmpfEq.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2644
+    },
+    {
+      "id": "backpack-u-zip-opening-on-lap",
+      "title": "무릎 위에 둔 백팩의 U자 지퍼는 어디까지 열까",
+      "summary": "No.1223 베이지의 두 앞 지퍼를 살펴보고 서 있을 때와 앉았을 때 가방을 받치는 손의 위치를 짚습니다.",
+      "model": "No.1223",
+      "color": "베이지",
+      "tags": [
+        "백팩",
+        "앞주머니",
+        "지퍼"
+      ],
+      "coreQuestion": "무릎 위에 둔 백팩에서 물건 하나를 꺼낼 때 앞판을 둘러싼 지퍼를 어디까지 여는 게 편할까?",
+      "editorialForm": "서서 들 때, 무릎에 올릴 때, 단단한 곳에 내려놓을 때의 상황별 선택",
+      "related": "backpack-curved-front-zip-side-clearance",
+      "productId": "no-1223-fc798f71",
+      "url": "https://himawari.co.kr/story/backpack-u-zip-opening-on-lap.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-u-zip-opening-on-lap.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-17/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-u-zip-opening-on-lap.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-3.jpg",
+          "role": "무릎 위에 올린 백팩",
+          "alt": "AI 착용 연출. 대기석에 앉아 No.1223 베이지 백팩을 무릎 위에 세운 모습",
+          "caption": "AI 착용 연출. 무릎 위에 가방을 세워 앞판과 두 지퍼 손잡이가 얼마나 가까운지 보는 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-1223-hero.png",
+          "prompt": "Landscape 3:2 quiet, photoreal indoor travel editorial. Camera at knee level slightly from the front, an adult in dark navy wool coat and neutral stone pants sits on a simple waiting-area wooden bench, actual beige backpack upright with its base resting on their thighs, one hand gently holding the handle. Front zippers are completely closed, front facing camera, small glimpse of beige side pocket. Whole bag, both hands if visible, crop the face, outside winter light, unobtrusive station background and no signage. Exact actual Himawari No.1223 beige in attached reference, external 29 × 40 × 14 cm. Tall softly rounded rectangular beige body, one small black top loop, black zipper at upper side edges, beige side slip pocket, large lower front panel framed by black upside-down U zipper, two pulls together at bottom left, separate short horizontal zipper across the upper portion of that lower panel with one left pull, and black centered rectangular Himawari logo below it. Exact shape, fabric color and hardware, no extras.",
+          "generator": "imagegen",
+          "fidelityNotes": "베이지 몸판과 검은 윗손잡이, 앞판을 둘러싼 지퍼와 가로 지퍼, 검은 사각 로고, 옆주머니 및 가방과 사람의 비율을 대조했다.",
+          "generatedSha256": "ea459844cd9447b1bce62a7d5f597559a424e83d651fc33487e153e43ee49e5b"
+        },
+        {
+          "image": "assets/story/backpack-u-zip-opening-on-lap-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-17/catalog-3.jpg",
+          "role": "두 앞 지퍼의 경로",
+          "alt": "AI 연출. No.1223 베이지 앞주머니의 가로 지퍼와 바깥 지퍼를 비스듬히 본 모습",
+          "caption": "AI 연출. 앞판을 둘러싼 검은 지퍼와 그 안쪽의 짧은 가로 지퍼를 함께 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-17/generated-1223-detail.png",
+          "prompt": "Landscape 3:2 realistic studio product editorial on a pale slate countertop photographed from a slightly elevated diagonal approach. Actual bag upright facing camera with front U-shaped zipper perimeter and separate horizontal zipper clear. Keep both zips closed with the pull locations seen in the source, no imaginary inner construction. Entire bag visible with a quiet warm gray negative space and diffuse side light. No added line labels. Emphasize different zipper paths naturally through lighting and distinct angle. Exact actual Himawari No.1223 beige in attached reference, external 29 × 40 × 14 cm. Tall softly rounded rectangular beige body, one small black top loop, black zipper at upper side edges, beige side slip pocket, large lower front panel framed by black upside-down U zipper, two pulls together at bottom left, separate short horizontal zipper across the upper portion of that lower panel with one left pull, and black centered rectangular Himawari logo below it. Exact shape, fabric color and hardware, no extras.",
+          "generator": "imagegen",
+          "fidelityNotes": "베이지 몸판, 검은 손잡이, 바깥 검은 U자 지퍼와 왼쪽 아래 손잡이, 가로 지퍼와 가운데 로고, 옆주머니와 비율을 확인했다.",
+          "generatedSha256": "96dbdc6695d9fe18b6ea56534758ec05504c543cb5a64f62ba1a18c0fad917cc"
+        },
+        {
+          "image": "assets/story/backpack-u-zip-opening-on-lap-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-17/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1223 베이지 백팩의 앞면",
+          "caption": "No.1223 베이지 실물 제품 사진입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2621
+    }
+  ]
+}

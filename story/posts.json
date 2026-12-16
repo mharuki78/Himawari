@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-buckle-grit-before-closing",
+    "title": "백팩 버클에 모래가 들어갔을 때",
+    "date": "2026-12-17",
+    "summary": "No.1682 카키의 앞 버클을 보며 모래가 묻은 위치와 양쪽 버클의 움직임을 확인합니다.",
+    "description": "No.1682 카키의 앞 버클을 보며 모래가 묻은 위치와 양쪽 버클의 움직임을 확인합니다.",
+    "tags": [
+      "백팩",
+      "버클",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-buckle-grit-before-closing.webp",
+    "imageAlt": "AI 연출. 야외 돌 벤치에 No.1682 카키 백팩을 세워 놓은 모습",
+    "images": [
+      "../assets/story/backpack-buckle-grit-before-closing.webp",
+      "../assets/story/backpack-buckle-grit-before-closing-detail.webp",
+      "../assets/story/backpack-buckle-grit-before-closing-reference.webp"
+    ],
+    "url": "backpack-buckle-grit-before-closing.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "좌우 버클의 저항을 비교해 이물질과 닫힘 문제를 구분하는 점검 순서",
+    "coreQuestion": "모래가 묻은 백팩의 두 앞 버클이 잘 맞물리지 않을 때 어느 부분부터 보고 언제 사용을 멈출까?"
+  },
+  {
+    "id": "backpack-handle-forward-tilt-check",
+    "title": "백팩 손잡이를 들었을 때 가방이 앞으로 기울면",
+    "date": "2026-12-17",
+    "summary": "No.8029 민트아이보리의 윗손잡이와 앞주머니를 보며 들어 올린 백팩이 기우는 이유를 살핍니다.",
+    "description": "No.8029 민트아이보리의 윗손잡이와 앞주머니를 보며 들어 올린 백팩이 기우는 이유를 살핍니다.",
+    "tags": [
+      "백팩",
+      "손잡이",
+      "수납"
+    ],
+    "image": "../assets/story/backpack-handle-forward-tilt-check.webp",
+    "imageAlt": "AI 착용 연출. 현관에서 No.8029 민트아이보리를 윗손잡이로 살짝 든 모습",
+    "images": [
+      "../assets/story/backpack-handle-forward-tilt-check.webp",
+      "../assets/story/backpack-handle-forward-tilt-check-detail.webp",
+      "../assets/story/backpack-handle-forward-tilt-check-reference.webp"
+    ],
+    "url": "backpack-handle-forward-tilt-check.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "빈 가방과 짐을 넣은 가방을 같은 높이에서 들어 올리는 비교 관찰",
+    "coreQuestion": "백팩 손잡이로 들어 올렸을 때 몸판이 앞으로 기울면 짐이 놓인 자리와 손잡이의 상태를 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-u-zip-opening-on-lap",
+    "title": "무릎 위에 둔 백팩의 U자 지퍼는 어디까지 열까",
+    "date": "2026-12-17",
+    "summary": "No.1223 베이지의 두 앞 지퍼를 살펴보고 서 있을 때와 앉았을 때 가방을 받치는 손의 위치를 짚습니다.",
+    "description": "No.1223 베이지의 두 앞 지퍼를 살펴보고 서 있을 때와 앉았을 때 가방을 받치는 손의 위치를 짚습니다.",
+    "tags": [
+      "백팩",
+      "앞주머니",
+      "지퍼"
+    ],
+    "image": "../assets/story/backpack-u-zip-opening-on-lap.webp",
+    "imageAlt": "AI 착용 연출. 대기석에 앉아 No.1223 베이지 백팩을 무릎 위에 세운 모습",
+    "images": [
+      "../assets/story/backpack-u-zip-opening-on-lap.webp",
+      "../assets/story/backpack-u-zip-opening-on-lap-detail.webp",
+      "../assets/story/backpack-u-zip-opening-on-lap-reference.webp"
+    ],
+    "url": "backpack-u-zip-opening-on-lap.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "서서 들 때, 무릎에 올릴 때, 단단한 곳에 내려놓을 때의 상황별 선택",
+    "coreQuestion": "무릎 위에 둔 백팩에서 물건 하나를 꺼낼 때 앞판을 둘러싼 지퍼를 어디까지 여는 게 편할까?"
+  },
+  {
     "id": "backpack-width-at-locker-opening",
     "title": "백팩이 사물함에 들어갈까, 가로 폭을 재는 두 곳",
     "date": "2026-12-16",
