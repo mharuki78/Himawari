@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-17-city-2513",
+    "date": "2026-12-17",
+    "category": "city",
+    "title": "전시관 계단 앞",
+    "model": "2513",
+    "color": "블랙",
+    "productId": "store-12986327631",
+    "scene": "코트를 입고 검은 누빔 가방을 한쪽 어깨에 멨어요. 계단 앞에서 잠깐 걸음을 멈췄어요.",
+    "alt": "AI 착용 연출. 전시관 계단 앞에서 No.2513 블랙 누빔 가방을 한쪽 어깨에 멘 사람의 전신.",
+    "image": "/assets/lookbook/2026-12-17-city-2513.webp",
+    "thumbnail": "/assets/lookbook/2026-12-17-city-2513-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-17-everyday-9001",
+    "date": "2026-12-17",
+    "category": "everyday",
+    "title": "서가 낮은 선반",
+    "model": "9001",
+    "color": "핑크그레이",
+    "productId": "no-9001-235b690a",
+    "scene": "책을 한 손에 들고 분홍빛 백팩을 낮은 선반에 내려놓았어요.",
+    "alt": "AI 착용 연출. 책을 들고 몸을 낮춘 사람이 No.9001 핑크그레이 백팩을 손잡이로 잡아 나무 선반에 내려놓는 모습.",
+    "image": "/assets/lookbook/2026-12-17-everyday-9001.webp",
+    "thumbnail": "/assets/lookbook/2026-12-17-everyday-9001-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-16-travel-1682",
     "date": "2026-12-16",
     "category": "travel",

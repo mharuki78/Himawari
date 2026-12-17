@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-17",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-17T08:59:35.439+09:00",
+    "scheduledAt": "2026-12-17T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-17/deployment.json",
+  "baselineCommit": "e5ce983d22ca2fa51f12b225628e35291128a626",
+  "baselineEvidence": "backups/lookbook-2026-12-17/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-17/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-17/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-17-city-2513",
+      "date": "2026-12-17",
+      "category": "city",
+      "title": "전시관 계단 앞",
+      "model": "2513",
+      "color": "블랙",
+      "productId": "store-12986327631",
+      "scene": "코트를 입고 검은 누빔 가방을 한쪽 어깨에 멨어요. 계단 앞에서 잠깐 걸음을 멈췄어요.",
+      "alt": "AI 착용 연출. 전시관 계단 앞에서 No.2513 블랙 누빔 가방을 한쪽 어깨에 멘 사람의 전신.",
+      "image": "/assets/lookbook/2026-12-17-city-2513.webp",
+      "thumbnail": "/assets/lookbook/2026-12-17-city-2513-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "계단과 인물 전신을 함께 담는 공간 중심 사진",
+        "angle": "높은 앞 사선",
+        "framing": "머리부터 발끝까지 전신",
+        "activity": "누빔 가방을 한쪽 어깨에 멘 채 계단 앞에서 멈춰 서기",
+        "setting": "전시관의 콘크리트 층계참"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-17/reference-2513.jpg",
+      "sourceUrl": "https://shop-phinf.pstatic.net/20260420_222/1776672718551bbtgo_JPEG/31205936622607670_209756021.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=store-12986327631",
+      "dimensionsCm": [
+        36.5,
+        28,
+        2
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 11페이지의 2513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-17/generated-2513.png",
+      "prompt": "One genuine-looking Korean editorial photograph in portrait 2:3, 1024x1536. Use the upper RIGHT product-only section of the attached catalog collage as the exact object reference for Himawari No.2513 black quilted laptop pouch, 36.5 cm wide x 28 cm tall x 2 cm deep. The left person in the reference is only proof of the single-shoulder carry and must never be reproduced. Elevated front-side full-body fashion perspective from a few steps above the landing of a modern concrete exhibition gallery, looking down at an adult Korean male visitor, late thirties, distinct original face, dark wavy mid-length hair, a warm light olive wool overcoat left open over a charcoal knit and straight grey jeans, clean dark shoes. He pauses on the landing and glances down the steps. The pouch is worn on his left shoulder alone, upright with its flat front facing the camera, arm raised a little with one hand touching the strap near the clavicle, forming a natural visible space so the arm does not obscure the pouch. Include head and feet and leave clear space around him, keep bag large and sharp enough for the pattern to read. Faithful black slender laptop pouch with softly rounded RECTANGULAR shape, rows of repeating vertical onion/teardrop quilting, low contrast dark stitched Himawari wordmark centered across its flat front, black zipper along the top, one black climbing-style round rope shoulder strap dotted with white dashes, two small silvery attachments at the upper corners, paired narrow loose rope tips on the left as seen. No second strap, handle, flap, logo, stripes or external pockets. Diffuse cool daylight in concrete stairwell with quiet warm tones, realistic gestures and anatomically correct hands, no posed staring at camera, no split panel, collage or added lettering.",
+      "fidelityReviewed": true,
+      "fidelityReview": "카탈로그 오른쪽 실물 사진에서 검은 가로형 몸판·둥근 모서리·물방울형 누빔·중앙 로고·윗지퍼를 대조했다. 흰 짧은 점무늬가 있는 검은 로프 끈 한 개, 양쪽 금속 고리와 왼쪽으로 내려온 로프 꼬리의 배치가 맞는다. 어깨에 걸쳐 몸 옆에 놓인 가로 폭과 손의 자세를 확인했다.",
+      "generatedSha256": "f09e7c42a64f6c08ff5d8ac2a585ed90c3ad7bf191de2d3144e78151d6cb8200"
+    },
+    {
+      "id": "2026-12-17-everyday-9001",
+      "date": "2026-12-17",
+      "category": "everyday",
+      "title": "서가 낮은 선반",
+      "model": "9001",
+      "color": "핑크그레이",
+      "productId": "no-9001-235b690a",
+      "scene": "책을 한 손에 들고 분홍빛 백팩을 낮은 선반에 내려놓았어요.",
+      "alt": "AI 착용 연출. 책을 들고 몸을 낮춘 사람이 No.9001 핑크그레이 백팩을 손잡이로 잡아 나무 선반에 내려놓는 모습.",
+      "image": "/assets/lookbook/2026-12-17-everyday-9001.webp",
+      "thumbnail": "/assets/lookbook/2026-12-17-everyday-9001-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "선반에 내려놓은 가방과 손잡이를 가까이 담은 사진",
+        "angle": "가방 높이의 낮은 앞 사선",
+        "framing": "얼굴을 빼고 손과 앉은 다리까지 근접",
+        "activity": "책을 들고 백팩을 손잡이로 잡아 낮은 선반에 내려놓기",
+        "setting": "나무 책장이 있는 작은 열람실"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-17/reference-9001.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/235b690a-598f-493d-a450-c422f3741cb6/main-pJg9QJNCke763hNXj5BYwDBEOh3ALB.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-9001-235b690a",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-17/generated-9001.png",
+      "prompt": "Single ultra-real Korean style editorial photograph, 2:3 portrait 1024x1536. Use exact genuine Himawari No.9001 pink-gray backpack in the attached catalog photo, external 28 cm wide x 40 cm tall x 17 cm deep. Low, almost bag-level camera at a front three-quarter angle, intimate crop from shoulder height to shins. A fictional Korean adult woman in a deep indigo denim chore coat and oatmeal wool trousers crouches beside a low wooden shelf in an independent reading room. She has just set the bag onto a clear section of the low shelf, her nearer hand gently holding the paired pink top handles while a plain thin hardcover is in the other hand against her thigh, outside the bag. Crop most of the face above the frame, but leave the entire bag visible with a little negative space. Bag centered in the immediate foreground, takes up around 45-55 percent of frame height, viewed from front with sliver of its right side. Match the source faithfully: boxy silhouette and pale dusty pink piping, gray-lavender main front panel, dusty-rose lower front pocket and pink side lower pockets, narrow horizontal antique-gold front zipper with tan pull on left, dusty pink two top handles joined at center by a small beige keeper, two brass studs on each handle anchor, pale small square Himawari woven label with dusty pink square border centered on gray panel, two broad pink shoulder straps with beige lower adjusters behind, the main zipper along framed opening. No added pocket, badge, bow or graphic. Natural curl of fingers and knees, off-white walls and neutral spines out of focus, soft side window light, photographed at human scale. No added words or multiple panels.",
+      "fidelityReviewed": true,
+      "fidelityReview": "회보라색 앞판, 분홍색 테두리와 하단 포켓, 금빛 가로 지퍼와 왼쪽 손잡이, 사각 로고, 윗손잡이 두 개와 베이지 고정띠, 손잡이 연결 양쪽의 금속 점 두 개씩을 대조했다. 사진에서 보이는 분홍 어깨끈과 베이지 조절끈, 오른쪽 옆주머니, 세로 비율도 확인했다. 배지의 작은 보조 글씨는 AI 연출상 원본과 다르다.",
+      "generatedSha256": "b9eadc5d36d7bcbf828fa4e633c76473df4a9fc37f2134c34260fa6f5bd9a4ee"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-17/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-17/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-17/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-17/accepted-images.json"
+}
