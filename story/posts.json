@@ -1,5 +1,74 @@
 [
   {
+    "id": "laptop-pouch-zip-rounded-corner-clearance",
+    "title": "노트북 파우치 모서리에서 지퍼가 빡빡해질 때",
+    "date": "2026-12-18",
+    "summary": "기기가 파우치 안에 들어갔는데도 지퍼가 모서리에서 멈춘다면, 빈 파우치의 지퍼와 기기를 넣은 뒤의 윗둘레를 비교해 봅니다.",
+    "description": "기기가 파우치 안에 들어갔는데도 지퍼가 모서리에서 멈춘다면, 빈 파우치의 지퍼와 기기를 넣은 뒤의 윗둘레를 비교해 봅니다.",
+    "tags": [
+      "노트북 파우치",
+      "지퍼",
+      "치수"
+    ],
+    "image": "../assets/story/laptop-pouch-zip-rounded-corner-clearance.webp",
+    "imageAlt": "AI 연출 사진. 책상에 검정 누빔 노트북 파우치와 닫힌 은색 노트북을 나란히 놓은 모습",
+    "images": [
+      "../assets/story/laptop-pouch-zip-rounded-corner-clearance.webp",
+      "../assets/story/laptop-pouch-zip-rounded-corner-clearance-detail.webp",
+      "../assets/story/laptop-pouch-zip-rounded-corner-clearance-reference.webp"
+    ],
+    "url": "laptop-pouch-zip-rounded-corner-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "빈 파우치와 기기를 넣은 파우치를 책상에서 비교하는 맞음새 해설",
+    "coreQuestion": "노트북을 넣은 파우치의 지퍼가 윗모서리에서 빡빡해질 때, 기기 끝이 밀고 있는 자리와 지퍼 자체의 저항을 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-light-zipper-dark-marks",
+    "title": "밝은 백팩 지퍼에 어두운 자국이 남으면",
+    "date": "2026-12-18",
+    "summary": "앞주머니 지퍼에 어두운 선이 보이면 빛을 옮겨 보고, 이빨을 받치는 천과 앞판 중 어느 쪽에 자국이 남았는지 살핍니다.",
+    "description": "앞주머니 지퍼에 어두운 선이 보이면 빛을 옮겨 보고, 이빨을 받치는 천과 앞판 중 어느 쪽에 자국이 남았는지 살핍니다.",
+    "tags": [
+      "백팩 관리",
+      "앞주머니",
+      "지퍼"
+    ],
+    "image": "../assets/story/backpack-light-zipper-dark-marks.webp",
+    "imageAlt": "AI 연출 사진. 회분홍 백팩을 밝은 곳에 세워 앞주머니와 지퍼를 보여 준 모습",
+    "images": [
+      "../assets/story/backpack-light-zipper-dark-marks.webp",
+      "../assets/story/backpack-light-zipper-dark-marks-detail.webp",
+      "../assets/story/backpack-light-zipper-dark-marks-reference.webp"
+    ],
+    "url": "backpack-light-zipper-dark-marks.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "자국 위치, 지퍼 움직임, 문의 사진에 차례로 답하는 관리 문답",
+    "coreQuestion": "밝은 백팩 앞주머니 지퍼에 어두운 자국이 보일 때, 그림자와 천에 남은 흔적을 어떻게 가리고 어디부터 살필까?"
+  },
+  {
+    "id": "backpack-front-buckles-canvas-tote-rim",
+    "title": "천 가방에 백팩을 넣을 때 앞 버클이 걸리면",
+    "date": "2026-12-18",
+    "summary": "백팩을 더 누르기 전에 밑면을 받치고, 천 가방 입구가 앞 버클과 어깨끈 중 어디에 닿았는지 찾습니다.",
+    "description": "백팩을 더 누르기 전에 밑면을 받치고, 천 가방 입구가 앞 버클과 어깨끈 중 어디에 닿았는지 찾습니다.",
+    "tags": [
+      "백팩 사용",
+      "앞 포켓",
+      "버클"
+    ],
+    "image": "../assets/story/backpack-front-buckles-canvas-tote-rim.webp",
+    "imageAlt": "AI 연출 사진. 검은 코트 차림의 사람이 회색 백팩을 손에 들고 옆 천 가방의 입구를 벌리는 모습",
+    "images": [
+      "../assets/story/backpack-front-buckles-canvas-tote-rim.webp",
+      "../assets/story/backpack-front-buckles-canvas-tote-rim-detail.webp",
+      "../assets/story/backpack-front-buckles-canvas-tote-rim-reference.webp"
+    ],
+    "url": "backpack-front-buckles-canvas-tote-rim.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "가상 현관에서 시작해 백팩을 넣고 다시 꺼내는 동작을 시간순으로 따라가는 사례",
+    "coreQuestion": "백팩을 다른 천 가방에 넣다 앞 버클이 입구를 잡으면, 어느 쪽을 받쳐 천을 풀고 다시 꺼낼 때 무엇을 볼까?"
+  },
+  {
     "id": "backpack-buckle-grit-before-closing",
     "title": "백팩 버클에 모래가 들어갔을 때",
     "date": "2026-12-17",

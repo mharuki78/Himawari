@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-18",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-18T08:01:13.518+09:00",
+    "scheduledAt": "2026-12-18T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-18T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "0dbd3edc6f1118ebf9387acaf70d4913399da0e0",
+  "publicationBaselineEvidence": "backups/story-2026-12-18/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-18.deployment.json",
+  "posts": [
+    {
+      "model": "No.2513",
+      "color": "블랙",
+      "id": "laptop-pouch-zip-rounded-corner-clearance",
+      "title": "노트북 파우치 모서리에서 지퍼가 빡빡해질 때",
+      "summary": "기기가 파우치 안에 들어갔는데도 지퍼가 모서리에서 멈춘다면, 빈 파우치의 지퍼와 기기를 넣은 뒤의 윗둘레를 비교해 봅니다.",
+      "coreQuestion": "노트북을 넣은 파우치의 지퍼가 윗모서리에서 빡빡해질 때, 기기 끝이 밀고 있는 자리와 지퍼 자체의 저항을 어떻게 구분할까?",
+      "editorialForm": "빈 파우치와 기기를 넣은 파우치를 책상에서 비교하는 맞음새 해설",
+      "related": "laptop-pouch-quilting-cushioning-evidence",
+      "tags": [
+        "노트북 파우치",
+        "지퍼",
+        "치수"
+      ],
+      "productId": "store-12986327631",
+      "url": "https://himawari.co.kr/story/laptop-pouch-zip-rounded-corner-clearance.html",
+      "dimensionsCm": {
+        "width": 36.5,
+        "height": 28,
+        "depth": 2
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 11페이지의 2513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/laptop-pouch-zip-rounded-corner-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-18/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/laptop-pouch-zip-rounded-corner-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-1.jpg",
+          "role": "대표 장면",
+          "alt": "AI 연출 사진. 책상에 검정 누빔 노트북 파우치와 닫힌 은색 노트북을 나란히 놓은 모습",
+          "caption": "AI 연출. 노트북과 파우치를 따로 놓으면 윗모서리의 둥근 정도를 비교할 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-2513-hero.png",
+          "prompt": "Single photoreal 3:2 wide editorial on a honey oak desk. Actual whole closed pouch lies flat with its cord arranged naturally above it and a closed slim plain silver rectangular laptop with nearly square corners resting fully separate on the same desk nearby, subdued window light, three-quarter angled camera. The two outlines are readable. Laptop is never inside or on top of pouch. No other objects or text. Exact original Himawari No.2513 black laptop pouch, external 36.5 × 28 × 2 cm, rectangular landscape silhouette with gently rounded corners, black onion-wave quilt stitching, subtle tonal centered embroidered Himawari wordmark, silver top rings and a single removable black-and-white flecked rope handle with beads and cord ends on one side. Reference collage: reproduce the big product cutout on upper right only; no collage or people from reference. Keep authentic edge zip, logo, loop locations, proportions and black shade.",
+          "generator": "imagegen",
+          "fidelityNotes": "검정 오목한 물결 누빔과 같은 색 로고, 양끝 금속 고리, 면색을 섞은 줄 손잡이, 좌측 지퍼, 하단고리, 둥근 가로형 비례를 원본과 확인. 노트북은 밖에 둔 소품.",
+          "generatedSha256": "af7462af2ff7f3c5c1708a358cbe19672a6a4abeb730ed804353a84e5dfd8db5"
+        },
+        {
+          "image": "assets/story/laptop-pouch-zip-rounded-corner-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-1.jpg",
+          "role": "모서리 윤곽",
+          "alt": "AI 연출 사진. 위에서 본 검정 파우치의 둥근 모서리 옆에 각진 종이를 내려놓은 모습",
+          "caption": "AI 연출. 파우치 바깥 윤곽과 각진 종이를 비교했습니다. 종이의 크기로 실제 수납 여부를 판단할 수는 없습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-2513-detail.png",
+          "prompt": "Single photoreal wide 3:2 top-down close editorial on light gray matte table. Entire closed exact black pouch occupies right two-thirds, loop cord arranged at top, small unmarked stiff cream card rectangle with squared corners positioned outside left next to pouch corner, visible 2 cm spatial gap between the two. Show quilted fabric, soft edge and curved seam crisply. No model, no text or markings except original logo. Exact original Himawari No.2513 black laptop pouch, external 36.5 × 28 × 2 cm, rectangular landscape silhouette with gently rounded corners, black onion-wave quilt stitching, subtle tonal centered embroidered Himawari wordmark, silver top rings and a single removable black-and-white flecked rope handle with beads and cord ends on one side. Reference collage: reproduce the big product cutout on upper right only; no collage or people from reference. Keep authentic edge zip, logo, loop locations, proportions and black shade.",
+          "generator": "imagegen",
+          "fidelityNotes": "윗면 구도에서 가로형 비례, 어두운 입체 로고, 봉제, 지퍼 경로, 줄 손잡이와 고리를 원본과 대조. 원본과 같은 둥근 테두리.",
+          "generatedSha256": "015c231bfabdc2df779d122e11aa301d2f696a48e65f4fee06e2629fd832d2c3"
+        },
+        {
+          "image": "assets/story/laptop-pouch-zip-rounded-corner-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-18/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.2513 블랙의 물결 누빔 앞면과 검은색·흰색 줄 손잡이",
+          "caption": "No.2513 블랙 제품 사진에서 지퍼가 돌아가는 윗모서리를 볼 수 있습니다.",
+          "width": 546,
+          "height": 712,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://shop-phinf.pstatic.net/20260420_222/1776672718551bbtgo_JPEG/31205936622607670_209756021.jpg",
+          "sourceCrop": "상품 원본의 오른쪽 위에 있는 제품 단독 사진 영역을 잘랐습니다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2561
+    },
+    {
+      "model": "No.9001",
+      "color": "핑크그레이",
+      "id": "backpack-light-zipper-dark-marks",
+      "title": "밝은 백팩 지퍼에 어두운 자국이 남으면",
+      "summary": "앞주머니 지퍼에 어두운 선이 보이면 빛을 옮겨 보고, 이빨을 받치는 천과 앞판 중 어느 쪽에 자국이 남았는지 살핍니다.",
+      "coreQuestion": "밝은 백팩 앞주머니 지퍼에 어두운 자국이 보일 때, 그림자와 천에 남은 흔적을 어떻게 가리고 어디부터 살필까?",
+      "editorialForm": "자국 위치, 지퍼 움직임, 문의 사진에 차례로 답하는 관리 문답",
+      "related": "backpack-zipper-hardware-care",
+      "tags": [
+        "백팩 관리",
+        "앞주머니",
+        "지퍼"
+      ],
+      "productId": "no-9001-235b690a",
+      "url": "https://himawari.co.kr/story/backpack-light-zipper-dark-marks.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-light-zipper-dark-marks.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-18/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-light-zipper-dark-marks.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-2.jpg",
+          "role": "앞주머니 위치",
+          "alt": "AI 연출 사진. 회분홍 백팩을 밝은 곳에 세워 앞주머니와 지퍼를 보여 준 모습",
+          "caption": "AI 연출. 밝은 지퍼가 분홍색 앞주머니 윗부분을 가로지릅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-9001-hero.png",
+          "prompt": "Single landscape 3:2 realistic editorial photograph made by faithfully transferring the exact bag from its catalog reference into a new setting. Product alone with ample negative space left and above, placed on a low dark slate slab in a bright studio, subtle white cloth lying flat separately near it. Front-left diagonal from slightly below shoulder height. Actual original Himawari No.9001 Pink Gray backpack, size for proportions only 28 by 40 by 17 centimeters. Keep pink piping, gray upper front, dusty pink front pocket, horizontal cream front zip tape and one tan pull, pink upper carry handles joined by beige keeper, original double brass dots per front anchor and original pink shoulder straps. Strictly preserve the small original pink square label with cream center and existing very tiny black printing. Camera is pulled back so tiny lettering cannot be read. Do not write the dimensions, model number, specifications, captions or additional text anywhere, especially on label. No stains or extra hardware. Show the intact reference product's front pocket and zipper clearly in an editorial context.",
+          "generator": "imagegen",
+          "fidelityNotes": "앞판 회분홍 배색과 포켓 및 지퍼, 손잡이와 리벳, 옆주머니와 패치 위치를 원본 기준으로 직접 확인.",
+          "generatedSha256": "af2f4aa84bf35bfc3174fb0b4c43df8077d8b05b2c54bde91f760159f1caf1ee"
+        },
+        {
+          "image": "assets/story/backpack-light-zipper-dark-marks-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-2.jpg",
+          "role": "지퍼 띠와 앞판의 경계",
+          "alt": "AI 연출 사진. 회분홍 백팩 앞주머니의 밝은 지퍼 띠와 분홍색 천을 가까이 본 모습",
+          "caption": "AI 연출. 지퍼를 받치는 밝은 띠와 분홍색 앞판이 만나는 자리입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-9001-detail.png",
+          "prompt": "Single photoreal 3:2 landscape close three-quarter side detail framed from just above the front zip to the bottom of the No.9001 front pocket. Show authentic pale horizontal zipper tape, knitted-looking edge of tape adjacent to dusty pink fabric, brass-toned slider and long taupe pull at left, side pocket opening at right. Photograph with raking daylight on a plain bench, no hand, stain, invented wear, liquid, text or extra hardware. Exact actual Himawari No.9001 Pink Gray, external 28 × 40 × 17 cm. Match gray-mauve main panel, dusty pink piping, side pockets and rectangular front pocket, pale beige/gold horizontal front zipper and beige flat pull at left, pale beige side zipper end tab, square cream Himawari label within pink square centered high, twin pink grab handles joined by beige binding, two small brass dots at each visible front anchor, pink padded straps. No extra pocket, drawcord, print or branding.",
+          "generator": "imagegen",
+          "fidelityNotes": "밝은 지퍼 띠, 왼쪽 손잡이, 핑크 포켓 외곽과 옆 포켓 구조를 대조. 구조 설명용으로 자국이나 손상 표현을 쓰지 않음.",
+          "generatedSha256": "688974828d19e5be48266765ac6fcd9c705bdc352671651c0d40abec4a5ceb4a"
+        },
+        {
+          "image": "assets/story/backpack-light-zipper-dark-marks-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-18/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9001 핑크그레이의 밝은 가로 지퍼와 옆주머니",
+          "caption": "No.9001 핑크그레이 실제 제품의 앞 지퍼와 손잡이입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/235b690a-598f-493d-a450-c422f3741cb6/main-pJg9QJNCke763hNXj5BYwDBEOh3ALB.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2470
+    },
+    {
+      "model": "No.1010",
+      "color": "네이비그레이",
+      "id": "backpack-front-buckles-canvas-tote-rim",
+      "title": "천 가방에 백팩을 넣을 때 앞 버클이 걸리면",
+      "summary": "백팩을 더 누르기 전에 밑면을 받치고, 천 가방 입구가 앞 버클과 어깨끈 중 어디에 닿았는지 찾습니다.",
+      "coreQuestion": "백팩을 다른 천 가방에 넣다 앞 버클이 입구를 잡으면, 어느 쪽을 받쳐 천을 풀고 다시 꺼낼 때 무엇을 볼까?",
+      "editorialForm": "가상 현관에서 시작해 백팩을 넣고 다시 꺼내는 동작을 시간순으로 따라가는 사례",
+      "related": "soft-backpack-packable-claim",
+      "tags": [
+        "백팩 사용",
+        "앞 포켓",
+        "버클"
+      ],
+      "productId": "no-1010-51ed3695",
+      "url": "https://himawari.co.kr/story/backpack-front-buckles-canvas-tote-rim.html",
+      "dimensionsCm": {
+        "width": 33,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-buckles-canvas-tote-rim.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-18/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-buckles-canvas-tote-rim.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-3.jpg",
+          "role": "옮기는 장면",
+          "alt": "AI 연출 사진. 검은 코트 차림의 사람이 회색 백팩을 손에 들고 옆 천 가방의 입구를 벌리는 모습",
+          "caption": "AI 연출. 백팩을 내려놓기 전에 앞 버클과 천 가방의 입구가 향하는 쪽을 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-1010-hero.png",
+          "prompt": "Single photoreal 3:2 landscape Korean everyday editorial. Dark-neutral coat adult, cropped from shoulder to hip by a clean hallway bench, holding the actual full backpack by both connected grab handles just above and beside a large plain sand canvas tote resting floor-supported on the bench, free hand holding tote mouth open. Both bags fully distinct with 10 cm separating them. Show the real backpack's navy front flap and twin black buckles unobscured, no inserted bag or measured fit implication. Quiet natural daylight. Exact original Himawari No.1010 Navy Gray, external 33 × 45 × 15 cm. Tall light gray heather front panel outlined in black, big central midnight slate-blue front flap over darker pocket, two loose thin black tab straps with genuine black rectangular buckles and original holes, centered subtle black Himawari label on flap, twin short black grab handles joined by black keeper atop black two-pull zipper, two black hanging shoulder straps as original. Keep silhouette, precise stitching, color blocks, logo and ratio, no extras.",
+          "generator": "imagegen",
+          "fidelityNotes": "정면의 회색판, 네이비 덮개, 두 검은 띠와 버클, 윗손잡이, 검은 어깨끈을 대조. 두 가방은 서로 분리된 상태.",
+          "generatedSha256": "250cca35e0c1dc7ef1c7b9324dfa55fa60f1c979ea770ef60f8453ac7bd1bd0c"
+        },
+        {
+          "image": "assets/story/backpack-front-buckles-canvas-tote-rim-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-18/catalog-3.jpg",
+          "role": "버클과 천의 높이",
+          "alt": "AI 연출 사진. 회색 백팩의 두 앞 버클과 옆에 놓인 천 가방의 입구",
+          "caption": "AI 연출. 두 가방을 나란히 두어 앞으로 돌출한 버클과 천 가장자리를 함께 봤습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-18/generated-1010-detail.png",
+          "prompt": "Single photoreal 3:2 landscape bench-level close editorial. Exact No.1010 front upright facing camera at slight angle, navy flap and both black front buckles clear, original black handle and gray panel still visible. A large plain canvas tote is set separately to its right, a small opening and one fabric rim edge visible several cm away. No person. Make buckles and fabric rim the areas of focus. No actual snag, no text or overlay. Exact original Himawari No.1010 Navy Gray, external 33 × 45 × 15 cm. Tall light gray heather front panel outlined in black, big central midnight slate-blue front flap over darker pocket, two loose thin black tab straps with genuine black rectangular buckles and original holes, centered subtle black Himawari label on flap, twin short black grab handles joined by black keeper atop black two-pull zipper, two black hanging shoulder straps as original. Keep silhouette, precise stitching, color blocks, logo and ratio, no extras.",
+          "generator": "imagegen",
+          "fidelityNotes": "앞 덮개와 주변 회색 몸판, 두 버클과 구멍 띠, 가운데 어두운 라벨, 손잡이와 어깨끈의 위치 및 비례를 확인.",
+          "generatedSha256": "5796db7dbafccbdfb7bb6b53ca96cf90fe81e32e3b4debeb3707aab3b05472da"
+        },
+        {
+          "image": "assets/story/backpack-front-buckles-canvas-tote-rim-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-18/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1010 네이비그레이 백팩의 앞 덮개와 검은색 버클 두 개",
+          "caption": "No.1010 네이비그레이 실제 제품의 앞판입니다. 덮개 위로 두 띠와 버클이 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/51ed3695-c987-4f85-9e73-047b9613f264/main-P2YsPEoGKOqnDUqj8y60rxYeKs73UI.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2512
+    }
+  ]
+}
