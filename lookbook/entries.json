@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-18-travel-9290",
+    "date": "2026-12-18",
+    "category": "travel",
+    "title": "선착장에서 잠깐",
+    "model": "9290",
+    "color": "블랙",
+    "productId": "coupang-4861cd80cf7fce0c",
+    "scene": "검은 백팩을 양어깨에 메고 선착장 난간에 손을 얹었어요. 강 건너로 다리와 건물들이 보여요.",
+    "alt": "AI 착용 연출. 겨울 선착장에서 난간에 손을 얹고 흰 지퍼가 달린 검은 No.9290 백팩을 양어깨에 멘 모습.",
+    "image": "/assets/lookbook/2026-12-18-travel-9290.webp",
+    "thumbnail": "/assets/lookbook/2026-12-18-travel-9290-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-18-everyday-1089",
+    "date": "2026-12-18",
+    "category": "everyday",
+    "title": "헌책 가판대 옆",
+    "model": "1089",
+    "color": "블루",
+    "productId": "coupang-5984791b8c6c5fb2",
+    "scene": "짙은 자주색 코트에 하늘색 백팩을 들었어요. 접어 둔 니트 모자는 다른 손에 쥐었어요.",
+    "alt": "AI 착용 연출. 헌책 가판대에서 한 손에 니트 모자를 들고 다른 손으로 하늘색 No.1089 백팩의 윗손잡이를 쥔 모습.",
+    "image": "/assets/lookbook/2026-12-18-everyday-1089.webp",
+    "thumbnail": "/assets/lookbook/2026-12-18-everyday-1089-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-17-city-2513",
     "date": "2026-12-17",
     "category": "city",

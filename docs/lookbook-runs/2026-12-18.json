@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-18",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-18T08:59:44.558+09:00",
+    "scheduledAt": "2026-12-18T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-18/deployment.json",
+  "baselineCommit": "991ddaa3a80a0db8c948e5da5cae150d567bfcd1",
+  "baselineEvidence": "backups/lookbook-2026-12-18/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-18/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-18/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-18-travel-9290",
+      "date": "2026-12-18",
+      "category": "travel",
+      "title": "선착장에서 잠깐",
+      "model": "9290",
+      "color": "블랙",
+      "productId": "coupang-4861cd80cf7fce0c",
+      "scene": "검은 백팩을 양어깨에 메고 선착장 난간에 손을 얹었어요. 강 건너로 다리와 건물들이 보여요.",
+      "alt": "AI 착용 연출. 겨울 선착장에서 난간에 손을 얹고 흰 지퍼가 달린 검은 No.9290 백팩을 양어깨에 멘 모습.",
+      "image": "/assets/lookbook/2026-12-18-travel-9290.webp",
+      "thumbnail": "/assets/lookbook/2026-12-18-travel-9290-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental-portrait",
+        "angle": "rear",
+        "framing": "full-body",
+        "activity": "난간에 손을 얹고 강 쪽으로 고개를 돌림",
+        "setting": "겨울 강변 선착장"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-18/ref-9290.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4861cd80cf7fce0c/main-yXSjjIlJ9Fo5IBOAANpwjCu50SK8rJ.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4861cd80cf7fce0c",
+      "dimensionsCm": [
+        30,
+        42,
+        18
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 42페이지의 9290 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-18/generated-9290.png",
+      "prompt": "Generate one vertical 2:3 photoreal full-body Korean streetwear editorial for a bag LookBook. Environmental portrait with tactile winter light at a pedestrian ferry pier, just before stepping onto a short dock ramp. Low viewing position approximately waist level, rear three-quarter camera angle, show a fictional adult man in a taupe short padded jacket, straight dark jeans, off-white sole boots, facing the river and resting his left hand loosely on the painted rail. Camera 3 m away, shoes and entire figure visible, river horizon and marine-gray deck create contextual framing; show the exterior backpack front as an unobstructed three-quarter face close to straight-on. His head turns slightly to show natural silhouette. He wears bag on both shoulders, keep its real scale, about 30 wide × 42 high × 18 deep cm, not oversized. Precisely match the attached actual black Himawari No.9290 original product. Black rounded top with stacked main zip arcs, short black top handle, exact small white rectangular Himawari patch at upper center, one long crisp WHITE horizontal front zipper with its white pull at the viewer's left, exactly two pairs of short black side straps with white rectangular fittings at matching heights, both original black padded shoulder straps. No new hardware, no extra patch, no text or logo elsewhere. Entire bag and pocket legible, reference details outrank styling.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성본을 눈으로 대조했다. 검은 둥근 윗선, 위쪽 겹 지퍼와 손잡이, 흰 바탕의 작은 Himawari 로고, 흰 가로 지퍼와 왼쪽 손잡이, 양쪽 위아래의 흰 옆 부품, 검은 양어깨 끈을 확인했다. 앞판과 포켓의 위치 및 몸통 대비 크기가 카탈로그 외부 치수와 일관되며 손이 가방을 가리지 않는다.",
+      "generatedSha256": "22f6b2d34613bdfcfd15de83279f068223ed3688a4eb23c2fc806b5b883efa77"
+    },
+    {
+      "id": "2026-12-18-everyday-1089",
+      "date": "2026-12-18",
+      "category": "everyday",
+      "title": "헌책 가판대 옆",
+      "model": "1089",
+      "color": "블루",
+      "productId": "coupang-5984791b8c6c5fb2",
+      "scene": "짙은 자주색 코트에 하늘색 백팩을 들었어요. 접어 둔 니트 모자는 다른 손에 쥐었어요.",
+      "alt": "AI 착용 연출. 헌책 가판대에서 한 손에 니트 모자를 들고 다른 손으로 하늘색 No.1089 백팩의 윗손잡이를 쥔 모습.",
+      "image": "/assets/lookbook/2026-12-18-everyday-1089.webp",
+      "thumbnail": "/assets/lookbook/2026-12-18-everyday-1089-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "hand-carry-detail",
+        "angle": "high-front-three-quarter",
+        "framing": "collar-to-knee-close",
+        "activity": "백팩 손잡이를 쥐고 반대 손에 니트 모자를 듦",
+        "setting": "길가 헌책 가판대"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-18/ref-1089.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5984791b8c6c5fb2/main-eLSgNwsdKSc9Fgpg6vgF9FXMvc3jNr.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-5984791b8c6c5fb2",
+      "dimensionsCm": [
+        29.5,
+        42,
+        12
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-18/generated-1089.png",
+      "prompt": "Generate one vertical 2:3 photoreal Korean streetwear editorial LookBook photo. Tight slightly overhead front-three-quarter composition from just above the collar down to the knees; photograph artificial yet lifelike fictional stylish adult wearing a deep plum winter coat and charcoal trousers at a wooden second-hand-book stall. One hand at waist holds both actual short grab handles of a pale ice-blue backpack with its front facing the lens, fully visible and occupying most of the frame. Other hand casually tucks a folded cream knit cap under her arm, no objects cover the bag. The counter is a narrow context strip to the right, a few out-of-focus books and muted winter daylight. No face necessary in this tightly framed hand-carry editorial. The bag is exact attached Himawari No.1089 Blue product, 29.5 cm wide × 42 cm tall × 12 cm depth. Preserve the rectangular rounded-corner icy pale blue fabric body, two thin matching grab handles and pale keeper, circular faint white logo patch centered high, gray-blue zipper tracking down both sides, large lower front rectangular zipped pocket with matching wide flap and small pale zipper pull on left, one fabric side slip pocket showing on viewer right, visible pale shoulder strap ends, blue-gray flat bottom, no extra pouches or zips. Keep true proportions and real subtle logo letter shapes, no text overlays. The bag is held by the grab handles not shoulder-worn, real scale for an adult. Shadows and color strictly match actual light blue reference.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 블루 원본과 출력에서 얇은 하늘색 몸판, 둥근 모서리, 앞판에 이어진 손잡이 띠 두 개, 연한 원형 Himawari 라벨, 덮개가 있는 지퍼 앞주머니, 왼쪽 손잡이와 옆주머니 및 같은 색의 끈을 확인했다. 비율이 카탈로그 외부 치수와 일관되며 손은 윗손잡이에만 닿는다.",
+      "generatedSha256": "aff8e084c2b1c3dd038c5370bcaf177bd49fa8054c0fd8babe7a8da998642d3e"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-18/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-18/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-18/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-18/accepted-images.json"
+}
