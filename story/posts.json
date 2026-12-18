@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-hand-carry-hinged-door-clearance",
+    "title": "백팩을 손에 들고 여닫이문을 지날 때",
+    "date": "2026-12-19",
+    "summary": "가방 앞주머니가 문에 닿기 전에, 문이 움직이는 쪽과 백팩을 든 손의 위치를 함께 살핍니다.",
+    "description": "가방 앞주머니가 문에 닿기 전에, 문이 움직이는 쪽과 백팩을 든 손의 위치를 함께 살핍니다.",
+    "tags": [
+      "백팩 사용",
+      "손잡이",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-hand-carry-hinged-door-clearance.webp",
+    "imageAlt": "AI 연출 사진. 여닫이문 손잡이를 잡고 검은색 No.9018 백팩을 반대 손에 든 모습",
+    "images": [
+      "../assets/story/backpack-hand-carry-hinged-door-clearance.webp",
+      "../assets/story/backpack-hand-carry-hinged-door-clearance-detail.webp",
+      "../assets/story/backpack-hand-carry-hinged-door-clearance-reference.webp"
+    ],
+    "url": "backpack-hand-carry-hinged-door-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "현관문에 다가설 때부터 통과한 뒤까지 따라가는 사용 장면",
+    "coreQuestion": "백팩을 손에 들고 여닫이문을 통과할 때, 문이 움직이는 방향에 따라 가방을 든 손과 몸을 어디에 둘까?"
+  },
+  {
+    "id": "backpack-side-pocket-stays-open-after-bottle",
+    "title": "백팩 옆주머니 입구가 물병을 뺀 뒤에도 벌어지면",
+    "date": "2026-12-19",
+    "summary": "양쪽 주머니를 비우고, 어두운 몸판과 밝은 입구의 경계부터 비교해 봅니다.",
+    "description": "양쪽 주머니를 비우고, 어두운 몸판과 밝은 입구의 경계부터 비교해 봅니다.",
+    "tags": [
+      "백팩 관리",
+      "옆주머니",
+      "조임끈"
+    ],
+    "image": "../assets/story/backpack-side-pocket-stays-open-after-bottle.webp",
+    "imageAlt": "AI 연출 사진. No.0513 회색 백팩과 주머니 밖에 꺼내 놓은 금속 물병",
+    "images": [
+      "../assets/story/backpack-side-pocket-stays-open-after-bottle.webp",
+      "../assets/story/backpack-side-pocket-stays-open-after-bottle-detail.webp",
+      "../assets/story/backpack-side-pocket-stays-open-after-bottle-reference.webp"
+    ],
+    "url": "backpack-side-pocket-stays-open-after-bottle.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "양쪽 옆주머니의 모양과 조임끈에 관한 관리 문답",
+    "coreQuestion": "백팩에서 물병을 뺀 뒤에도 옆주머니가 벌어져 있다면 내용물, 끈 위치, 천 상태를 어떤 순서로 확인할까?"
+  },
+  {
+    "id": "backpack-strap-length-after-coat-change",
+    "title": "두꺼운 코트를 벗은 뒤 백팩 어깨끈 길이 되돌리기",
+    "date": "2026-12-19",
+    "summary": "코트와 얇은 재킷을 번갈아 입을 때 가방 높이와 조절띠의 기준점을 어떻게 남길지 살펴봅니다.",
+    "description": "코트와 얇은 재킷을 번갈아 입을 때 가방 높이와 조절띠의 기준점을 어떻게 남길지 살펴봅니다.",
+    "tags": [
+      "백팩 착용",
+      "어깨끈",
+      "겨울 옷"
+    ],
+    "image": "../assets/story/backpack-strap-length-after-coat-change.webp",
+    "imageAlt": "AI 연출 사진. 벤치에 세운 회색 백팩과 옆에 놓인 두꺼운 코트와 얇은 상의",
+    "images": [
+      "../assets/story/backpack-strap-length-after-coat-change.webp",
+      "../assets/story/backpack-strap-length-after-coat-change-detail.webp",
+      "../assets/story/backpack-strap-length-after-coat-change-reference.webp"
+    ],
+    "url": "backpack-strap-length-after-coat-change.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "겉옷 두 벌에 맞춘 백팩 높이를 나란히 기록하고 비교하는 착용 안내",
+    "coreQuestion": "두꺼운 코트에 맞춰 풀어 둔 백팩 어깨끈을 얇은 옷에 맞게 되돌리려면 어디의 길이와 착용 높이를 기록할까?"
+  },
+  {
     "id": "laptop-pouch-zip-rounded-corner-clearance",
     "title": "노트북 파우치 모서리에서 지퍼가 빡빡해질 때",
     "date": "2026-12-18",

@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-19",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-19T08:00:32.937+09:00",
+    "scheduledAt": "2026-12-19T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-19T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "4e7704f23988c3ded3b8091c20d536344687003f",
+  "publicationBaselineEvidence": "backups/story-2026-12-19/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-19.deployment.json",
+  "posts": [
+    {
+      "model": "No.9018",
+      "color": "블랙",
+      "id": "backpack-hand-carry-hinged-door-clearance",
+      "title": "백팩을 손에 들고 여닫이문을 지날 때",
+      "summary": "가방 앞주머니가 문에 닿기 전에, 문이 움직이는 쪽과 백팩을 든 손의 위치를 함께 살핍니다.",
+      "coreQuestion": "백팩을 손에 들고 여닫이문을 통과할 때, 문이 움직이는 방향에 따라 가방을 든 손과 몸을 어디에 둘까?",
+      "editorialForm": "현관문에 다가설 때부터 통과한 뒤까지 따라가는 사용 장면",
+      "related": "backpack-hand-carry-stair-edge",
+      "tags": [
+        "백팩 사용",
+        "손잡이",
+        "앞주머니"
+      ],
+      "productId": "coupang-5389b8e0597d3491",
+      "url": "https://himawari.co.kr/story/backpack-hand-carry-hinged-door-clearance.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 40페이지의 9018 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-hand-carry-hinged-door-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-19/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-hand-carry-hinged-door-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-1.jpg",
+          "role": "대표 휴대 장면",
+          "alt": "AI 연출 사진. 여닫이문 손잡이를 잡고 검은색 No.9018 백팩을 반대 손에 든 모습",
+          "caption": "AI 연출. 문을 여는 손과 No.9018 백팩을 든 손의 위치를 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-9018-hero.png",
+          "prompt": "A single realistic landscape 3:2 editorial photograph in a quiet Korean apartment entry alcove in winter, muted charcoal and light timber. Stylish fictional adult in oat wool blazer and dark trousers, framed shoulders to shins, stands by an open pale wood hinged door and holds the complete backpack by its joined short handles in the hand nearest camera, easily clear of the paneled door and frame, other hand on the door's lever. Bag fully visible from front-three-quarter at hand height, with the lower front flap and left and right belt buckles readable. Composition conveys hand carrying through a doorway without showing the bag actually caught. Exact reference is actual Himawari No.9018 black, external 28×40×17 cm. Black rounded rectangular body, two black webbing short carry handles joined, two black padded shoulder straps, dark leather-like rectangular X stitched mounts and gunmetal loops, narrow upper black horizontal front zip with its single pull at left, black lower flap with centered small dark Himawari badge, exactly two dark buckled narrow hole-punched belts over front flap, paired main zipper pulls at right, black side slip pockets; reference panel shapes and true front height to width. Label must retain existing subtle Himawari pattern and illegible tiny subtext. Never add letters, dimensions, bucket or clasps.",
+          "generator": "imagegen",
+          "fidelityNotes": "검은 직사각 몸판과 두 짧은 손잡이, 앞 지퍼와 오른쪽 본체 지퍼, 덮개와 두 버클, 포켓 위치 및 라벨을 원본과 대조했다. 문에 닿거나 끼인 장면은 없다.",
+          "generatedSha256": "02414f1094ad335d753ca3e3547c4245a2fbe92ccb233e83d376298d58571a12"
+        },
+        {
+          "image": "assets/story/backpack-hand-carry-hinged-door-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-1.jpg",
+          "role": "문과 앞판의 간격",
+          "alt": "AI 연출 사진. 열린 문 옆 벤치에 세운 검은 백팩의 앞판과 끈",
+          "caption": "AI 연출. 열린 문 옆에서 돌출한 두 버클과 앞주머니의 위치를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-9018-detail.png",
+          "prompt": "A single realistic landscape 3:2 quiet editorial product photo from waist height, on the far side of an apartment threshold. The same backpack rests upright on a low unpainted oak bench, left of the open door edge, well separated and non-touching. Camera is close and front-facing, slightly above, product occupies most of the frame. Both belts, front flap, front zip and both joined handles shown clearly with daylight. No person, no measurement marks. Exact reference is actual Himawari No.9018 black, external 28×40×17 cm. Black rounded rectangular body, two black webbing short carry handles joined, two black padded shoulder straps, dark leather-like rectangular X stitched mounts and gunmetal loops, narrow upper black horizontal front zip with its single pull at left, black lower flap with centered small dark Himawari badge, exactly two dark buckled narrow hole-punched belts over front flap, paired main zipper pulls at right, black side slip pockets; reference panel shapes and true front height to width. Label must retain existing subtle Himawari pattern and illegible tiny subtext. Never add letters, dimensions, bucket or clasps.",
+          "generator": "imagegen",
+          "fidelityNotes": "제품과 문을 같은 프레임에 두고도 떨어져 있음을 확인했다. 검은 몸판과 덮개, 지퍼, 앞에 내려오는 두 장식 띠, 로고, 양옆 포켓과 손잡이를 원본과 대조했다.",
+          "generatedSha256": "c68a658c3043a1889ec0347d6df3e5ba0021daf5d154efcf6bdaad022bb843e9"
+        },
+        {
+          "image": "assets/story/backpack-hand-carry-hinged-door-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-19/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9018 블랙의 덮개와 앞 버클, 윗손잡이",
+          "caption": "No.9018 블랙의 실제 앞판입니다. 덮개 위로 내려오는 두 띠가 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5389b8e0597d3491/main-wMewqA2hbkN5KTqrPCLwFHtGyMFmTC.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2644
+    },
+    {
+      "model": "No.0513",
+      "color": "그레이",
+      "id": "backpack-side-pocket-stays-open-after-bottle",
+      "title": "백팩 옆주머니 입구가 물병을 뺀 뒤에도 벌어지면",
+      "summary": "양쪽 주머니를 비우고, 어두운 몸판과 밝은 입구의 경계부터 비교해 봅니다.",
+      "coreQuestion": "백팩에서 물병을 뺀 뒤에도 옆주머니가 벌어져 있다면 내용물, 끈 위치, 천 상태를 어떤 순서로 확인할까?",
+      "editorialForm": "양쪽 옆주머니의 모양과 조임끈에 관한 관리 문답",
+      "related": "backpack-side-pocket-umbrella-loops",
+      "tags": [
+        "백팩 관리",
+        "옆주머니",
+        "조임끈"
+      ],
+      "productId": "no-0513-8be6ce31",
+      "url": "https://himawari.co.kr/story/backpack-side-pocket-stays-open-after-bottle.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-side-pocket-stays-open-after-bottle.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-19/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-pocket-stays-open-after-bottle.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-2.jpg",
+          "role": "물병을 뺀 모습",
+          "alt": "AI 연출 사진. No.0513 회색 백팩과 주머니 밖에 꺼내 놓은 금속 물병",
+          "caption": "AI 연출. 물병을 밖에 두고 양쪽 포켓 입구를 볼 수 있게 했습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-0513-hero.png",
+          "prompt": "Single landscape 3:2 photoreal product editorial. Actual closed backpack stands upright on pale concrete shelf near window, with a closed unbranded matte steel travel bottle standing on the bench beside the bag, separated by a few centimeters outside the pocket. Slightly elevated front-three-quarter, clearly show both side gathering areas/pink accents and entire gray bag naturally against soft green-gray ordinary home background. No inserted object, no stain, no damage, no ruler. Exact reference actual Himawari No.0513 Grey, external 30×43×15 cm. Broad dark gray fabric body narrows toward puckered blush pink drawstring top rim, original joined top handle, central long black thin drawcord pair hanging freely, blunt rounded dark body, darker nearly black front base pocket and one thin long front zipper, small outlined original triangle Himawari patch at bottom viewer right, two dark open side pockets each with pale blush pink folded openings and short dark pull ends. Keep strap hardware, real triangular mark, colour, proportions, no added zips, text or reinforcements.",
+          "generator": "imagegen",
+          "fidelityNotes": "회색과 검은색 분할, 분홍색 입구, 양옆 포켓과 짧은 끈, 본체 조임끈과 하단 삼각 로고가 원본과 맞는다. 병을 옆주머니 안에 넣은 모습은 없다.",
+          "generatedSha256": "27c4dff932ff580d2e1ef00e350aaf2674dd21b5c35546d0b165db4fe4a7d805"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-stays-open-after-bottle-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-2.jpg",
+          "role": "옆주머니 입구",
+          "alt": "AI 연출 사진. 회색 백팩 아래쪽에서 본 분홍색 옆주머니 테두리와 짧은 끈",
+          "caption": "AI 연출. 빈 옆주머니의 밝은 가장자리와 밖에 나온 끈을 가까이 봤습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-0513-detail.png",
+          "prompt": "Single landscape 3:2 realistic editorial product detail. From a low front-oblique angle of about 20 degrees show the actual gray backpack half height and both lower side edges, with the original near side pocket visible and naturally empty, pale pink edging at upper pocket mouth, small cord and toggle without any modification. The top and center are secondary; keep the black front horizontal zipper and small triangular emblem near bottom corner in frame. Surface is oiled light oak, cool window light, hands absent. No fake bottle inside, no deformation, no annotation. Exact reference actual Himawari No.0513 Grey, external 30×43×15 cm. Broad dark gray fabric body narrows toward puckered blush pink drawstring top rim, original joined top handle, central long black thin drawcord pair hanging freely, blunt rounded dark body, darker nearly black front base pocket and one thin long front zipper, small outlined original triangle Himawari patch at bottom viewer right, two dark open side pockets each with pale blush pink folded openings and short dark pull ends. Keep strap hardware, real triangular mark, colour, proportions, no added zips, text or reinforcements.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 생성물을 직접 대조해 분홍색 옆주머니 입구, 검은 끈 끝, 앞 지퍼 두 손잡이, 검은 하단 배색과 삼각 로고를 확인했다.",
+          "generatedSha256": "8afc1d835eda3b288aa9a896e9d4b8cfbd5a77c2432b2ea867cc2595ea7126fe"
+        },
+        {
+          "image": "assets/story/backpack-side-pocket-stays-open-after-bottle-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-19/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0513 그레이의 앞면과 양쪽 분홍색 주머니 입구",
+          "caption": "No.0513 그레이 실제 제품입니다. 본체 끈과 양옆 주머니를 볼 수 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8be6ce31-4392-4fb2-8689-4586d3369b43/main-oEZ5RxO8FWcg1BO85gTA3cRxuJ2tdw.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2469
+    },
+    {
+      "model": "No.1084H",
+      "color": "그레이",
+      "id": "backpack-strap-length-after-coat-change",
+      "title": "두꺼운 코트를 벗은 뒤 백팩 어깨끈 길이 되돌리기",
+      "summary": "코트와 얇은 재킷을 번갈아 입을 때 가방 높이와 조절띠의 기준점을 어떻게 남길지 살펴봅니다.",
+      "coreQuestion": "두꺼운 코트에 맞춰 풀어 둔 백팩 어깨끈을 얇은 옷에 맞게 되돌리려면 어디의 길이와 착용 높이를 기록할까?",
+      "editorialForm": "겉옷 두 벌에 맞춘 백팩 높이를 나란히 기록하고 비교하는 착용 안내",
+      "related": "backpack-coat-pocket-elbow-clearance",
+      "tags": [
+        "백팩 착용",
+        "어깨끈",
+        "겨울 옷"
+      ],
+      "productId": "no-1084h-a79f01fe",
+      "url": "https://himawari.co.kr/story/backpack-strap-length-after-coat-change.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-strap-length-after-coat-change.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-19/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-strap-length-after-coat-change.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-3.jpg",
+          "role": "옷 두께 비교",
+          "alt": "AI 연출 사진. 벤치에 세운 회색 백팩과 옆에 놓인 두꺼운 코트와 얇은 상의",
+          "caption": "AI 연출. 같은 가방을 두꺼운 겉옷과 얇은 옷에 멜 때 조절띠가 놓일 자리를 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-1084H-hero.png",
+          "prompt": "Single photoreal 3:2 landscape editorial shot from eye level facing slightly downward onto an ordinary hardwood home entry bench. Backpack stands upright, entire actual gray front visible; both original padded gray straps fall loosely outward on bench to left and right like the real reference. Behind, a dark winter coat hangs on a wooden hook and a light shirt lies folded nearby. Products are clearly separate. The textiles suggest wearing over layers. Soft indoor winter light, no people or paper text. Exact actual Himawari No.1084H gray, 28.5×39×12 cm. Gray heather rounded rectangle front, slim flat black base, black piping round main zip, two short black carry handles with black keeper and low rectangular mount ends, small dark circular badge with pale scalloped center Himawari word, one large rectangular heather gray front pocket under straight gray hood, dark hanging pull at left, pale-heather gray visible face of padded shoulder straps and narrow black lower webbing, with black sliders at end. Precisely match all geometry and hardware in reference. No extra pocket, handle, branding or readable dimensions.",
+          "generator": "imagegen",
+          "fidelityNotes": "회색 사각 몸판, 테두리, 앞주머니 덮개와 손잡이, 둥근 라벨과 검은 밑판, 회색 어깨끈과 아래 검은 띠가 원본과 맞는다.",
+          "generatedSha256": "32ddc0784a4f1b2c625f98919300e59941693098d08ca0ec55b54ff6e5538046"
+        },
+        {
+          "image": "assets/story/backpack-strap-length-after-coat-change-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-19/catalog-3.jpg",
+          "role": "어깨끈과 조절 띠",
+          "alt": "AI 연출 사진. 회색 어깨끈 아래 검은 조절띠와 버클이 보이는 백팩",
+          "caption": "AI 연출. 원단이 넓은 어깨끈 아래로 좁은 조절띠가 이어지는 자리입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-19/generated-1084H-detail.png",
+          "prompt": "Single realistic landscape 3:2 close editorial photo, high front diagonal viewpoint, actual gray backpack resting upright on a pale stone platform and facing camera, angled to reveal its right shoulder strap. Focus on the actual transition from wide gray padded strap to narrow black adjustment webbing and the original black slider; preserve entire lower outline, front gray pocket and black base, with round logo higher and visible but secondary. A brown coat lies separately around platform, not under the strap. No hands or measuring tape and no added markings. Exact actual Himawari No.1084H gray, 28.5×39×12 cm. Gray heather rounded rectangle front, slim flat black base, black piping round main zip, two short black carry handles with black keeper and low rectangular mount ends, small dark circular badge with pale scalloped center Himawari word, one large rectangular heather gray front pocket under straight gray hood, dark hanging pull at left, pale-heather gray visible face of padded shoulder straps and narrow black lower webbing, with black sliders at end. Precisely match all geometry and hardware in reference. No extra pocket, handle, branding or readable dimensions.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 회색 끈과 좁은 검은 띠, 조절 부품 위치, 앞주머니와 로고 및 검은 테두리를 대조했다. 끈의 실제 길이 측정을 연출하지 않았다.",
+          "generatedSha256": "7e503177ed4b4a6e2a9e1b0dea14c292fa2a3f7a78b3809fbd406c9849653191"
+        },
+        {
+          "image": "assets/story/backpack-strap-length-after-coat-change-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-19/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1084H 그레이의 앞판과 회색 어깨끈 및 검은 조절띠",
+          "caption": "No.1084H 그레이의 실제 사진입니다. 어깨끈 아래로 검은 조절띠가 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/a79f01fe-083e-4e0c-97ab-89093bed8af3/main-Hlg4iDnhcTR3LX6nUe7EPsaAxDwy93.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2524
+    }
+  ]
+}
