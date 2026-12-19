@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-19-city-2505",
+    "date": "2026-12-19",
+    "category": "city",
+    "title": "벽돌 아치 아래",
+    "model": "2505",
+    "color": "블랙",
+    "productId": "coupang-e16e6315910fdd6b",
+    "scene": "초록 니트에 검은 백팩을 메고 시장 통로를 걸어요. 가방 앞에는 아이보리색 띠가 두 줄 보여요.",
+    "alt": "AI 착용 연출. 초록 니트 차림으로 아이보리 띠 두 줄이 달린 검은 No.2505 백팩을 메고 벽돌 아치 아래를 걷는 모습.",
+    "image": "/assets/lookbook/2026-12-19-city-2505.webp",
+    "thumbnail": "/assets/lookbook/2026-12-19-city-2505-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-19-everyday-9004",
+    "date": "2026-12-19",
+    "category": "everyday",
+    "title": "영화관에 앉아",
+    "model": "9004",
+    "color": "연보라",
+    "productId": "coupang-11bd051a162f120b",
+    "scene": "연보라 백팩을 무릎에 올리고 한 손으로 손잡이를 잡았어요. 다른 손에는 영화표를 들었어요.",
+    "alt": "AI 착용 연출. 붉은 영화관 좌석에 앉아 연보라 No.9004 백팩 손잡이를 쥐고 다른 손에 표를 든 모습.",
+    "image": "/assets/lookbook/2026-12-19-everyday-9004.webp",
+    "thumbnail": "/assets/lookbook/2026-12-19-everyday-9004-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-18-travel-9290",
     "date": "2026-12-18",
     "category": "travel",
