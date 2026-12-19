@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-20",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-20T07:59:26.818+09:00",
+    "scheduledAt": "2026-12-20T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-20T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "a558fdd9b30ea70688a55e4c3c175666572f2328",
+  "publicationBaselineEvidence": "backups/story-2026-12-20/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-20.deployment.json",
+  "posts": [
+    {
+      "model": "No.124",
+      "color": "오렌지",
+      "id": "backpack-strap-office-chair-casters",
+      "title": "의자를 밀기 전에 백팩 끈이 놓인 자리",
+      "summary": "책상 옆에 백팩을 내려놓을 때, 본체와 어깨끈이 의자 바퀴가 움직일 바닥에 닿는지 살펴봅니다.",
+      "coreQuestion": "바닥에 내려놓은 백팩의 어깨끈과 조절띠 끝이 사무용 의자 바퀴가 움직이는 자리에 남아 있는지 어떻게 확인할까?",
+      "editorialForm": "공용 책상에 도착해 의자를 당기고 자리를 뜨기까지 따라가는 사용 장면",
+      "related": "backpack-desk-hook-knee-clearance",
+      "tags": [
+        "백팩 사용",
+        "어깨끈",
+        "책상"
+      ],
+      "productId": "coupang-9e8b28e0fab8e07a",
+      "url": "https://himawari.co.kr/story/backpack-strap-office-chair-casters.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-strap-office-chair-casters.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-20/catalog-1.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-strap-office-chair-casters.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-1.jpg",
+          "role": "공용 책상에 도착한 모습",
+          "alt": "AI 연출 사진. 회색 니트 차림으로 주황색 No.124 백팩을 옆에 들고 바퀴 달린 의자 앞에 선 모습",
+          "caption": "AI 연출. 백팩을 두기 전에 의자와 바닥이 보이는 쪽에 섰습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-124-hero.png",
+          "prompt": "One photoreal realistic landscape 3:2 Korean editorial photo, tasteful understated daylight at a shared workbench. A fictional adult in dark white-gray winter cardigan and charcoal jeans has stood upright next to a neutral upholstered office chair. Chest-to-shin crop, person holds the actual bright orange backpack from its two joined top grab handles in their left hand, full bag facing camera, set a safe visible distance to the right of the office chair. Camera side-front at low waist height, show desk edge and recognizable one set of floor casters with none of the straps close to or caught in casters. Soft gray palette and natural movement. Exact actual Himawari No.124 orange from the attached catalog photo, outer dimensions 28 × 40 × 17 centimeters. Tangerine orange square upright body, rear black padded straps and narrow black webbing ends, two short rounded orange grab handles with center keeper, four dark rivets on orange handle anchor tabs, small black horizontal Himawari badge high and centered, one straight black horizontal zipper across broad lower orange front pocket with long black pull at left, tan-brown thin base band, black side pulls with orange side fabric. Match reference silhouette, proportions, original trim and authentic tiny logo, no extra closures or writing.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 생성물을 직접 비교해 주황 직사각 몸판, 윗손잡이와 검은 웨빙, 작은 검은 로고, 가로 지퍼 앞주머니, 갈색 밑단과 비율을 확인했다. 바퀴와 손에 든 가방 사이에 공간이 있다.",
+          "generatedSha256": "3c6a4036702b2b1971a48d48a852bcf76ab9c18e494863e9fdbb615cf5021659"
+        },
+        {
+          "image": "assets/story/backpack-strap-office-chair-casters-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-1.jpg",
+          "role": "바닥의 끈과 바퀴",
+          "alt": "AI 연출 사진. 바닥에 세운 주황색 가방과 바퀴가 떨어져 있는 모습",
+          "caption": "AI 연출. 바닥에 내려온 어깨끈과 한쪽에 떨어진 의자 바퀴를 같이 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-124-detail.png",
+          "prompt": "One photoreal landscape 3:2 close product editorial composition at floor level. The complete exact orange backpack stands stationary on the floor next to a pale wooden furniture plinth, forward side of bag toward lens, both black shoulder straps falling beside the bag exactly as source. One black office chair caster on image far left remains clearly distant from any bag strap, generous clean bare floor between, no touching and no other straps or product. Tight low three-quarter camera focuses on bag lower outside silhouette, tan base and narrow strap end. Softer top naturally in frame. No people, diagram or label overlay. Exact actual Himawari No.124 orange from the attached catalog photo, outer dimensions 28 × 40 × 17 centimeters. Tangerine orange square upright body, rear black padded straps and narrow black webbing ends, two short rounded orange grab handles with center keeper, four dark rivets on orange handle anchor tabs, small black horizontal Himawari badge high and centered, one straight black horizontal zipper across broad lower orange front pocket with long black pull at left, tan-brown thin base band, black side pulls with orange side fabric. Match reference silhouette, proportions, original trim and authentic tiny logo, no extra closures or writing.",
+          "generator": "imagegen",
+          "fidelityNotes": "가방을 낮은 각도에서 보고 앞 위쪽 리벳, 검은 지퍼, 갈색 밑단, 양쪽으로 내려온 검은 끈을 원본에 대조했다. 끈이나 바퀴가 가방을 누르지 않는다.",
+          "generatedSha256": "711bbe08b5a67470602b946a628ba6ec6257c6234bb8334aba692f36da5b38e0"
+        },
+        {
+          "image": "assets/story/backpack-strap-office-chair-casters-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-20/catalog-1.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.124 오렌지의 몸판과 검은 어깨끈, 갈색 밑단",
+          "caption": "No.124 오렌지 실제 제품 사진입니다. 주황색 손잡이 뒤로 검은 어깨끈이 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9e8b28e0fab8e07a/main-wpAadi227TDPkjv9fuXx8jOOQVqiSn.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2638
+    },
+    {
+      "model": "No.1010",
+      "color": "네이비그레이",
+      "id": "backpack-overlapping-shoulder-straps-drying",
+      "title": "젖은 백팩 어깨끈은 겹친 면까지 말랐을까",
+      "summary": "앞판이 말라 보여도 어깨끈과 조절띠 사이에는 물기가 남을 수 있어요. 가방을 받치고 끈을 한쪽씩 펼쳐 봅니다.",
+      "coreQuestion": "비를 맞은 백팩에서 두 어깨끈이 몸판이나 조절띠에 포개진 곳을 어떻게 펴고 물기가 남아 있는지 확인할까?",
+      "editorialForm": "가방을 놓은 뒤 끈의 두 면을 대조하고 다시 메기까지 이어지는 관리 안내",
+      "related": "backpack-fabric-care-guide",
+      "tags": [
+        "백팩 관리",
+        "어깨끈",
+        "건조"
+      ],
+      "productId": "no-1010-51ed3695",
+      "url": "https://himawari.co.kr/story/backpack-overlapping-shoulder-straps-drying.html",
+      "dimensionsCm": {
+        "width": 33,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-overlapping-shoulder-straps-drying.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-20/catalog-2.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-overlapping-shoulder-straps-drying.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-2.jpg",
+          "role": "어깨끈을 펼쳐 둔 자리",
+          "alt": "AI 연출 사진. 창가 벤치에 No.1010을 세워 두고 두 어깨끈을 양옆에 펼친 모습",
+          "caption": "AI 연출. 어깨끈이 몸판 아래에 겹치지 않게 보이도록 가방을 세웠습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-1010-hero.png",
+          "prompt": "One realistic landscape 3:2 product editorial in a quiet apartment entry during a rainy winter day. An exact backpack stands fully front-facing upright on a broad ash wooden bench, its two padded black shoulder straps opened separately to either side as in source. A plain clean dry folded cotton cloth sits separately on the bench, gray cloudy light from a side window with rain on window behind but no wet droplets or stains on the bag. Wide elevated front angle; bag fully visible and faithful. Simple, no person or accessories. Exact actual Himawari No.1010 Navy Gray from attached catalog photo, outer dimensions 33 × 45 × 15 centimeters. Tall light heather-gray body outlined in black, original midnight-blue textured front flap with small centered dark Himawari badge, darker rectangular front pocket, two original black hole-punched straps and black rectangular buckles, two black shoulder straps attached normally behind and extending outward as in source, black top handles joined by a keeper over the two original black zipper pulls. No new features. Match color, texture, shape and original wordmark; unreadably small original secondary printing stays subtle.",
+          "generator": "imagegen",
+          "fidelityNotes": "가방 원본의 회색 몸판, 네이비 앞 덮개, 두 검은 버클, 어깨끈과 윗손잡이, 작은 어두운 로고, 앞판의 비율을 직접 확인했다. 젖은 흔적이나 실제 효과를 보이지 않는다.",
+          "generatedSha256": "60a5e891990f270e4865da20ff70f7b2bf86cb52f26eb910015ebd5455c01225"
+        },
+        {
+          "image": "assets/story/backpack-overlapping-shoulder-straps-drying-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-2.jpg",
+          "role": "조절띠가 이어지는 쪽",
+          "alt": "AI 연출 사진. No.1010의 검은 어깨끈과 조절띠를 옆에서 본 모습",
+          "caption": "AI 연출. 넓은 어깨끈과 그 아래 좁은 조절띠가 만나는 곳입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-1010-detail.png",
+          "prompt": "One realistic landscape 3:2 close oblique editorial from slightly above the left of the exact bag, placed upright on a matte beige seat. Focus on the visible black padded shoulder strap which lies outside the bag on the bench and the original smaller black loose length adjustment webbing ending at its black slider; other side of bag further away. Still show authentic navy front pocket flap and both original black metal buckles, enough of front outline for identification. Keep authentic construction; no invented attachment or exposed inside. Dry article illustration, no water droplets, hand or other objects. Exact actual Himawari No.1010 Navy Gray from attached catalog photo, outer dimensions 33 × 45 × 15 centimeters. Tall light heather-gray body outlined in black, original midnight-blue textured front flap with small centered dark Himawari badge, darker rectangular front pocket, two original black hole-punched straps and black rectangular buckles, two black shoulder straps attached normally behind and extending outward as in source, black top handles joined by a keeper over the two original black zipper pulls. No new features. Match color, texture, shape and original wordmark; unreadably small original secondary printing stays subtle.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 검은 어깨끈·검은 슬라이더·네이비 덮개·회색 원단·중앙 라벨·윗손잡이와 비슷한 위치와 비율임을 직접 대조했다.",
+          "generatedSha256": "340290ecd1553b7ed6a3ca83f5d487c7ab4abcb29d8f31dbdea79e9ab50a7ded"
+        },
+        {
+          "image": "assets/story/backpack-overlapping-shoulder-straps-drying-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-20/catalog-2.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1010 네이비그레이의 앞면과 양옆 어깨끈",
+          "caption": "No.1010 네이비그레이의 실제 사진입니다. 검은 어깨끈이 양옆에 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/51ed3695-c987-4f85-9e73-047b9613f264/main-P2YsPEoGKOqnDUqj8y60rxYeKs73UI.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2554
+    },
+    {
+      "model": "No.194L",
+      "color": "라벤더",
+      "id": "backpack-shelf-handle-hand-clearance",
+      "title": "선반에서 백팩 손잡이를 잡을 윗공간이 있을까",
+      "summary": "가방이 선반에 들어가는지와 손가락으로 다시 손잡이를 잡을 수 있는지를 나누어 봅니다.",
+      "coreQuestion": "백팩을 선반에 올려둘 때, 윗손잡이를 잡고 다시 꺼낼 여유를 높이와 놓는 방향에 따라 어떻게 확인할까?",
+      "editorialForm": "선반 높이를 재고 앞면과 옆면을 바꿔 놓는 배치 비교",
+      "related": "backpack-front-pouch-shelf-depth",
+      "tags": [
+        "백팩 선택",
+        "손잡이",
+        "선반"
+      ],
+      "productId": "coupang-08039b2ac81db358",
+      "url": "https://himawari.co.kr/story/backpack-shelf-handle-hand-clearance.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 44페이지의 194L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-shelf-handle-hand-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-20/catalog-3.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-shelf-handle-hand-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-3.jpg",
+          "role": "선반의 윗공간",
+          "alt": "AI 연출 사진. 책 옆 선반에 선 연보라 No.194L 백팩과 위쪽 선반",
+          "caption": "AI 연출. 가방을 세웠을 때 윗손잡이와 위 선반 사이를 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-194L-hero.png",
+          "prompt": "One photoreal landscape 3:2 quiet home product editorial. The exact lilac backpack stands upright on a low oak bookcase shelf with a higher shelf visible above, plenty of actual open air above a joined handle, bag fully facing camera with slight front three-quarter perspective. On the opposite end of shelf a few plain muted books, not touching bag. Camera approximately bag midpoint height, frame bag and shelf upper board, no person. Do not imply measured clearance. Natural cool morning light. Exact actual Himawari No.194L lavender from the attached catalog photo, outer dimensions 28 × 39 × 15 centimeters. Uniform gentle pale lavender rectangular body, both matching lavender shoulder straps and narrow extensions, short lavender carry handles joined by small cream keeper, upper original cream accent mounts under black-gray rings, original face with lavender flap and rectangular very light centered Himawari label; two narrow beige buckle belts down the flap into front pocket, correct mauve side slip pockets, pale original side hardware. Do not add patches, visible model number, bright labels or extra buckles. Authentic proportions and original soft logo.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 연보라 앞판과 넓은 앞주머니, 손잡이 모음 띠, 베이지 앞 버클 두 개, 작은 라벨과 양쪽 끈, 본체 비율을 눈으로 대조했다.",
+          "generatedSha256": "9cf265c69315add04b8386b2bd35fd65f27ed84f4752f9bc43295c8e85ced969"
+        },
+        {
+          "image": "assets/story/backpack-shelf-handle-hand-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-20/catalog-3.jpg",
+          "role": "손이 드나드는 곳",
+          "alt": "AI 연출 사진. 선반에서 라벤더 백팩의 윗손잡이로 손을 가져가는 모습",
+          "caption": "AI 연출. 선반 앞에서 짧은 윗손잡이에 손을 가져가 봤습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-20/generated-194L-detail.png",
+          "prompt": "One photoreal landscape 3:2 editorial close framing of actual pale lavender backpack from slightly below a middle shelf, looking in across the flat ash shelf opening. Emphasize air between the short joined lavender handles and the underside of the shelf above. Bag is resting on its base, front panel and authentic two cream lower buckle straps clear, all hardware unchanged. An adult fictional hand lightly reaches in approaching from left before touching handle, with natural fingers and no obstruction of product. Photograph room lighting, no rulers, invented lettering or callouts. Exact actual Himawari No.194L lavender from the attached catalog photo, outer dimensions 28 × 39 × 15 centimeters. Uniform gentle pale lavender rectangular body, both matching lavender shoulder straps and narrow extensions, short lavender carry handles joined by small cream keeper, upper original cream accent mounts under black-gray rings, original face with lavender flap and rectangular very light centered Himawari label; two narrow beige buckle belts down the flap into front pocket, correct mauve side slip pockets, pale original side hardware. Do not add patches, visible model number, bright labels or extra buckles. Authentic proportions and original soft logo.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본처럼 연보라 윗손잡이, 밝은 고정 띠, 베이지 주머니 버클, 중앙 라벨, 옆주머니와 어깨끈이 이어지는 위치를 확인했다.",
+          "generatedSha256": "55180c655942faa15cabc245cb6707b4e7f3d152a1acd3ca14d64fb79836e309"
+        },
+        {
+          "image": "assets/story/backpack-shelf-handle-hand-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-20/catalog-3.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.194L 라벤더의 짧은 윗손잡이와 베이지색 앞 버클",
+          "caption": "No.194L 라벤더의 실제 사진입니다. 위의 짧은 손잡이와 앞 버클을 함께 볼 수 있습니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-08039b2ac81db358/main-mkrOsxkr3orTIBRMVe620YMpIMn39j.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2579
+    }
+  ]
+}

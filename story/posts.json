@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-strap-office-chair-casters",
+    "title": "의자를 밀기 전에 백팩 끈이 놓인 자리",
+    "date": "2026-12-20",
+    "summary": "책상 옆에 백팩을 내려놓을 때, 본체와 어깨끈이 의자 바퀴가 움직일 바닥에 닿는지 살펴봅니다.",
+    "description": "책상 옆에 백팩을 내려놓을 때, 본체와 어깨끈이 의자 바퀴가 움직일 바닥에 닿는지 살펴봅니다.",
+    "tags": [
+      "백팩 사용",
+      "어깨끈",
+      "책상"
+    ],
+    "image": "../assets/story/backpack-strap-office-chair-casters.webp",
+    "imageAlt": "AI 연출 사진. 회색 니트 차림으로 주황색 No.124 백팩을 옆에 들고 바퀴 달린 의자 앞에 선 모습",
+    "images": [
+      "../assets/story/backpack-strap-office-chair-casters.webp",
+      "../assets/story/backpack-strap-office-chair-casters-detail.webp",
+      "../assets/story/backpack-strap-office-chair-casters-reference.webp"
+    ],
+    "url": "backpack-strap-office-chair-casters.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "공용 책상에 도착해 의자를 당기고 자리를 뜨기까지 따라가는 사용 장면",
+    "coreQuestion": "바닥에 내려놓은 백팩의 어깨끈과 조절띠 끝이 사무용 의자 바퀴가 움직이는 자리에 남아 있는지 어떻게 확인할까?"
+  },
+  {
+    "id": "backpack-overlapping-shoulder-straps-drying",
+    "title": "젖은 백팩 어깨끈은 겹친 면까지 말랐을까",
+    "date": "2026-12-20",
+    "summary": "앞판이 말라 보여도 어깨끈과 조절띠 사이에는 물기가 남을 수 있어요. 가방을 받치고 끈을 한쪽씩 펼쳐 봅니다.",
+    "description": "앞판이 말라 보여도 어깨끈과 조절띠 사이에는 물기가 남을 수 있어요. 가방을 받치고 끈을 한쪽씩 펼쳐 봅니다.",
+    "tags": [
+      "백팩 관리",
+      "어깨끈",
+      "건조"
+    ],
+    "image": "../assets/story/backpack-overlapping-shoulder-straps-drying.webp",
+    "imageAlt": "AI 연출 사진. 창가 벤치에 No.1010을 세워 두고 두 어깨끈을 양옆에 펼친 모습",
+    "images": [
+      "../assets/story/backpack-overlapping-shoulder-straps-drying.webp",
+      "../assets/story/backpack-overlapping-shoulder-straps-drying-detail.webp",
+      "../assets/story/backpack-overlapping-shoulder-straps-drying-reference.webp"
+    ],
+    "url": "backpack-overlapping-shoulder-straps-drying.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "가방을 놓은 뒤 끈의 두 면을 대조하고 다시 메기까지 이어지는 관리 안내",
+    "coreQuestion": "비를 맞은 백팩에서 두 어깨끈이 몸판이나 조절띠에 포개진 곳을 어떻게 펴고 물기가 남아 있는지 확인할까?"
+  },
+  {
+    "id": "backpack-shelf-handle-hand-clearance",
+    "title": "선반에서 백팩 손잡이를 잡을 윗공간이 있을까",
+    "date": "2026-12-20",
+    "summary": "가방이 선반에 들어가는지와 손가락으로 다시 손잡이를 잡을 수 있는지를 나누어 봅니다.",
+    "description": "가방이 선반에 들어가는지와 손가락으로 다시 손잡이를 잡을 수 있는지를 나누어 봅니다.",
+    "tags": [
+      "백팩 선택",
+      "손잡이",
+      "선반"
+    ],
+    "image": "../assets/story/backpack-shelf-handle-hand-clearance.webp",
+    "imageAlt": "AI 연출 사진. 책 옆 선반에 선 연보라 No.194L 백팩과 위쪽 선반",
+    "images": [
+      "../assets/story/backpack-shelf-handle-hand-clearance.webp",
+      "../assets/story/backpack-shelf-handle-hand-clearance-detail.webp",
+      "../assets/story/backpack-shelf-handle-hand-clearance-reference.webp"
+    ],
+    "url": "backpack-shelf-handle-hand-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "선반 높이를 재고 앞면과 옆면을 바꿔 놓는 배치 비교",
+    "coreQuestion": "백팩을 선반에 올려둘 때, 윗손잡이를 잡고 다시 꺼낼 여유를 높이와 놓는 방향에 따라 어떻게 확인할까?"
+  },
+  {
     "id": "backpack-hand-carry-hinged-door-clearance",
     "title": "백팩을 손에 들고 여닫이문을 지날 때",
     "date": "2026-12-19",
