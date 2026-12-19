@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-20T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-20T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "a558fdd9b30ea70688a55e4c3c175666572f2328",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9e8b28e0fab8e07a/main-wpAadi227TDPkjv9fuXx8jOOQVqiSn.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2638
+      "publicationStatus": "verified",
+      "bodyChars": 2638,
+      "publication": {
+        "publishedAt": "2026-12-19T23:10:28.717Z",
+        "modifiedAt": "2026-12-19T23:10:28.717Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "articleSha256": "646e6b4b8d1599055dddf9c80736ada4f0915dafd3424a1d2b747e2c1adcb8d2"
+      }
     },
     {
       "model": "No.1010",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/51ed3695-c987-4f85-9e73-047b9613f264/main-P2YsPEoGKOqnDUqj8y60rxYeKs73UI.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2554
+      "publicationStatus": "verified",
+      "bodyChars": 2554,
+      "publication": {
+        "publishedAt": "2026-12-19T23:10:28.717Z",
+        "modifiedAt": "2026-12-19T23:10:28.717Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "articleSha256": "9b8ed7f59b24390e1609626d8e861023b61935602448d44dd6af9e03d2c3f768"
+      }
     },
     {
       "model": "No.194L",
@@ -232,8 +250,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-08039b2ac81db358/main-mkrOsxkr3orTIBRMVe620YMpIMn39j.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2579
+      "publicationStatus": "verified",
+      "bodyChars": 2579,
+      "publication": {
+        "publishedAt": "2026-12-19T23:10:28.717Z",
+        "modifiedAt": "2026-12-19T23:10:28.717Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-20/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-20/first-deployment-history.json",
+        "articleSha256": "9c86b52955fa5fc7f9f3ac13d208e8b6ee3e858182ca0b616da5b362b7346076"
+      }
     }
   ]
 }
