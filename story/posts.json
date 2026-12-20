@@ -20,7 +20,10 @@
     "url": "backpack-rewear-with-grocery-bag.html",
     "author": "히마와리 편집팀",
     "editorialForm": "계산대 옆에 가방을 둔 순간부터 두 끈을 멜 때까지 따라가는 사용 장면",
-    "coreQuestion": "한 손에 장바구니를 든 상태에서 백팩 손잡이에서 첫 어깨끈으로 손을 어떻게 옮기고, 언제 장바구니를 내려놓을까?"
+    "coreQuestion": "한 손에 장바구니를 든 상태에서 백팩 손잡이에서 첫 어깨끈으로 손을 어떻게 옮기고, 언제 장바구니를 내려놓을까?",
+    "publishedAt": "2026-12-20T23:12:44.639Z",
+    "modifiedAt": "2026-12-20T23:12:44.639Z",
+    "dateModified": "2026-12-21"
   },
   {
     "id": "backpack-front-pocket-coin-corner",
@@ -43,7 +46,10 @@
     "url": "backpack-front-pocket-coin-corner.html",
     "author": "히마와리 편집팀",
     "editorialForm": "동전이 멈춘 위치에 따라 포켓을 받칠 곳과 꺼내는 자세가 달라지는 상황별 안내",
-    "coreQuestion": "백팩 앞주머니의 모서리에 눕거나 눌린 동전을 어떻게 입구 쪽으로 보내 집을까?"
+    "coreQuestion": "백팩 앞주머니의 모서리에 눕거나 눌린 동전을 어떻게 입구 쪽으로 보내 집을까?",
+    "publishedAt": "2026-12-20T23:12:44.639Z",
+    "modifiedAt": "2026-12-20T23:12:44.639Z",
+    "dateModified": "2026-12-21"
   },
   {
     "id": "backpack-exterior-height-back-panel-fit",
@@ -66,7 +72,10 @@
     "url": "backpack-exterior-height-back-panel-fit.html",
     "author": "히마와리 편집팀",
     "editorialForm": "외부 높이, 내 가방 확인, 제품 사진에서 볼 곳을 묻고 답하는 선택 문답",
-    "coreQuestion": "같은 외부 높이의 백팩을 비교할 때, 어깨끈이 등판에서 시작되는 지점과 밑단이 몸에 오는 위치를 어떻게 살필까?"
+    "coreQuestion": "같은 외부 높이의 백팩을 비교할 때, 어깨끈이 등판에서 시작되는 지점과 밑단이 몸에 오는 위치를 어떻게 살필까?",
+    "publishedAt": "2026-12-20T23:12:44.639Z",
+    "modifiedAt": "2026-12-20T23:12:44.639Z",
+    "dateModified": "2026-12-21"
   },
   {
     "id": "backpack-strap-office-chair-casters",
