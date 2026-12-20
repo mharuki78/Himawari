@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-20",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-20T09:02:27.433+09:00",
+    "scheduledAt": "2026-12-20T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-20/deployment.json",
+  "baselineCommit": "194e3a26b243f6cc6dd7868c9c234b73444d7672",
+  "baselineEvidence": "backups/lookbook-2026-12-20/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-20/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-20/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-20-travel-1111",
+      "date": "2026-12-20",
+      "category": "travel",
+      "title": "숲길 안내판 앞",
+      "model": "1111",
+      "color": "그린",
+      "productId": "store-13513526834",
+      "scene": "보라색 덮개가 달린 초록 백팩을 메고 숲길 지도를 펼쳐 봐요.",
+      "alt": "AI 착용 연출. 눈 덮인 숲길 안내판 앞에서 초록색 No.1111 백팩을 메고 지도를 펼쳐 든 모습.",
+      "image": "/assets/lookbook/2026-12-20-travel-1111.webp",
+      "thumbnail": "/assets/lookbook/2026-12-20-travel-1111-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "trailhead-map-portrait",
+        "angle": "elevated-rear-three-quarter",
+        "framing": "head-to-thigh-environmental",
+        "activity": "reading an unfolded paper map with both shoulder straps worn",
+        "setting": "snowy pine forest trailhead beside a timber information board"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-20/ref-1111.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/85b54aa1-ba81-4d1e-a8c2-d7187f676632/gallery-1-2oHEvLn3IDL0D01SvDb9xm1bz9I2Uz.jpg",
+      "referenceRegion": "실제 판매 상세 사진에서 No.1111 그린 제품 단독 영역",
+      "productUrl": "https://himawari.co.kr/product.html?id=store-13513526834",
+      "dimensionsCm": [
+        43,
+        47,
+        24
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 6페이지의 1111 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-20/generated-1111.png",
+      "prompt": "Single portrait 2:3 photoreal winter travel LookBook, a stylish fictional adult Korean woman in her late 30s with a low tidy ponytail, beige wool cap, oatmeal fleece and charcoal hiking trousers. She stands at the right of a small trailhead information point in a pine forest, holding an unfolded simple paper route map with two gloved hands and looking down at it. Camera a little above shoulder height from her rear-left at 30 degrees, a true side-to-back three-quarter profile, medium environmental portrait cropped from head to upper thighs. Face naturally partly visible in profile, forest and wooden board visible at right without legible writing; backpack fills about 35 percent frame width and is not obstructed. She wears the exact attached Himawari No.1111 green backpack on both shoulders, external dimensions 43 × 47 × 24 cm, authentically broad with the main body and side pockets proportionate to an adult. Precisely copy the actual vivid dark green fabric, purple triangular top flap with black triangular original Himawari mark, purple narrow lower horizontal pocket flap, two green tall side pockets with purple zipper bands and black zippers, exactly two black front clip buckles and long black straps, and ordinary black shoulder straps. Do not add technical accessories, branding or printed dimensions. Preserve exact colors, buckles, geometry and structure from attached photo. Cold diffuse winter daylight, realistic scene, no text overlays.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성물을 나란히 놓고 직접 확인했다. 몸체의 넓은 초록색 윤곽, 위쪽 보라색 삼각 덮개와 검은 삼각 로고, 앞쪽의 좁고 가로로 긴 보라색 덮개가 원본과 일치한다. 검은 클립 버클 두 개와 그 아래로 내려오는 끈, 양옆 포켓의 보라색 지퍼 띠가 보인다. 어깨에 멘 상태의 몸체 너비와 높이는 카탈로그의 43 × 47 × 24 cm를 기준으로 검수했다.",
+      "generatedSha256": "e4852b38d6dc2fa9b0950be05077ed48dae8448fa99b6ba5cc214bdf2196927f"
+    },
+    {
+      "id": "2026-12-20-everyday-124s",
+      "date": "2026-12-20",
+      "category": "everyday",
+      "title": "동네 빵집에서",
+      "model": "124S",
+      "color": "옐로우",
+      "productId": "coupang-89f32d8ebba306ec",
+      "scene": "한 손에는 빵 봉투를, 다른 손에는 연노란 백팩을 들었어요.",
+      "alt": "AI 착용 연출. 어두운 누빔 코트 차림으로 빵 봉투와 연노란 No.124S 백팩을 한 손에 하나씩 든 모습.",
+      "image": "/assets/lookbook/2026-12-20-everyday-124s.webp",
+      "thumbnail": "/assets/lookbook/2026-12-20-everyday-124s-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "hand-carry-close",
+        "angle": "low-frontal-counter-height",
+        "framing": "chest-to-knee-close",
+        "activity": "carrying the bag by its top handles and a paper bread bag in the other hand",
+        "setting": "neighborhood bakery with a wooden counter"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-20/ref-124s.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-89f32d8ebba306ec/main-RZbO1NbGDv0opC3TEzfRgp5JrIzNtG.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-89f32d8ebba306ec",
+      "dimensionsCm": [
+        22,
+        33,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 34페이지의 124S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-20/generated-124s.png",
+      "prompt": "One single vertical 2:3 photoreal Korean streetwear lifestyle LookBook in an understated warm neighborhood bakery. Low frontal counter-edge viewpoint at about hip height, frame an adult from mid-chest to knees, focus close on hands and actual bag, face deliberately outside frame. An ordinary stylish fictional adult man in a long navy quilted coat and plain stone trousers, standing, one hand holds a folded unbranded kraft paper bread bag softly against his side and the other hand holds the authentic compact square buttery pale yellow backpack by both short joined carry handles at waist-to-thigh height; the entire backpack faces camera and is unobstructed. Bag is only 22 × 33 × 14 cm, realistically small relative to an adult. Exact actual attached Himawari No.124S yellow: creamy soft-yellow shell, upright short squared body with rounded upper corners, short pale-colored handle loops joined by one small black keeper, two dark rivets at each pale handle anchor, original tiny black rectangular Himawari label at upper center, exactly one straight black horizontal front zip with dark pull at left of the pale front pocket, paired black side zipper pulls, narrow caramel brown base strip and original black shoulder straps naturally hanging out of sight mostly behind. Copy pocket and handle construction; do not enlarge into full-size bag or add clips, labels or writing. Warm wood and softly blurred bakery counter, diffuse neutral side light on the bag for faithful color.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성물을 나란히 놓고 직접 확인했다. 연노란색 몸체와 둥근 윗모서리, 좁은 갈색 바닥, 윗부분 중앙의 작은 검은 사각 로고가 보인다. 앞포켓의 검은 가로 지퍼와 왼쪽 지퍼 손잡이, 짧은 손잡이 양쪽 고정부의 검은 리벳 두 개씩을 확인했다. 어깨끈은 손으로 들고 있는 자세에서 가방 뒤에 가려져 있다. 손으로 들었을 때 가방 비율은 카탈로그의 22 × 33 × 14 cm를 기준으로 확인했다.",
+      "generatedSha256": "1ab457de36b1461f2d661cc402c30abee2e460df40713b24c0c46dcffffd21cc"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-20/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-20/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-20/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-20/accepted-images.json"
+}

@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-20-travel-1111",
+    "date": "2026-12-20",
+    "category": "travel",
+    "title": "숲길 안내판 앞",
+    "model": "1111",
+    "color": "그린",
+    "productId": "store-13513526834",
+    "scene": "보라색 덮개가 달린 초록 백팩을 메고 숲길 지도를 펼쳐 봐요.",
+    "alt": "AI 착용 연출. 눈 덮인 숲길 안내판 앞에서 초록색 No.1111 백팩을 메고 지도를 펼쳐 든 모습.",
+    "image": "/assets/lookbook/2026-12-20-travel-1111.webp",
+    "thumbnail": "/assets/lookbook/2026-12-20-travel-1111-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-20-everyday-124s",
+    "date": "2026-12-20",
+    "category": "everyday",
+    "title": "동네 빵집에서",
+    "model": "124S",
+    "color": "옐로우",
+    "productId": "coupang-89f32d8ebba306ec",
+    "scene": "한 손에는 빵 봉투를, 다른 손에는 연노란 백팩을 들었어요.",
+    "alt": "AI 착용 연출. 어두운 누빔 코트 차림으로 빵 봉투와 연노란 No.124S 백팩을 한 손에 하나씩 든 모습.",
+    "image": "/assets/lookbook/2026-12-20-everyday-124s.webp",
+    "thumbnail": "/assets/lookbook/2026-12-20-everyday-124s-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-19-city-2505",
     "date": "2026-12-19",
     "category": "city",
