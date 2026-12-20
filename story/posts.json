@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-rewear-with-grocery-bag",
+    "title": "장바구니를 든 채 백팩을 다시 멜 때",
+    "date": "2026-12-21",
+    "summary": "장바구니를 한 손에 들고 백팩을 다시 멜 때, 받침 위에서 가방을 돌려 빈손 쪽 어깨끈부터 꺼내 봅니다.",
+    "description": "장바구니를 한 손에 들고 백팩을 다시 멜 때, 받침 위에서 가방을 돌려 빈손 쪽 어깨끈부터 꺼내 봅니다.",
+    "tags": [
+      "백팩 사용",
+      "어깨끈",
+      "장바구니"
+    ],
+    "image": "../assets/story/backpack-rewear-with-grocery-bag.webp",
+    "imageAlt": "AI 연출 사진. 벤치에 놓인 민트색 No.0403 백팩의 손잡이를 짚고 다른 손에 장바구니를 든 모습",
+    "images": [
+      "../assets/story/backpack-rewear-with-grocery-bag.webp",
+      "../assets/story/backpack-rewear-with-grocery-bag-detail.webp",
+      "../assets/story/backpack-rewear-with-grocery-bag-reference.webp"
+    ],
+    "url": "backpack-rewear-with-grocery-bag.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "계산대 옆에 가방을 둔 순간부터 두 끈을 멜 때까지 따라가는 사용 장면",
+    "coreQuestion": "한 손에 장바구니를 든 상태에서 백팩 손잡이에서 첫 어깨끈으로 손을 어떻게 옮기고, 언제 장바구니를 내려놓을까?"
+  },
+  {
+    "id": "backpack-front-pocket-coin-corner",
+    "title": "백팩 앞주머니 모서리에 동전이 들어갔을 때",
+    "date": "2026-12-21",
+    "summary": "동전이 앞주머니 바닥 모서리에 눕고 손가락이 막힐 때, 포켓 바깥을 받치며 가방을 기울이는 방법을 살펴봅니다.",
+    "description": "동전이 앞주머니 바닥 모서리에 눕고 손가락이 막힐 때, 포켓 바깥을 받치며 가방을 기울이는 방법을 살펴봅니다.",
+    "tags": [
+      "백팩 사용",
+      "앞주머니",
+      "지퍼"
+    ],
+    "image": "../assets/story/backpack-front-pocket-coin-corner.webp",
+    "imageAlt": "AI 연출 사진. 나무 상판 위에 세운 베이지 No.1223 백팩과 옆에 놓인 동전",
+    "images": [
+      "../assets/story/backpack-front-pocket-coin-corner.webp",
+      "../assets/story/backpack-front-pocket-coin-corner-detail.webp",
+      "../assets/story/backpack-front-pocket-coin-corner-reference.webp"
+    ],
+    "url": "backpack-front-pocket-coin-corner.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "동전이 멈춘 위치에 따라 포켓을 받칠 곳과 꺼내는 자세가 달라지는 상황별 안내",
+    "coreQuestion": "백팩 앞주머니의 모서리에 눕거나 눌린 동전을 어떻게 입구 쪽으로 보내 집을까?"
+  },
+  {
+    "id": "backpack-exterior-height-back-panel-fit",
+    "title": "높이가 같은 백팩도 등에 닿는 길이가 다를까",
+    "date": "2026-12-21",
+    "summary": "가방 바깥 높이가 같을 때도 어깨끈이 등판에 붙는 곳과 착용 중 밑단의 위치를 따로 확인합니다.",
+    "description": "가방 바깥 높이가 같을 때도 어깨끈이 등판에 붙는 곳과 착용 중 밑단의 위치를 따로 확인합니다.",
+    "tags": [
+      "백팩 선택",
+      "등판",
+      "치수"
+    ],
+    "image": "../assets/story/backpack-exterior-height-back-panel-fit.webp",
+    "imageAlt": "AI 연출 사진. 회색 카디건 차림으로 No.9001 네이비 백팩을 양쪽 어깨에 멘 모습",
+    "images": [
+      "../assets/story/backpack-exterior-height-back-panel-fit.webp",
+      "../assets/story/backpack-exterior-height-back-panel-fit-detail.webp",
+      "../assets/story/backpack-exterior-height-back-panel-fit-reference.webp"
+    ],
+    "url": "backpack-exterior-height-back-panel-fit.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "외부 높이, 내 가방 확인, 제품 사진에서 볼 곳을 묻고 답하는 선택 문답",
+    "coreQuestion": "같은 외부 높이의 백팩을 비교할 때, 어깨끈이 등판에서 시작되는 지점과 밑단이 몸에 오는 위치를 어떻게 살필까?"
+  },
+  {
     "id": "backpack-strap-office-chair-casters",
     "title": "의자를 밀기 전에 백팩 끈이 놓인 자리",
     "date": "2026-12-20",

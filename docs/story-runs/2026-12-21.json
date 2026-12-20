@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-21",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-21T07:59:47.597+09:00",
+    "scheduledAt": "2026-12-21T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-21T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "e55aca916dc081ee8ca94d9f74b7842c2bb21b1f",
+  "publicationBaselineEvidence": "backups/story-2026-12-21/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-21.deployment.json",
+  "posts": [
+    {
+      "model": "No.0403",
+      "color": "민트",
+      "id": "backpack-rewear-with-grocery-bag",
+      "title": "장바구니를 든 채 백팩을 다시 멜 때",
+      "summary": "장바구니를 한 손에 들고 백팩을 다시 멜 때, 받침 위에서 가방을 돌려 빈손 쪽 어깨끈부터 꺼내 봅니다.",
+      "coreQuestion": "한 손에 장바구니를 든 상태에서 백팩 손잡이에서 첫 어깨끈으로 손을 어떻게 옮기고, 언제 장바구니를 내려놓을까?",
+      "editorialForm": "계산대 옆에 가방을 둔 순간부터 두 끈을 멜 때까지 따라가는 사용 장면",
+      "related": "tea-meeting-brewing-timer",
+      "tags": [
+        "백팩 사용",
+        "어깨끈",
+        "장바구니"
+      ],
+      "productId": "coupang-ae9fd0c86784de82",
+      "url": "https://himawari.co.kr/story/backpack-rewear-with-grocery-bag.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "image": "assets/story/backpack-rewear-with-grocery-bag.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-21/catalog-0403.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-rewear-with-grocery-bag.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-0403.jpg",
+          "role": "백팩과 장바구니를 각각 든 장면",
+          "alt": "AI 연출 사진. 벤치에 놓인 민트색 No.0403 백팩의 손잡이를 짚고 다른 손에 장바구니를 든 모습",
+          "caption": "AI 연출. 백팩을 벤치에 받치고 윗손잡이에 손을 댔습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-0403-hero.png",
+          "prompt": "Photoreal horizontal 3:2 Korean editorial lifestyle photograph in a well-lit indoor entrance by a low oak bench. Stylish fictional Korean woman adult in oatmeal sweater and dark straight trousers, three-quarter side torso, balanced standing, her left hand holding one natural kraft grocery bag at thigh, right hand on the short black top grab handles of the mint backpack which is supported on the bench (both bags distinct). Backpack front and side fully visible with exact product details. Ordinary natural pose, gentle window light, bag fills 45% width. Match this exact product in the supplied true catalogue reference: Himawari No.0403 mint 28 × 40 × 17 cm, pale almost pastel mint rectangular fabric shape, flat black base stripe, short double BLACK handles (not mint), two black padded shoulder straps; exact flat, separate clipped front pouch matching the actual source, pale mint with black edge and a single central dark snap, with small black square logo low on the pouch and second original black patch on main bag lower right partly hidden by pouch. The pouch is attached only by the discreet central black clip in the source. Preserve the mint side pocket and black main zipper. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 대조해 민트 몸체, 검은 윗손잡이와 밑단, 앞에 달린 민트 파우치의 검은 테두리·스냅·클립, 두 검은 라벨과 검은 어깨끈을 확인했다. 28 × 40 × 17cm 외형과 사람 대비 크기가 맞는다.",
+          "generatedSha256": "3a475e9091cb3453c3929c4da2104d00a405745591367ea47f55d72d2dabc5f5"
+        },
+        {
+          "image": "assets/story/backpack-rewear-with-grocery-bag-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-0403.jpg",
+          "role": "받침 위에서 어깨끈 찾기",
+          "alt": "AI 연출 사진. 나무 벤치에 놓인 민트 백팩의 넓은 검은 어깨끈을 손으로 짚는 모습",
+          "caption": "AI 연출. 짧은 윗손잡이와 등판으로 이어지는 넓은 어깨끈을 함께 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-0403-detail.png",
+          "prompt": "Photoreal horizontal 3:2 detail shot looking slightly down from the side of an oak bench. Same backpack rests fully supported on bench, front facing camera three-quarters so both black handles, front clipped pouch, one black shoulder strap resting above the bench, and mint side pocket are legible. One natural adult right hand is lightly resting near the open loop of one shoulder strap closest to body. No lifting or reaching into pouch, no other person, no groceries in this crop. Close editorial detail, entire pouch still visible. Match this exact product in the supplied true catalogue reference: Himawari No.0403 mint 28 × 40 × 17 cm, pale almost pastel mint rectangular fabric shape, flat black base stripe, short double BLACK handles (not mint), two black padded shoulder straps; exact flat, separate clipped front pouch matching the actual source, pale mint with black edge and a single central dark snap, with small black square logo low on the pouch and second original black patch on main bag lower right partly hidden by pouch. The pouch is attached only by the discreet central black clip in the source. Preserve the mint side pocket and black main zipper. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 대조해 검은 윗손잡이 두 개, 어깨끈, 가방 밑단의 검은 띠와 민트 옆주머니를 확인했다. 작은 앞가방은 검은 클립으로 연결돼 있으며 앞가방과 본체의 라벨 위치가 원본과 같다.",
+          "generatedSha256": "12b3700a1a227202385de82913103e450fc92baeafbb0f0bb9032a25979b4edb"
+        },
+        {
+          "image": "assets/story/backpack-rewear-with-grocery-bag-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-21/catalog-0403.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. 민트 No.0403의 검은 윗손잡이와 어깨끈, 앞에 연결된 작은 가방",
+          "caption": "No.0403 민트 실제 제품 사진입니다. 윗손잡이 뒤쪽으로 검은 어깨끈이 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2681
+    },
+    {
+      "model": "No.1223",
+      "color": "베이지",
+      "id": "backpack-front-pocket-coin-corner",
+      "title": "백팩 앞주머니 모서리에 동전이 들어갔을 때",
+      "summary": "동전이 앞주머니 바닥 모서리에 눕고 손가락이 막힐 때, 포켓 바깥을 받치며 가방을 기울이는 방법을 살펴봅니다.",
+      "coreQuestion": "백팩 앞주머니의 모서리에 눕거나 눌린 동전을 어떻게 입구 쪽으로 보내 집을까?",
+      "editorialForm": "동전이 멈춘 위치에 따라 포켓을 받칠 곳과 꺼내는 자세가 달라지는 상황별 안내",
+      "related": "backpack-front-pocket-lining-lifts",
+      "tags": [
+        "백팩 사용",
+        "앞주머니",
+        "지퍼"
+      ],
+      "productId": "no-1223-fc798f71",
+      "url": "https://himawari.co.kr/story/backpack-front-pocket-coin-corner.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-front-pocket-coin-corner.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-21/catalog-1223.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-pocket-coin-corner.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-1223.jpg",
+          "role": "앞주머니의 두 입구가 한눈에 보이는 장면",
+          "alt": "AI 연출 사진. 나무 상판 위에 세운 베이지 No.1223 백팩과 옆에 놓인 동전",
+          "caption": "AI 연출. 앞판의 짧은 가로 지퍼와 둥글게 내려오는 바깥 지퍼가 따로 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-1223-hero.png",
+          "prompt": "Photoreal horizontal 3:2 natural editorial still life on a light wooden table. The backpack stands facing straight toward camera in soft daylight. All zippers closed and fully visible. Place a single plain small dull silver coin on table to the left of the backpack, with no readable markings. Camera at half bag height. Neutral warm simple backdrop, sharp bag shape, actual label. Match this exact product in the supplied true catalogue reference: Himawari No.1223 beige 29 × 40 × 14 cm, exact tall sand-beige backpack with soft slightly creased fabric, narrow black top loop, black main side zipper; front has raised rectangular compartment with a rounded upper edge outlined by black inverted U zipper to its base, and a SEPARATE short black horizontal zip near upper edge with pull at left, and original small flat black rectangular Himawari mark beneath it. Keep relative positions, both distinct front zippers and genuine silhouette. A beige flat side pocket is visible at right. Thin black shoulder straps may be partially hidden behind. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 대조해 베이지 직사각 몸체, 검은 윗손잡이, 앞쪽 큰 지퍼와 그 안의 가로 지퍼, 왼쪽 손잡이와 중앙의 검은 사각 로고, 오른쪽 주머니 위치를 확인했다. 검증된 29 × 40 × 14cm 몸체 비율을 유지했다.",
+          "generatedSha256": "57490e7b1207388a349131a2bb933f9f0210028e082362a6552c5aef8f8cbaf6"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-coin-corner-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-1223.jpg",
+          "role": "앞주머니 바깥쪽 받치기",
+          "alt": "AI 연출 사진. 백팩이 놓인 탁자에서 손가락을 베이지색 앞주머니 아래에 댄 모습",
+          "caption": "AI 연출. 포켓을 벌리기 전에 바깥 천을 손으로 짚어 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-1223-detail.png",
+          "prompt": "Photoreal horizontal 3:2 documentary product detail, looking down slightly from front-left at same backpack laid with rear against light wood, front panel facing up, body fully supported. Both distinct front zippers visible, they may remain CLOSED, absolutely no interior visible. One realistic adult hand rests flat near lower left corner of raised front pocket, fingers feeling the outside flat fabric, clear view of black label, rounded surrounding zipper and short horizontal zipper. Small silver coin rests on table beside bag in lower corner. No diagram, no cuts, no annotations. Match this exact product in the supplied true catalogue reference: Himawari No.1223 beige 29 × 40 × 14 cm, exact tall sand-beige backpack with soft slightly creased fabric, narrow black top loop, black main side zipper; front has raised rectangular compartment with a rounded upper edge outlined by black inverted U zipper to its base, and a SEPARATE short black horizontal zip near upper edge with pull at left, and original small flat black rectangular Himawari mark beneath it. Keep relative positions, both distinct front zippers and genuine silhouette. A beige flat side pocket is visible at right. Thin black shoulder straps may be partially hidden behind. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "비스듬한 구도에서도 베이지색 몸판, 작은 검은 상단 손잡이, 두 앞지퍼의 다른 경로, 어두운 라벨, 오른쪽 옆주머니를 원본과 비교했다. 안감과 실측 수납은 노출하지 않았다.",
+          "generatedSha256": "0dbe475a81e710a60cefdea35c0a54315c10dc8cc173fcceb85be262e078ecdf"
+        },
+        {
+          "image": "assets/story/backpack-front-pocket-coin-corner-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-21/catalog-1223.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1223 베이지 앞판의 가로 지퍼와 굽은 검은 지퍼",
+          "caption": "No.1223 베이지의 실제 앞면입니다. 앞판에서 두 지퍼가 지나는 길을 확인할 수 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/fc798f71-e9f1-4a5f-abf8-ff9c0f38ecc6/main-SHYdM3e9eGxhpb2yxLHvx9WMIzrvRl.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2719
+    },
+    {
+      "model": "No.9001",
+      "color": "네이비",
+      "id": "backpack-exterior-height-back-panel-fit",
+      "title": "높이가 같은 백팩도 등에 닿는 길이가 다를까",
+      "summary": "가방 바깥 높이가 같을 때도 어깨끈이 등판에 붙는 곳과 착용 중 밑단의 위치를 따로 확인합니다.",
+      "coreQuestion": "같은 외부 높이의 백팩을 비교할 때, 어깨끈이 등판에서 시작되는 지점과 밑단이 몸에 오는 위치를 어떻게 살필까?",
+      "editorialForm": "외부 높이, 내 가방 확인, 제품 사진에서 볼 곳을 묻고 답하는 선택 문답",
+      "related": "backpack-height-top-handle-inclusion",
+      "tags": [
+        "백팩 선택",
+        "등판",
+        "치수"
+      ],
+      "productId": "no-9001-d60dec59",
+      "url": "https://himawari.co.kr/story/backpack-exterior-height-back-panel-fit.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-exterior-height-back-panel-fit.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-21/catalog-9001.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-exterior-height-back-panel-fit.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-9001.jpg",
+          "role": "옆에서 살펴본 어깨끈과 밑단",
+          "alt": "AI 연출 사진. 회색 카디건 차림으로 No.9001 네이비 백팩을 양쪽 어깨에 멘 모습",
+          "caption": "AI 연출. 어깨 뒤로 올라오는 끈과 허리 쪽 가방 밑단을 옆에서 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-9001-hero.png",
+          "prompt": "Photoreal horizontal 3:2 studio daylight seated-neutral demonstration, set in a bright minimal shop fitting area. Stylish fictional Korean adult woman in a simple grey fitted wool cardigan and dark trousers, shown from shoulder top to hips in a rear-side three-quarter view, standing naturally with both navy straps on and the exact compact backpack in a natural position on back. Camera mostly on her right side with enough rear angle to see actual dark navy front pocket and black label. No tape, no ruler, no lines. Bag and shoulder and waist all legible. Match this exact product in the supplied true catalogue reference: Himawari No.9001 navy 28 × 40 × 17 cm. Match actual dark navy firm squarish backpack with rounded top corners, two upright small navy handles anchored by paired silver rivets, one original centered black square label on upper front, front lower large patch pocket with thin ivory horizontal zip piping beneath dark flap and small cognac pull, dark navy side slip pocket, small cognac tab on right zipper and dark padded navy shoulder straps. Reference shows right side enough to match visible dimensions, shoulder straps and side seam. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 네이비 몸판, 짧은 손잡이와 금속 리벳, 검은 사각 라벨, 아이보리 지퍼선, 갈색 지퍼 손잡이, 옆주머니와 넓은 어깨끈을 대조했다. 28 × 40 × 17cm 외형을 참조한 착용 연출이다.",
+          "generatedSha256": "0667d45af934efcbcea793ecfffa756c8e98c81eb7a4947e4cde552607cf800a"
+        },
+        {
+          "image": "assets/story/backpack-exterior-height-back-panel-fit-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-21/catalog-9001.jpg",
+          "role": "백팩 옆선과 끈의 위치",
+          "alt": "AI 연출 사진. No.9001 네이비 백팩을 탁자에 세우고 옆쪽 어깨끈을 보인 모습",
+          "caption": "AI 연출. 등판 쪽으로 굽은 어깨끈과 가방 밑부분이 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-21/generated-9001-detail.png",
+          "prompt": "Photoreal horizontal 3:2 close still life of exact upright navy backpack on a table against matte offwhite wall, seen from its right side at a moderately front three-quarter perspective. Back-panel outer edge remains visible, navy shoulder straps arc softly away from the back panel, thin ivory line and cognac zipper ends are visible, black label stays identical. Camera aligned midway up bag so side depth is readable. A plain unfolded, unmarked strip of ivory paper stands by the rear edge outside bag, no measurement markings and no attachment. Clean contrast, use source image unchanged for structure. Match this exact product in the supplied true catalogue reference: Himawari No.9001 navy 28 × 40 × 17 cm. Match actual dark navy firm squarish backpack with rounded top corners, two upright small navy handles anchored by paired silver rivets, one original centered black square label on upper front, front lower large patch pocket with thin ivory horizontal zip piping beneath dark flap and small cognac pull, dark navy side slip pocket, small cognac tab on right zipper and dark padded navy shoulder straps. Reference shows right side enough to match visible dimensions, shoulder straps and side seam. Preserve every visible source pocket, logo position, color, closure, trim, handle and believable human-relative scale. No additional branding, straps, pockets, seam lines or text. This is a faithful staged editorial photograph, realistic lighting and geometry.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진의 사각 네이비 몸체, 두 손잡이와 리벳, 작은 라벨, 밝은 가로 지퍼선, 갈색 손잡이, 옆주머니와 어깨끈을 확인했다. 종이에는 눈금이 없으며 길이 근거로 쓰지 않았다.",
+          "generatedSha256": "f34954e620f04e4eab508314086eb7dfef3d0b4d656685a4c8d0d1d809845828"
+        },
+        {
+          "image": "assets/story/backpack-exterior-height-back-panel-fit-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-21/catalog-9001.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9001 네이비의 윗손잡이와 넓은 어깨끈, 앞주머니 지퍼선",
+          "caption": "No.9001 네이비의 실제 제품 사진입니다. 짧은 윗손잡이와 그 뒤로 올라온 어깨끈을 볼 수 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2684
+    }
+  ]
+}
