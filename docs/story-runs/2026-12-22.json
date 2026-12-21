@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-22T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-22T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "720bbd1afe384ce3bdd88c8ee99eb62d01b7f065",
@@ -84,8 +84,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4e742056-98a1-4bb6-a43c-7220963eef84/main-xBR9EEBlKpEohLd9gHDRXGBBlIMZPQ.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2572
+      "publicationStatus": "verified",
+      "bodyChars": 2572,
+      "publication": {
+        "publishedAt": "2026-12-21T23:14:23.066Z",
+        "modifiedAt": "2026-12-21T23:14:23.066Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "articleSha256": "0b9561659d5d01fef7ae4ce32abc1377eb5ae6bb365578289e5653522bf4a10d"
+      }
     },
     {
       "model": "No.1089",
@@ -158,8 +167,17 @@
           "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e0a821c04b799123/main-xriD4xvDiAOzf44NOyt6xuO6QqoaD6.jpg"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2563
+      "publicationStatus": "verified",
+      "bodyChars": 2563,
+      "publication": {
+        "publishedAt": "2026-12-21T23:14:23.066Z",
+        "modifiedAt": "2026-12-21T23:14:23.066Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "articleSha256": "d1cc67cd66131b2c48e1c07a09d51dd1fa17950226db2a6440bc4aa93f3bb066"
+      }
     },
     {
       "model": "No.0422",
@@ -233,8 +251,17 @@
           "sourceCrop": "판매 페이지 색상표의 피치 정면 제품 단독 영역"
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2577
+      "publicationStatus": "verified",
+      "bodyChars": 2577,
+      "publication": {
+        "publishedAt": "2026-12-21T23:14:23.066Z",
+        "modifiedAt": "2026-12-21T23:14:23.066Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-22/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-22/first-deployment-history.json",
+        "articleSha256": "9a8ef4ef6a6904b9b27eab656e37f2d16064259577f7026a08f5b150496c036d"
+      }
     }
   ]
 }
