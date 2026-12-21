@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-21-everyday-0514",
+    "date": "2026-12-21",
+    "category": "everyday",
+    "title": "붉은 타일 위에서",
+    "model": "0514",
+    "color": "화이트",
+    "productId": "no-0514-df5a0abb",
+    "scene": "흰 백팩의 짧은 손잡이를 들었어요. 앞쪽으로 검은 조임끈이 내려와요.",
+    "alt": "AI 착용 연출. 붉은 타일 바닥 위에서 흰색 No.0514 백팩을 윗손잡이로 든 모습을 내려다본 사진.",
+    "image": "/assets/lookbook/2026-12-21-everyday-0514.webp",
+    "thumbnail": "/assets/lookbook/2026-12-21-everyday-0514-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-21-city-200",
+    "date": "2026-12-21",
+    "category": "city",
+    "title": "역 대합실에서",
+    "model": "200",
+    "color": "블랙",
+    "productId": "coupang-b8f7115d45d4c5f4",
+    "scene": "검은 백팩을 앞으로 메고 손에 든 카드를 살펴봐요.",
+    "alt": "AI 착용 연출. 회색 재킷 차림으로 검은 No.200 백팩을 앞으로 메고 카드를 보는 전신 사진.",
+    "image": "/assets/lookbook/2026-12-21-city-200.webp",
+    "thumbnail": "/assets/lookbook/2026-12-21-city-200-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-20-travel-1111",
     "date": "2026-12-20",
     "category": "travel",

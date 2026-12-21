@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-21",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-21T09:00:48.714+09:00",
+    "scheduledAt": "2026-12-21T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-21/deployment.json",
+  "baselineCommit": "8fc2e228adfd5aa0c24b7c6c2ddf91e8b6d961db",
+  "baselineEvidence": "backups/lookbook-2026-12-21/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-21/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-21/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-21-everyday-0514",
+      "date": "2026-12-21",
+      "category": "everyday",
+      "title": "붉은 타일 위에서",
+      "model": "0514",
+      "color": "화이트",
+      "productId": "no-0514-df5a0abb",
+      "scene": "흰 백팩의 짧은 손잡이를 들었어요. 앞쪽으로 검은 조임끈이 내려와요.",
+      "alt": "AI 착용 연출. 붉은 타일 바닥 위에서 흰색 No.0514 백팩을 윗손잡이로 든 모습을 내려다본 사진.",
+      "image": "/assets/lookbook/2026-12-21-everyday-0514.webp",
+      "thumbnail": "/assets/lookbook/2026-12-21-everyday-0514-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "overhead-hand-carry-detail",
+        "angle": "steep-high-oblique",
+        "framing": "close-bag-forearm-and-shoe",
+        "activity": "holding the bag by the short top handle",
+        "setting": "red-and-cream terrazzo at a timber storefront entrance"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-21/ref-0514.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/df5a0abb-c3df-413c-8734-a4a83dd5519d/main-EUIV2UeFMSphyCugktZssCIwt1iRdu.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-0514-df5a0abb",
+      "dimensionsCm": [
+        27,
+        36,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 18페이지의 0514S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-21/generated-0514.png",
+      "prompt": "Create one single 2:3 photoreal Korean street style LookBook photo. Direct overhead downward editorial framing with the compact backpack occupying roughly 48 percent frame width, camera about one metre above and a little forward, lens aiming down at a 65 degree angle so the real backpack front remains unobscured. A fictional stylish adult woman's hand from a deep forest-green wool coat sleeve lightly grips the actual short WHITE TOP HANDLE of the compact white Himawari No.0514 Mini backpack. She is standing on a curved patterned red and cream terrazzo tiled floor in the entrance to a neighborhood shoe repair shop. Crop at forearm, one trouser leg and a single black loafer near frame edge, no face, no other person. Bag front tilts naturally toward camera while gripped by its true top handle, main body wholly visible with closed drawstring, clean daylight. Specifically match the real attached product, published outside dimensions 27 × 36 × 14 cm. Bright offwhite slightly shiny rippled textile on round-shouldered short cinched bag, authentic twin long thin black drawstrings loop down the center from black toggle, front panel with slim black vertical hanging zipper pull at the left of the large front pocket, original tiny BLACK TRIANGULAR Himawari label with white details on LOWER RIGHT of front pocket, genuine pale straps from the sides and black side cord details. Match the exact reference logo, pocket construction, top edge, seams, colors, shape, and actual scale. Do not invent a strap, exterior pocket, printed word or extra fastening. No text graphics, warm floor, neutral light on bag.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 나란히 비교했다. 반짝임이 있는 흰 몸체의 둥근 윗부분, 짧은 흰 손잡이, 가운데 검은 조임끈과 조절 부품, 앞포켓 왼쪽의 검은 지퍼 손잡이와 오른쪽 아래 삼각 로고를 확인했다. 양옆으로 뻗은 흰 어깨끈과 검은 옆 조임 부품이 원본과 같다. 27 × 36 × 14cm의 바깥 치수와 손·신발 대비 몸체 크기를 확인했다.",
+      "generatedSha256": "90822bbc48a303e5315bff30921413f8111c633489207972946731d661f65ee5"
+    },
+    {
+      "id": "2026-12-21-city-200",
+      "date": "2026-12-21",
+      "category": "city",
+      "title": "역 대합실에서",
+      "model": "200",
+      "color": "블랙",
+      "productId": "coupang-b8f7115d45d4c5f4",
+      "scene": "검은 백팩을 앞으로 메고 손에 든 카드를 살펴봐요.",
+      "alt": "AI 착용 연출. 회색 재킷 차림으로 검은 No.200 백팩을 앞으로 메고 카드를 보는 전신 사진.",
+      "image": "/assets/lookbook/2026-12-21-city-200.webp",
+      "thumbnail": "/assets/lookbook/2026-12-21-city-200-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "front-wear-environmental-portrait",
+        "angle": "low-front",
+        "framing": "full-body-with-station-interior",
+        "activity": "standing with both shoulder straps and reading a small card",
+        "setting": "quiet station foyer with pale blue-grey tile"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-21/ref-200.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-b8f7115d45d4c5f4/main-8oZzWrORYaCFTOsIJLwkMdYSmEMT0Y.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-b8f7115d45d4c5f4",
+      "dimensionsCm": [
+        28,
+        39,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 51페이지의 200 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-21/generated-200.png",
+      "prompt": "One single vertical 2:3 photoreal Korean fashion documentary LookBook. Low front three-quarter eye line from a camera around knee height several metres away, FULL BODY including footwear and hair, subject occupies about 75 percent frame height. Stylish fictional adult Korean man in early 40s with gently wavy dark hair, dark burgundy knit layered under short warm grey jacket, loose blue denim and dark shoes, standing naturally in a quiet station foyer with pale blue-grey ceramic tile, examining a small blank transit card held at chest height just OUTSIDE the backpack silhouette. He wears the attached exact black Himawari No.200 backpack against the FRONT of his torso with both real black shoulder straps looped over his two shoulders. The bag's black front panel faces camera and reaches from chest to comfortably above hips, realistic outside dimensions 28 × 39 × 15 cm. Hands do not cover bag. Match closely the source bag's rectangular low-gloss black soft body, rounded top, two black short top handles clipped at top, two sewn vertical short dark tabs leading toward handles, real small circular dark Himawari embossed logo above pocket centered between tabs, two dark zipper pulls at top, one rounded lower front flap with one vertical centered charcoal strap and understated dark quick clasp, black straps on both shoulders and the softly squared bottom. Preserve all original pocket/strap construction and exact scale and color. No added accessories, word marks or bags, no recognizable signage or logos, no captions. Crisp bright indoor winter light with dimmer clean architectural backdrop and no other people.\n\nImagegen 보정 프롬프트\nEdit image 1. Keep the exact person, clothing, hand holding the card, head, camera angle, full-body composition, floor, lighting, background and original placement on the chest. The visible black backpack in image 1 is about one third of the man's standing height in the frame, which looks too long for the real bag. Make ONLY the backpack body visibly smaller by about 23% in height and about 18% in width, keeping shoulder straps linked naturally and still worn on both shoulders in front. Keep its top around the upper chest and move its bottom up to around the waist line/top edge of jeans. It should read as a compact 28 × 39 × 15 cm backpack and take up around a quarter of the person’s standing height. Match the exact real product in image 2 for black material, vertical tabs and short grab handles, two zipper pulls, original small embossed circular black Himawari logo, exact rounded front flap, centered single black strap and clasp, padded shoulder straps and black square body. Do not introduce a new pocket, any front seams, text, logos, straps or alternate product. Maintain 2:3 vertical fashion photo, full body and footwear.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 첫 후보·보정본을 함께 비교했다. 보정본은 첫 사진보다 몸체가 작고 허리선 위에 놓여 28 × 39 × 15cm 제품의 사람 대비 비율에 더 가깝다. 검은 사각 몸체, 위쪽의 짧은 손잡이 두 개와 내려온 띠, 지퍼 손잡이 두 개, 작은 둥근 로고, 둥근 앞주머니 덮개와 가운데의 버클 하나를 원본과 대조했다. 두 검은 어깨끈이 각 어깨로 이어지며 다른 부착물은 없다.",
+      "generatedSha256": "95fcb02d3972324595ee7123b666e62941805189585d246924fdb7e7456ec6ff"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-21/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-21/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-21/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-21/accepted-images.json"
+}
