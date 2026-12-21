@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-22",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-22T08:01:48.943+09:00",
+    "scheduledAt": "2026-12-22T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-22T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "720bbd1afe384ce3bdd88c8ee99eb62d01b7f065",
+  "publicationBaselineEvidence": "backups/story-2026-12-22/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-22.deployment.json",
+  "posts": [
+    {
+      "model": "No.188L",
+      "color": "블랙",
+      "id": "backpack-front-flap-dust-clear",
+      "title": "백팩 앞 덮개 밑에 먼지가 남았을 때",
+      "summary": "앞주머니 덮개 밑에 쌓인 마른 먼지를 닦을 때, 입구를 닫아 둘 곳과 천을 움직이는 방향을 살펴봅니다.",
+      "coreQuestion": "백팩 앞 덮개의 접힌 가장자리에 남은 마른 먼지를 포켓 안으로 밀어 넣지 않고 어떻게 닦을까?",
+      "editorialForm": "덮개에 묻은 것을 구분하고 닫힌 상태와 열린 상태에서 천이 갈 곳을 정하는 관리 안내",
+      "tags": [
+        "백팩 관리",
+        "앞주머니",
+        "덮개"
+      ],
+      "related": "backpack-cleaning-brush-choice",
+      "productId": "coupang-4efcb6a5f2ae7b88",
+      "url": "https://himawari.co.kr/story/backpack-front-flap-dust-clear.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 57페이지의 188L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-flap-dust-clear.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-22/catalog-188L.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-flap-dust-clear.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-188L.jpg",
+          "role": "앞 덮개와 바깥의 천",
+          "alt": "AI 연출 사진. 탁자 위 검은 No.188L 백팩과 옆에 접어 놓은 밝은색 천",
+          "caption": "AI 연출. 앞주머니 덮개와 그 위로 내려온 검은 띠 두 줄이 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-188L-hero.png",
+          "prompt": "Wide horizontal 3:2 photoreal editorial still life. Place identical black backpack upright on an ash wood bench in a bright airy apartment, front in clear three-quarter view, entire bag visible. To its right a small neatly folded muted cream microfiber cloth lies flat on bench, separate from bag. Directional daylight reveals dark flap edges and their join with pockets, no coating shine, no visible dirt and no person. Use only the supplied catalogue photo as reference. Exact authentic Himawari No.188L black backpack, 28 × 39 × 15 cm. Soft squared nearly matte charcoal-black body, two short black top handles joined with keeper, twin black top zipper pulls, two small long black top tabs, one raised rectangular lower front pocket with DARK rounded upper corners and a big dark rectangular flap, small discreet original black rectangular Himawari patch centered on flap and exactly two vertically running black webbing straps with black buckles underneath front flap. Rectangular right slip side pocket, exact padded black shoulder straps, visible seams only as in reference. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본에서 확인한 검은 사각 몸체, 윗손잡이와 두 지퍼 손잡이, 덮개의 사각 라벨, 검은 버클 두 개, 옆주머니와 어깨끈을 대조했다. 28 × 39 × 15cm 외형 비율을 참고했다.",
+          "generatedSha256": "a92ecfdb26df19e45b1de1149025639c1f9fcc5b59b7dcc3ed558b35eb8d9c7c"
+        },
+        {
+          "image": "assets/story/backpack-front-flap-dust-clear-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-188L.jpg",
+          "role": "덮개 가장자리에 천을 대는 방향",
+          "alt": "AI 연출 사진. 검은 백팩의 앞주머니 덮개 옆에 밝은 천을 댄 손",
+          "caption": "AI 연출. 접은 천을 앞 덮개 아래로 넣기 전에 바깥쪽 가장자리에 대 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-188L-detail.png",
+          "prompt": "Horizontal 3:2 closer editorial photograph from slightly below front-pocket height of the exact bag supported on a table, both straps and closed buckles visible, camera angled slightly from its LEFT so the fold of the lower front flap is legible. One real-looking adult hand holds a PLAIN pale folded microfiber cloth just at OUTSIDE left edge of closed lower pocket flap, with hand away from logo and buckles. No unfastening, no flap interior, no particles or depicted cleaning result. Retain full outline in this tighter shot if possible. Use only the supplied catalogue photo as reference. Exact authentic Himawari No.188L black backpack, 28 × 39 × 15 cm. Soft squared nearly matte charcoal-black body, two short black top handles joined with keeper, twin black top zipper pulls, two small long black top tabs, one raised rectangular lower front pocket with DARK rounded upper corners and a big dark rectangular flap, small discreet original black rectangular Himawari patch centered on flap and exactly two vertically running black webbing straps with black buckles underneath front flap. Rectangular right slip side pocket, exact padded black shoulder straps, visible seams only as in reference. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 비교해 검정 원단, 라벨, 덮개 위 두 띠와 버클, 윗손잡이, 앞·옆주머니, 어깨끈을 확인했다. 청소 결과나 실제 먼지를 묘사하지 않았다.",
+          "generatedSha256": "b9fbdcacc8dd2311bd020b707e2fe5009b1abe4d3d1cbe210861b29b571ef279"
+        },
+        {
+          "image": "assets/story/backpack-front-flap-dust-clear-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-22/catalog-188L.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.188L 블랙의 앞 덮개와 두 검은 버클",
+          "caption": "No.188L 블랙의 실제 제품 사진입니다. 앞 덮개와 두 띠가 만나는 곳을 볼 수 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4e742056-98a1-4bb6-a43c-7220963eef84/main-xBR9EEBlKpEohLd9gHDRXGBBlIMZPQ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2572
+    },
+    {
+      "model": "No.1089",
+      "color": "베이지",
+      "id": "backpack-coat-rack-strap-clearance",
+      "title": "코트 사이에 백팩을 걸 때 끈이 놓이는 자리",
+      "summary": "공용 옷걸이에 백팩을 걸 때, 옆 코트를 빼는 방향과 가방의 어깨끈이 놓인 자리를 함께 봅니다.",
+      "coreQuestion": "옆 사람이 코트를 꺼낼 때 백팩 어깨끈이 함께 움직이지 않도록 걸이에서 어느 방향과 간격을 살필까?",
+      "editorialForm": "공용 걸이에 가방을 놓고 다른 사람이 옷을 꺼낸 뒤 다시 가져가는 장면을 따라가는 글",
+      "tags": [
+        "백팩 사용",
+        "어깨끈",
+        "옷걸이"
+      ],
+      "related": "backpack-wall-hook-storage",
+      "productId": "coupang-e0a821c04b799123",
+      "url": "https://himawari.co.kr/story/backpack-coat-rack-strap-clearance.html",
+      "dimensionsCm": {
+        "width": 29.5,
+        "height": 42,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-coat-rack-strap-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-22/catalog-1089.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-coat-rack-strap-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-1089.jpg",
+          "role": "코트 옆에 백팩을 둘 때",
+          "alt": "AI 연출 사진. 베이지색 No.1089 백팩을 코트 옆의 나무 걸이에 올리는 모습",
+          "caption": "AI 연출. 코트 옆에 빈 고리 하나를 두고 백팩을 받쳐 들었습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-1089-hero.png",
+          "prompt": "Photoreal horizontal 3:2 Korean lifestyle photograph, fictional stylish adult man in heather grey ribbed sweater hanging exact lightweight beige backpack by its true short top handles from a short rounded peg in a home mudroom simple horizontal matte wood wall rack. Adjacent empty peg visible on his right between bag and dark navy wool coat already hanging, showing gap. Side torso and natural hands only, side profile of person allowed. Front of bag angled about 15 degrees toward viewer with circular patch fully visible, shoulder straps mostly behind. Camera at chest height, product takes 40 percent of frame width. Warm daylight, no text. Use only the supplied catalogue photo as reference. Exact authentic Himawari No.1089 beige backpack, 29.5 × 42 × 12 cm. Match pale greige rectangle, rounded upper corners, both thin beige loop handles extending down onto front as two broad vertical beige tapes, authentic large WHITE CIRCULAR Himawari patch centered high on front, simple rectangular lower front pocket with a softly covered horizontal zipper and dark pull, a beige side slip pocket with thin black cinch detail at right; beige padded backpack straps. Match all original colors, trim and true size. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 직접 대조해 베이지 몸체, 짧은 손잡이와 앞판의 두 세로 띠, 흰 둥근 라벨, 앞주머니와 댕겨 묶는 옆끈을 확인했다. 사람과 비교한 가방의 비율은 바깥 치수 29.5 × 42 × 12cm를 참고했다.",
+          "generatedSha256": "3489c63832fd6d896731ddcc51e9a72011b86b544404d7f2498e2fb87c1412ee"
+        },
+        {
+          "image": "assets/story/backpack-coat-rack-strap-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-1089.jpg",
+          "role": "코트 쪽에서 본 가방 옆면",
+          "alt": "AI 연출 사진. 옷걸이에 걸린 베이지색 백팩의 옆면과 오른쪽 남색 코트",
+          "caption": "AI 연출. 가방 옆면에서 어깨끈과 코트 사이의 빈자리를 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-1089-detail.png",
+          "prompt": "Photoreal horizontal 3:2 closer documentary side-to-front view of exact same beige backpack hanging from its actual top handles on a round wood wall peg. Show real right side pocket, softly curving beige shoulder strap, short genuine handles, original white circular patch and portion of front pocket. A navy wool coat hangs with a clear hand-width GAP on a separate peg next to it, edge and sleeve visible at right. No person in this crop, no entangled straps, do not invent hardware. Show the side clearance between the hanging objects from a lower and closer side angle. Use only the supplied catalogue photo as reference. Exact authentic Himawari No.1089 beige backpack, 29.5 × 42 × 12 cm. Match pale greige rectangle, rounded upper corners, both thin beige loop handles extending down onto front as two broad vertical beige tapes, authentic large WHITE CIRCULAR Himawari patch centered high on front, simple rectangular lower front pocket with a softly covered horizontal zipper and dark pull, a beige side slip pocket with thin black cinch detail at right; beige padded backpack straps. Match all original colors, trim and true size. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진의 베이지 원단과 둥근 윗모서리, 손잡이, 둥근 흰 라벨, 옆주머니 조임끈, 앞주머니, 어깨끈 곡선을 확인했다. 사람 없는 옆쪽 근접 구도다.",
+          "generatedSha256": "bb0e26f02db88a03d924331f6cbb5e552d201c732a086dbb4224ec64bf9eed97"
+        },
+        {
+          "image": "assets/story/backpack-coat-rack-strap-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-22/catalog-1089.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1089 베이지의 손잡이, 둥근 라벨과 옆주머니",
+          "caption": "No.1089 베이지의 실제 제품 사진입니다. 앞판과 옆주머니가 함께 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e0a821c04b799123/main-xriD4xvDiAOzf44NOyt6xuO6QqoaD6.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2563
+    },
+    {
+      "model": "No.0422",
+      "color": "피치",
+      "id": "backpack-keyring-included-check",
+      "title": "백팩 사진에 달린 키링은 함께 오는 구성일까",
+      "summary": "사진 속 원형 파우치와 캐릭터 키링을 구분하고, 선택한 옵션에 각각 포함되는지 알아보는 방법을 살펴봅니다.",
+      "coreQuestion": "백팩 판매 사진에 달린 파우치와 키링이 선택한 옵션에 각각 들어 있는지 어디에서 확인할까?",
+      "editorialForm": "제품 사진에서 볼 수 있는 정보, 옵션 안내, 문의 문구를 대조하는 구매 비교",
+      "tags": [
+        "백팩 선택",
+        "키링",
+        "구성"
+      ],
+      "related": "backpack-front-character-opening",
+      "productId": "coupang-3d45a6ef8780c131",
+      "url": "https://himawari.co.kr/story/backpack-keyring-included-check.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 40,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 54페이지의 0422 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-keyring-included-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-22/catalog-0422-peach-front.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-keyring-included-check.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-0422-peach-front.jpg",
+          "role": "앞판의 파우치와 키링",
+          "alt": "AI 연출 사진. 밝은 탁자에 놓인 No.0422 피치 백팩과 앞에 달린 두 부품",
+          "caption": "AI 연출. 둥근 파우치와 캐릭터 키링이 달린 위치를 정면에서 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-0422-hero.png",
+          "prompt": "Photoreal horizontal 3:2 front-view product scene with the exact peach backpack upright on a low warm white table in a plain home. Display the full actual bag and all its real trim and both visible accessories attached in original positions, slightly elevated camera straight on, natural daylight and soft shadows. On table well away from bag, edge of a single white blank order checklist sheet without readable text. No extra accessories or straps. Use only the supplied catalogue photo as reference. Exact genuine Himawari No.0422 Peach backpack, 30 × 40 × 15 cm, identified from the actual catalog front photograph. Peach body with peach broad shoulder straps, small offwhite loop at top, paired main zipper pulls, two short off-white vertical woven front strips with light closed loops at their ends, matching PEACH round pouch with tiny gold Himawari label clipped left, matching PEACH scalloped little character charm with exactly two eyes clipped right, lower front plain peach rectangular pocket with horizontal zipper shield flap and white zipper pull at lower left; small original offwhite patch low on right. Preserve precise colors and positions, avoid mint tones. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 피치 정면 제품 사진에 보이는 몸체와 어깨끈 색, 흰 윗고리, 작은 라벨, 두 흰 띠, 왼쪽 원형 파우치와 오른쪽 캐릭터를 비교했다. 앞포켓과 주 지퍼의 위치를 보존했다.",
+          "generatedSha256": "e458b201190f1d2833a6689fc2aee421df5415a9d0e4a6b45b296361fd57022c"
+        },
+        {
+          "image": "assets/story/backpack-keyring-included-check-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-22/catalog-0422-peach-front.jpg",
+          "role": "장식 두 개가 이어지는 고리",
+          "alt": "AI 연출 사진. 피치 백팩 앞면의 둥근 파우치와 캐릭터 키링을 가까이 본 모습",
+          "caption": "AI 연출. 위쪽 흰 띠 두 줄에 파우치와 키링이 이어져 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-22/generated-0422-detail.png",
+          "prompt": "Photoreal horizontal 3:2 detailed neutral daylight crop of the upper front of exact peach backpack from slightly to viewer's left, the two real white vertical webbing strips and loops clearly showing where both real accessories are clipped. Show the actual round pouch on LEFT and scalloped character on RIGHT, still attached. Keep main zipper line, offwhite zipper pulls and enough of peach pocket and white logo patch along bottom of framing for exact source match. No hands, no package contents, no second bag, no labels beyond product's own logo. Use only the supplied catalogue photo as reference. Exact genuine Himawari No.0422 Peach backpack, 30 × 40 × 15 cm, identified from the actual catalog front photograph. Peach body with peach broad shoulder straps, small offwhite loop at top, paired main zipper pulls, two short off-white vertical woven front strips with light closed loops at their ends, matching PEACH round pouch with tiny gold Himawari label clipped left, matching PEACH scalloped little character charm with exactly two eyes clipped right, lower front plain peach rectangular pocket with horizontal zipper shield flap and white zipper pull at lower left; small original offwhite patch low on right. Preserve precise colors and positions, avoid mint tones. No invented features, construction, pocket, logo or text. Preserve accurate product shape, exterior details and human-relative proportions.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본에 있는 피치 색, 파우치의 작은 로고와 옆 지퍼, 캐릭터 눈과 테두리, 고리 두 개, 앞주머니와 흰색 라벨을 직접 확인했다. 크기나 구매 구성을 이 사진에서 증명하지 않는다.",
+          "generatedSha256": "ca4efb2ff628167aca51b6f4809bc66a311c31ac726e20eda441f194ad906891"
+        },
+        {
+          "image": "assets/story/backpack-keyring-included-check-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-22/catalog-0422-peach-front.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.0422 피치의 앞쪽 둥근 파우치와 캐릭터 키링",
+          "caption": "판매 상세의 실제 No.0422 피치 제품 사진입니다. 앞판 양쪽에 달린 부품을 구분해 볼 수 있습니다.",
+          "width": 278,
+          "height": 382,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/dae9e2d8-bfd5-4ca2-9080-31a2a9f17c2d/gallery-1-q6l7hfe4gd9UckTkQPFzaIdxOKptwg.webp",
+          "sourceCrop": "판매 페이지 색상표의 피치 정면 제품 단독 영역"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2577
+    }
+  ]
+}
