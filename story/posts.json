@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-side-bottle-zipper-hand-clearance",
+    "title": "옆주머니에 물병을 넣으니 백팩 지퍼에 손이 닿기 어렵다면",
+    "date": "2026-12-23",
+    "summary": "백팩 옆주머니에 물병을 꽂으면 뚜껑이 지퍼 손잡이 가까이 올라올 수 있습니다. 병을 뺐을 때와 넣었을 때를 비교해 손이 걸리는 곳을 찾습니다.",
+    "description": "백팩 옆주머니에 물병을 꽂으면 뚜껑이 지퍼 손잡이 가까이 올라올 수 있습니다. 병을 뺐을 때와 넣었을 때를 비교해 손이 걸리는 곳을 찾습니다.",
+    "tags": [
+      "백팩 지퍼",
+      "옆주머니",
+      "물병"
+    ],
+    "image": "../assets/story/backpack-side-bottle-zipper-hand-clearance.webp",
+    "imageAlt": "AI 연출 사진. 탁자 위 핑크그레이 백팩 옆으로 회색 물병을 세운 모습",
+    "images": [
+      "../assets/story/backpack-side-bottle-zipper-hand-clearance.webp",
+      "../assets/story/backpack-side-bottle-zipper-hand-clearance-detail.webp",
+      "../assets/story/backpack-side-bottle-zipper-hand-clearance-reference.webp"
+    ],
+    "url": "backpack-side-bottle-zipper-hand-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "물병을 넣기 전후 동작 비교",
+    "coreQuestion": "옆주머니에 넣은 물병 때문에 백팩의 큰 칸 지퍼를 잡기 어려울 때 손이 지나갈 자리를 어떻게 확인할까요?"
+  },
+  {
+    "id": "backpack-front-wear-counter-clearance",
+    "title": "계산대 앞에서 앞으로 멘 백팩이 모서리에 닿을 때",
+    "date": "2026-12-23",
+    "summary": "백팩을 앞으로 멘 채 카드를 건넬 때 앞주머니와 계산대 모서리가 가까워집니다. 줄에서 나와 결제를 마칠 때까지 가방이 닿을 수 있는 곳을 살핍니다.",
+    "description": "백팩을 앞으로 멘 채 카드를 건넬 때 앞주머니와 계산대 모서리가 가까워집니다. 줄에서 나와 결제를 마칠 때까지 가방이 닿을 수 있는 곳을 살핍니다.",
+    "tags": [
+      "백팩 착용",
+      "앞주머니",
+      "어깨끈"
+    ],
+    "image": "../assets/story/backpack-front-wear-counter-clearance.webp",
+    "imageAlt": "AI 착용 연출 사진. 검은 백팩을 앞으로 멘 채 계산대에 카드를 건네는 사람",
+    "images": [
+      "../assets/story/backpack-front-wear-counter-clearance.webp",
+      "../assets/story/backpack-front-wear-counter-clearance-detail.webp",
+      "../assets/story/backpack-front-wear-counter-clearance-reference.webp"
+    ],
+    "url": "backpack-front-wear-counter-clearance.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "줄에서 결제가 끝날 때까지 동작 순서",
+    "coreQuestion": "계산대에서 백팩을 앞으로 멘 채 물건을 받거나 카드를 내밀려면 어디에 서야 가방이 상판 모서리에 닿지 않을까요?"
+  },
+  {
+    "id": "backpack-front-flap-two-buckles-closure-check",
+    "title": "백팩 앞 버클 하나만 잠겼을 때 덮개는 어떻게 보일까",
+    "date": "2026-12-23",
+    "summary": "앞 버클이 두 개 달린 백팩은 한 번 소리가 나도 한쪽만 잠겨 있을 수 있습니다. 덮개가 들린 모양과 양쪽 버클의 결합부를 확인합니다.",
+    "description": "앞 버클이 두 개 달린 백팩은 한 번 소리가 나도 한쪽만 잠겨 있을 수 있습니다. 덮개가 들린 모양과 양쪽 버클의 결합부를 확인합니다.",
+    "tags": [
+      "백팩 버클",
+      "앞주머니 덮개",
+      "여밈 확인"
+    ],
+    "image": "../assets/story/backpack-front-flap-two-buckles-closure-check.webp",
+    "imageAlt": "AI 연출 사진. 검은 백팩 앞의 흰 덮개와 그 아래 두 검은 버클을 정면에서 본 모습",
+    "images": [
+      "../assets/story/backpack-front-flap-two-buckles-closure-check.webp",
+      "../assets/story/backpack-front-flap-two-buckles-closure-check-detail.webp",
+      "../assets/story/backpack-front-flap-two-buckles-closure-check-reference.webp"
+    ],
+    "url": "backpack-front-flap-two-buckles-closure-check.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "앞주머니 여밈에 관한 문답",
+    "coreQuestion": "백팩 앞주머니 덮개의 버클이 하나만 잠겼는지 덮개, 버클 결합부, 안쪽 입구를 어떻게 확인할까요?"
+  },
+  {
     "id": "backpack-front-flap-dust-clear",
     "title": "백팩 앞 덮개 밑에 먼지가 남았을 때",
     "date": "2026-12-22",

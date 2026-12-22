@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-23",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-23T07:59:10.568+09:00",
+    "scheduledAt": "2026-12-23T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-23T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "d76aae68fd7bc2cd22bd4b6a986065a6f49b73ce",
+  "publicationBaselineEvidence": "backups/story-2026-12-23/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-23.deployment.json",
+  "posts": [
+    {
+      "model": "No.9001",
+      "color": "핑크그레이",
+      "id": "backpack-side-bottle-zipper-hand-clearance",
+      "title": "옆주머니에 물병을 넣으니 백팩 지퍼에 손이 닿기 어렵다면",
+      "summary": "백팩 옆주머니에 물병을 꽂으면 뚜껑이 지퍼 손잡이 가까이 올라올 수 있습니다. 병을 뺐을 때와 넣었을 때를 비교해 손이 걸리는 곳을 찾습니다.",
+      "coreQuestion": "옆주머니에 넣은 물병 때문에 백팩의 큰 칸 지퍼를 잡기 어려울 때 손이 지나갈 자리를 어떻게 확인할까요?",
+      "editorialForm": "물병을 넣기 전후 동작 비교",
+      "related": "backpack-bottle-pocket-guide",
+      "tags": [
+        "백팩 지퍼",
+        "옆주머니",
+        "물병"
+      ],
+      "productId": "no-9001-235b690a",
+      "url": "https://himawari.co.kr/story/backpack-side-bottle-zipper-hand-clearance.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-side-bottle-zipper-hand-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-23/catalog-9001.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-side-bottle-zipper-hand-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-9001.jpg",
+          "role": "지퍼와 옆주머니의 높이 비교",
+          "alt": "AI 연출 사진. 탁자 위 핑크그레이 백팩 옆으로 회색 물병을 세운 모습",
+          "caption": "AI 연출. 가방 오른쪽 위 지퍼와 그 아래 옆주머니의 위치가 함께 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-9001-hero.png",
+          "prompt": "Horizontal 3:2 photoreal editorial still life. Camera around bag height, about 30 degrees toward its right side and full product clear. Exact backpack stands on pale wooden table with closed zipper, and a slim ordinary grey water bottle stands separately on the table near, but not in, right side slip pocket. Quiet window light in simple kitchen. No hand or extras. The edge of zipper and side pocket fully visible. Reference the actual supplied product photograph exactly. Himawari No.9001 pink-grey, actual 28 × 40 × 17 cm. Warm lavender-grey upright rounded square upper front, muted dusty pink rectangular lower pocket and pale gold horizontal zipper line, long pull at viewer left, two short dusty pink grab handles with matched square tabs and four golden rivets, small centered cream square Himawari label with pink border, muted pink padded back straps, exact right side slip pocket, pink and grey side panels, pale gold zipper trim visible at upper right. Follow actual catalog. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진과 나란히 확인. 회색 윗판과 핑크 아랫판, 사각 라벨, 가로 앞지퍼, 짧은 손잡이와 등판 끈, 세로형 본체가 일치합니다.",
+          "generatedSha256": "1978b11c02971ab640f65e8af8b48acf7a5a760dbac56faa4d3d96dd1b82d442"
+        },
+        {
+          "image": "assets/story/backpack-side-bottle-zipper-hand-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-9001.jpg",
+          "role": "옆주머니에 물병을 넣고 지퍼에 손을 뻗는 장면",
+          "alt": "AI 연출 사진. 회색 물병을 백팩 옆주머니에 꽂은 채 지퍼 손잡이에 손을 뻗는 모습",
+          "caption": "AI 연출. 옆주머니 밖으로 나온 물병 뚜껑과 지퍼 손잡이 사이에 손이 들어가는 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-9001-detail.png",
+          "prompt": "Horizontal 3:2 daylight right-side close-up from about 25 degrees above bottle cap. Exact backpack supported upright on tabletop, front and right side visible. Position an unmarked narrow grey bottle partly inserted into the existing right side slip pocket with cap only just above pocket, no straps holding bottle, main zipper completely closed. One realistic adult hand reaches near upper right zipper pull without touching bottle. No new strap, seam, zipper or pocket. Decorative cream front label remains visible. Reference the actual supplied product photograph exactly. Himawari No.9001 pink-grey, actual 28 × 40 × 17 cm. Warm lavender-grey upright rounded square upper front, muted dusty pink rectangular lower pocket and pale gold horizontal zipper line, long pull at viewer left, two short dusty pink grab handles with matched square tabs and four golden rivets, small centered cream square Himawari label with pink border, muted pink padded back straps, exact right side slip pocket, pink and grey side panels, pale gold zipper trim visible at upper right. Follow actual catalog. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진과 비교해 모서리 지퍼, 측면 주머니와 앞 가로 지퍼, 톤과 사각 라벨, 손잡이 두 줄과 어깨끈의 위치를 확인했습니다. 연출한 병의 실제 수납 여부를 제시하지 않습니다.",
+          "generatedSha256": "8492e7a75e2c6c64b9d63d40d79b71d20ffc09e8cc8f975a798f19fd4d837ad5"
+        },
+        {
+          "image": "assets/story/backpack-side-bottle-zipper-hand-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-23/catalog-9001.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.9001 핑크그레이 백팩의 앞면과 오른쪽 옆면",
+          "caption": "No.9001 핑크그레이의 실제 제품 사진입니다. 옆주머니와 큰 칸 지퍼가 함께 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/235b690a-598f-493d-a450-c422f3741cb6/main-pJg9QJNCke763hNXj5BYwDBEOh3ALB.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2617
+    },
+    {
+      "model": "No.200",
+      "color": "블랙",
+      "id": "backpack-front-wear-counter-clearance",
+      "title": "계산대 앞에서 앞으로 멘 백팩이 모서리에 닿을 때",
+      "summary": "백팩을 앞으로 멘 채 카드를 건넬 때 앞주머니와 계산대 모서리가 가까워집니다. 줄에서 나와 결제를 마칠 때까지 가방이 닿을 수 있는 곳을 살핍니다.",
+      "coreQuestion": "계산대에서 백팩을 앞으로 멘 채 물건을 받거나 카드를 내밀려면 어디에 서야 가방이 상판 모서리에 닿지 않을까요?",
+      "editorialForm": "줄에서 결제가 끝날 때까지 동작 순서",
+      "related": "backpack-front-wear-strap-neck-space",
+      "tags": [
+        "백팩 착용",
+        "앞주머니",
+        "어깨끈"
+      ],
+      "productId": "coupang-b8f7115d45d4c5f4",
+      "url": "https://himawari.co.kr/story/backpack-front-wear-counter-clearance.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 39,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 51페이지의 200 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-wear-counter-clearance.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-23/catalog-200.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-wear-counter-clearance.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-200.jpg",
+          "role": "계산대를 비스듬히 마주 보는 착용",
+          "alt": "AI 착용 연출 사진. 검은 백팩을 앞으로 멘 채 계산대에 카드를 건네는 사람",
+          "caption": "AI 착용 연출. 가방을 앞으로 메고 계산대에 카드를 건넬 때 몸과 상판이 놓이는 방향입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-200-hero.png",
+          "prompt": "Horizontal 3:2 photoreal Korean customer-service counter editorial. Fictional stylish adult Korean woman in grey wool coat and burgundy ribbed knit, standing next to a low dark stone payment counter, looking at clerk side off-camera while extending one hand holding a plain blank card just outside bag. She wears the actual compact No.200 on FRONT of torso with both black shoulder straps over shoulders, lower edge above hips and visibly separate from counter, bag no more than 40 cm tall. Camera from front-left oblique from head to middle thigh; include counter edge in right half, bag fully visible, natural soft daylight. Remove brand names and payment terminal text. Reference the actual supplied product photograph exactly. Himawari No.200 black, actual 28 × 39 × 15 cm. Compact squared matte black body, two short original black grab handles joined at centre, two dark vertical handle base tabs, two dark zipper pulls at top, original small charcoal circular logo over lower curved flap, one single vertical centered charcoal webbing strap and rectangular clasp on flap, padded black shoulder straps. Same real dimensions, pocket outlines and logo placement. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진의 검은 세로형 본체, 두 짧은 탭, 두 지퍼 손잡이, 둥근 라벨과 앞 덮개 띠를 확인. 양쪽 어깨끈을 걸고 서 있는 자세에서 본체 비율을 비교했습니다.",
+          "generatedSha256": "0c7352a5152a36e976fe53dd8b1b96d8a4c234a4186ad38d19410f0fef5e5181"
+        },
+        {
+          "image": "assets/story/backpack-front-wear-counter-clearance-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-200.jpg",
+          "role": "앞주머니와 상판 모서리의 간격",
+          "alt": "AI 착용 연출 사진. 검은 백팩 앞주머니와 계산대 모서리를 가까운 거리에서 본 모습",
+          "caption": "AI 착용 연출. 계산대 모서리에 가까워지는 가방 앞주머니와 카드를 든 손이 함께 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-200-detail.png",
+          "prompt": "Horizontal 3:2 lower viewpoint photo close to counter height, same no.200 bag against front of fictional adult wearing wool coat, cropped from shoulders down to hip with face outside frame. The person's body is turned a little away from counter to expose space between lower side of bag and stone edge. A natural hand with blank card in background above the counter, does not cover bag. One authentic thin dark shoulder strap and all visible original details match source. No text. Reference the actual supplied product photograph exactly. Himawari No.200 black, actual 28 × 39 × 15 cm. Compact squared matte black body, two short original black grab handles joined at centre, two dark vertical handle base tabs, two dark zipper pulls at top, original small charcoal circular logo over lower curved flap, one single vertical centered charcoal webbing strap and rectangular clasp on flap, padded black shoulder straps. Same real dimensions, pocket outlines and logo placement. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "검은색, 상단 손잡이, 둥근 라벨, 덮개 곡선 및 한 줄의 검은 띠, 앞 착용 시 어깨끈과 본체 폭을 확인했습니다.",
+          "generatedSha256": "c5fed53dff006066ebb6e26a248c81b089885974da7005684b8ca7d902e0a4b0"
+        },
+        {
+          "image": "assets/story/backpack-front-wear-counter-clearance-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-23/catalog-200.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. 둥근 앞주머니 덮개와 검은 띠가 달린 No.200 블랙 백팩",
+          "caption": "No.200 블랙의 실제 제품 사진입니다. 앞판 아래쪽 덮개와 가운데 여밈이 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-b8f7115d45d4c5f4/main-8oZzWrORYaCFTOsIJLwkMdYSmEMT0Y.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2523
+    },
+    {
+      "model": "No.1010",
+      "color": "화이트블랙",
+      "id": "backpack-front-flap-two-buckles-closure-check",
+      "title": "백팩 앞 버클 하나만 잠겼을 때 덮개는 어떻게 보일까",
+      "summary": "앞 버클이 두 개 달린 백팩은 한 번 소리가 나도 한쪽만 잠겨 있을 수 있습니다. 덮개가 들린 모양과 양쪽 버클의 결합부를 확인합니다.",
+      "coreQuestion": "백팩 앞주머니 덮개의 버클이 하나만 잠겼는지 덮개, 버클 결합부, 안쪽 입구를 어떻게 확인할까요?",
+      "editorialForm": "앞주머니 여밈에 관한 문답",
+      "related": "backpack-two-top-buckles-open-in-turn",
+      "tags": [
+        "백팩 버클",
+        "앞주머니 덮개",
+        "여밈 확인"
+      ],
+      "productId": "coupang-736480187d83f362",
+      "url": "https://himawari.co.kr/story/backpack-front-flap-two-buckles-closure-check.html",
+      "dimensionsCm": {
+        "width": 33,
+        "height": 45,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-front-flap-two-buckles-closure-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-23/catalog-1010.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-front-flap-two-buckles-closure-check.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-1010.jpg",
+          "role": "두 버클이 놓인 앞주머니 전체",
+          "alt": "AI 연출 사진. 검은 백팩 앞의 흰 덮개와 그 아래 두 검은 버클을 정면에서 본 모습",
+          "caption": "AI 연출. 밝은 앞주머니 덮개 아래로 버클 두 개가 나란히 놓인 모습입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-1010-hero.png",
+          "prompt": "Horizontal 3:2 photoreal still life, exact bag upright front-facing on a dark blond tabletop in a quiet daylit room, entire shape and both original black front buckle straps on top of white-black-green front panel in clear view. Neutral soft light, offwhite wall, no props. Actual bag in center takes around half frame width. The two front buckles remain closed. Reference the actual supplied product photograph exactly. Himawari No.1010 white black, actual 33 × 45 × 15 cm. Exact real black rectangular fabric body with broad compact top, two short black handles gathered by small dark central keeper, two vertical black top tapes and rectangular metal-looking loops, one front compartment with broad ivory rectangular rounded flap, tiny centered white Himawari label outlined in black, pale sage green rectangle of fabric below ivory flap, exactly two slender black front straps ending in dark black clasp parts on either side below flap with short black tails, dark shoulder straps. Preserve all original features. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 검은 몸판, 아이보리 덮개와 연한 초록 앞주머니, 검은 테두리 사각 라벨, 짧은 손잡이와 두 끈의 위치를 확인했습니다.",
+          "generatedSha256": "90ba931593b62b01606cd57c92dddee0e83b7b9f73934a454046c2863bcad28e"
+        },
+        {
+          "image": "assets/story/backpack-front-flap-two-buckles-closure-check-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-23/catalog-1010.jpg",
+          "role": "가까이 보는 왼쪽 버클과 띠",
+          "alt": "AI 연출 사진. 백팩 앞쪽 왼쪽 버클 아래 띠에 손가락을 댄 모습",
+          "caption": "AI 연출. 덮개 아래에서 띠와 버클이 만나는 부분을 가까이서 본 장면입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-23/generated-1010-detail.png",
+          "prompt": "Horizontal 3:2 slightly top-left above front pocket close-up on same exact bag upright on table. Show both real parallel black narrow straps and lower black clasps against white flap and pale sage lower front pocket, white dark-rimmed brand label visible. One realistic adult fingertip near the free lower tail of the left black strap, hand lightly pointing while both clasps remain closed, no tugging or rethreading. Keep actual product proportions, no change to function. Do not show interior. Visible wide black top handles if space allows. Reference the actual supplied product photograph exactly. Himawari No.1010 white black, actual 33 × 45 × 15 cm. Exact real black rectangular fabric body with broad compact top, two short black handles gathered by small dark central keeper, two vertical black top tapes and rectangular metal-looking loops, one front compartment with broad ivory rectangular rounded flap, tiny centered white Himawari label outlined in black, pale sage green rectangle of fabric below ivory flap, exactly two slender black front straps ending in dark black clasp parts on either side below flap with short black tails, dark shoulder straps. Preserve all original features. Preserve the real exterior color, fabric, silhouette, pocket paths, handle and strap positions, actual logo and verified scale. No added accessories, fake embossing or text overlays.",
+          "generator": "imagegen",
+          "fidelityNotes": "본체와 덮개 비율, 라벨 위치, 아이보리와 연한 초록의 경계, 검은 띠 두 줄 및 각 여밈 위치를 실제 사진과 비교했습니다.",
+          "generatedSha256": "5746123b8bcfe26bd0b443f5830f187652d12bee8828a046aafcc60aac57f9bd"
+        },
+        {
+          "image": "assets/story/backpack-front-flap-two-buckles-closure-check-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-23/catalog-1010.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. 밝은 앞 덮개와 검은 버클 두 개가 있는 No.1010 화이트블랙 백팩",
+          "caption": "No.1010 화이트블랙의 실제 제품 사진입니다. 앞 덮개 양쪽 여밈의 위치를 확인할 수 있습니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-736480187d83f362/main-wTc57zaawH9Rn47sDLgul9cf1vroAg.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2622
+    }
+  ]
+}
