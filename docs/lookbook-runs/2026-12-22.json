@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-22",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-22T08:59:19.466+09:00",
+    "scheduledAt": "2026-12-22T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-22/deployment.json",
+  "baselineCommit": "9a9a66cfdeae3d14d4c77ca336478550b2a60c36",
+  "baselineEvidence": "backups/lookbook-2026-12-22/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-22/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-22/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-22-everyday-124",
+      "date": "2026-12-22",
+      "category": "everyday",
+      "title": "체스판 옆에 앉아",
+      "model": "124",
+      "color": "레드",
+      "productId": "coupang-4158ce76fc3ec1fc",
+      "scene": "빨간 백팩을 멘 채 체스판을 봐요. 몸을 조금 돌려 말에 손을 뻗었어요.",
+      "alt": "AI 착용 연출. 밝은 니트 차림으로 빨간 No.124 백팩을 양어깨에 메고 앉아 체스 말에 손을 뻗는 모습.",
+      "image": "/assets/lookbook/2026-12-22-everyday-124.webp",
+      "thumbnail": "/assets/lookbook/2026-12-22-everyday-124-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "seated-chess-activity-portrait",
+        "angle": "low-rear-three-quarter",
+        "framing": "seated-head-to-knees-medium",
+        "activity": "reaching for a chess piece while wearing both backpack straps",
+        "setting": "daylit indoor chess table beside a large window"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-22/ref-124.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4158ce76fc3ec1fc/main-wUOs42WS677IiCgY0SQtnbXRWewTpY.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4158ce76fc3ec1fc",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-22/generated-124.png",
+      "prompt": "One vertical 2:3 photoreal Korean street style LookBook portrait. On a chilly bright morning, a stylish fictional Korean woman in her late fifties, softly wavy short dark bob, cream wool cardigan and charcoal straight trousers, is seated sideways on a low wooden stool at a small chess table in a sunny enclosed neighborhood community room. She watches the chessboard and reaches one hand toward a small chess piece. Camera on her rear-left quarter nearer knee height, intimate seated environmental portrait from head to knees, profile and torso visible, backpack unobscured and taking approximately 35 percent image width. She wears the real original red Himawari No.124 on BOTH shoulders, compact real exterior size 28 × 40 × 17 cm, mounted comfortably on her back above the stool. Match the exact supplied isolated source: bright scarlet-red square body with slightly rounded upper corners, two short matching red top handles united with a small original dark keeper, two dark rivets at each red handle base, central small original rectangular black Himawari label above one straight black horizontal zipper across the front pocket with dark left zipper pull, narrow caramel brown bottom strip, red side slip pockets and black main zipper pulls, exactly two ordinary black padded shoulder straps. Bag front and one side visible and faithful. Neutral light on red fabric, plain background without readable signage, no logos besides original bag mark, no text. Use a real candid pose with believable 40 cm bag scale. No extra straps, pockets or alterations to actual construction.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성물을 나란히 놓고 확인했다. 빨간 사각 몸체와 두 윗손잡이, 각 고정부에 있는 검은 리벳 두 개, 위쪽 사각 로고, 앞주머니의 검은 가로 지퍼와 왼쪽 손잡이, 갈색 밑단이 보인다. 검은 어깨끈과 빨간 옆주머니도 원본과 대조했다. 앉은 인물과의 비율은 28 × 40 × 17cm 외형을 참고했다.",
+      "generatedSha256": "107f28597c0f5ed34ce312c3091e86fdd8b02dbd0d653dd73285bfa9a513833e"
+    },
+    {
+      "id": "2026-12-22-city-2301",
+      "date": "2026-12-22",
+      "category": "city",
+      "title": "승강기 앞에서",
+      "model": "2301",
+      "color": "네이비",
+      "productId": "coupang-c75f72bf26deba5f",
+      "scene": "네이비 백팩을 한 손에 들고 다른 손으로 승강기 버튼을 눌러요.",
+      "alt": "AI 착용 연출. 짙은 남색 No.2301 백팩을 손에 들고 승강기 버튼에 손을 댄 모습을 위쪽 사선에서 담은 전신 사진.",
+      "image": "/assets/lookbook/2026-12-22-city-2301.webp",
+      "thumbnail": "/assets/lookbook/2026-12-22-city-2301-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "high-angle-elevator-environmental-portrait",
+        "angle": "high-front-oblique",
+        "framing": "full-body-wide-architecture",
+        "activity": "holding the short top handle while reaching toward an elevator call button",
+        "setting": "elevator lobby with daylight from tall windows"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-22/ref-2301.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-c75f72bf26deba5f/main-X6lFrqCjAhVFZPDpyvXClAUs5yGZxa.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-c75f72bf26deba5f",
+      "dimensionsCm": [
+        28,
+        42,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 38페이지의 2301 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-22/generated-2301.png",
+      "prompt": "One vertical 2:3 realistic Korean menswear street style LookBook portrait from HIGH front-left diagonal, environmental FULL BODY with shoes and head visible, camera from above shoulder height about five metres from subject, strong diagonals of a clean glass elevator lobby, muted limestone tiles and daylight. A fictional stylish Korean adult man around 30 in a loose taupe overcoat with charcoal trousers and dark leather shoes stands beside a brushed steel elevator door and glances toward its small button panel, one hand near the panel. In his other hand he holds the original BLACK SHORT TOP GRAB HANDLE of the exact Himawari No.2301 navy backpack naturally beside his knee, front of bag tilted naturally toward camera and not obscured. No reflections of people or duplicated bags. Real bag dimensions 28 × 42 × 17 cm; it should take roughly one fourth of the man's standing height and stay proportionate. Precisely copy the real reference: dark navy squared rectangle with rounded corners and dark edging, large upper rectangular navy zip pouch high at front with tiny black square label, lower large black-front zip pocket with dark navy top trim, black zipper tracks, padded black shoulder straps held close to back and resting naturally out of the way and two original black side compression buckles on each visible side. Retain true pocket geometry, logo position, fabric color, outline and proportions, no extra straps or shoulder carrying. No readable guide text or annotations. Fashion editorial quality, softly lit and natural, keep the bag legible.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본의 네이비 사각 몸체, 위쪽 사각 포켓과 작은 검은 로고, 아래쪽 검은 포켓과 네이비 윗선, 검은 지퍼와 윗손잡이를 대조했다. 몸체 옆에 원본과 같은 검은 조임 버클과 끈이 보인다. 손에 들었을 때 가려진 어깨끈 부분을 드러내기 위해 임의로 끈을 추가하지 않았다. 28 × 42 × 17cm 외형을 기준으로 인물 대비 크기를 확인했다.",
+      "generatedSha256": "a390c45478ab30da099e1d06ff1209afe65319c48e4027e27fb366a900796521"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-22/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-22/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-22/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-22/accepted-images.json"
+}

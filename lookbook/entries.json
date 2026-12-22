@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-22-everyday-124",
+    "date": "2026-12-22",
+    "category": "everyday",
+    "title": "체스판 옆에 앉아",
+    "model": "124",
+    "color": "레드",
+    "productId": "coupang-4158ce76fc3ec1fc",
+    "scene": "빨간 백팩을 멘 채 체스판을 봐요. 몸을 조금 돌려 말에 손을 뻗었어요.",
+    "alt": "AI 착용 연출. 밝은 니트 차림으로 빨간 No.124 백팩을 양어깨에 메고 앉아 체스 말에 손을 뻗는 모습.",
+    "image": "/assets/lookbook/2026-12-22-everyday-124.webp",
+    "thumbnail": "/assets/lookbook/2026-12-22-everyday-124-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-22-city-2301",
+    "date": "2026-12-22",
+    "category": "city",
+    "title": "승강기 앞에서",
+    "model": "2301",
+    "color": "네이비",
+    "productId": "coupang-c75f72bf26deba5f",
+    "scene": "네이비 백팩을 한 손에 들고 다른 손으로 승강기 버튼을 눌러요.",
+    "alt": "AI 착용 연출. 짙은 남색 No.2301 백팩을 손에 들고 승강기 버튼에 손을 댄 모습을 위쪽 사선에서 담은 전신 사진.",
+    "image": "/assets/lookbook/2026-12-22-city-2301.webp",
+    "thumbnail": "/assets/lookbook/2026-12-22-city-2301-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-21-everyday-0514",
     "date": "2026-12-21",
     "category": "everyday",
