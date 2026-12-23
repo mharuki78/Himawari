@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-23-everyday-0423",
+    "date": "2026-12-23",
+    "category": "everyday",
+    "title": "보관함 앞에서",
+    "model": "0423",
+    "color": "브라운",
+    "productId": "coupang-e733b49430ffbe4d",
+    "scene": "갈색 강아지 얼굴이 달린 백팩을 메고 보관함에 열쇠를 꽂아요.",
+    "alt": "AI 착용 연출. 갈색 강아지 얼굴이 달린 No.0423 백팩을 양어깨에 메고 연한 파란색 보관함에 열쇠를 꽂는 모습.",
+    "image": "/assets/lookbook/2026-12-23-everyday-0423.webp",
+    "thumbnail": "/assets/lookbook/2026-12-23-everyday-0423-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-23-city-9007",
+    "date": "2026-12-23",
+    "category": "city",
+    "title": "개울을 건너는 길",
+    "model": "9007",
+    "color": "네이비",
+    "productId": "coupang-a6358466ba8a7f61",
+    "scene": "연두색 난간을 따라 다리를 건너요. 남색 백팩의 빨간 밑단과 작은 모자 장식이 보여요.",
+    "alt": "AI 착용 연출. 빨간 밑단과 모자 장식이 달린 남색 No.9007 백팩을 메고 개울 위 다리를 건너는 전신 모습.",
+    "image": "/assets/lookbook/2026-12-23-city-9007.webp",
+    "thumbnail": "/assets/lookbook/2026-12-23-city-9007-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-22-everyday-124",
     "date": "2026-12-22",
     "category": "everyday",
