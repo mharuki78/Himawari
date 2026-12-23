@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-file-chair-back-pressure",
+    "title": "파일을 넣은 백팩을 멘 채 의자에 기대면 어디가 눌릴까",
+    "date": "2026-12-24",
+    "summary": "파일을 세워 둔 백팩을 멘 채 앉을 때 가방과 등받이가 먼저 만나는 자리를 봅니다. 낮은 등받이와 높은 등받이에서 가방을 어디에 두면 좋을지 살펴봅니다.",
+    "description": "파일을 세워 둔 백팩을 멘 채 앉을 때 가방과 등받이가 먼저 만나는 자리를 봅니다. 낮은 등받이와 높은 등받이에서 가방을 어디에 두면 좋을지 살펴봅니다.",
+    "tags": [
+      "백팩 사용",
+      "서류 파일",
+      "등받이"
+    ],
+    "image": "../assets/story/backpack-file-chair-back-pressure.webp",
+    "imageAlt": "AI 착용 연출 사진. 밝은 파란 백팩을 메고 회색 파일을 손에 든 채 나무 의자 옆에 선 사람",
+    "images": [
+      "../assets/story/backpack-file-chair-back-pressure.webp",
+      "../assets/story/backpack-file-chair-back-pressure-detail.webp",
+      "../assets/story/backpack-file-chair-back-pressure-reference.webp"
+    ],
+    "url": "backpack-file-chair-back-pressure.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "높이가 다른 등받이 두 가지 비교",
+    "coreQuestion": "파일을 넣은 백팩을 의자 등받이에 기대면 어느 부분이 눌리고 파일과 가방을 어디에 두면 좋을까요?"
+  },
+  {
+    "id": "backpack-handle-black-fastener-photo-check",
+    "title": "백팩 손잡이 아래 검은 점은 무엇을 고정할까",
+    "date": "2026-12-24",
+    "summary": "백팩 손잡이 아래 검은 점이 천 띠에 붙은 자리를 봅니다. 정면과 옆 사진에서 각각 알 수 있는 점과 실물을 확인할 때 볼 곳을 짚습니다.",
+    "description": "백팩 손잡이 아래 검은 점이 천 띠에 붙은 자리를 봅니다. 정면과 옆 사진에서 각각 알 수 있는 점과 실물을 확인할 때 볼 곳을 짚습니다.",
+    "tags": [
+      "백팩 손잡이",
+      "제품 사진",
+      "연결부"
+    ],
+    "image": "../assets/story/backpack-handle-black-fastener-photo-check.webp",
+    "imageAlt": "AI 연출 사진. 연한 노란색 백팩 앞면의 손잡이 띠와 갈색 밑단이 보이는 모습",
+    "images": [
+      "../assets/story/backpack-handle-black-fastener-photo-check.webp",
+      "../assets/story/backpack-handle-black-fastener-photo-check-detail.webp",
+      "../assets/story/backpack-handle-black-fastener-photo-check-reference.webp"
+    ],
+    "url": "backpack-handle-black-fastener-photo-check.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "제품 사진 읽기 문답",
+    "coreQuestion": "백팩 윗손잡이 아래 원형 부품이 어느 부분을 고정하는지 사진과 실물에서 무엇을 확인할 수 있을까요?"
+  },
+  {
+    "id": "drawstring-backpack-snow-in-folds",
+    "title": "눈 묻은 스트링 백팩을 실내에 들이기 전에 볼 곳",
+    "date": "2026-12-24",
+    "summary": "스트링 백팩 입구에 눈이 붙으면 조임끈과 원단 주름 사이를 봅니다. 현관에서 눈을 털고 입구를 다시 닫기까지 물기가 옮겨 갈 만한 곳을 살핍니다.",
+    "description": "스트링 백팩 입구에 눈이 붙으면 조임끈과 원단 주름 사이를 봅니다. 현관에서 눈을 털고 입구를 다시 닫기까지 물기가 옮겨 갈 만한 곳을 살핍니다.",
+    "tags": [
+      "스트링 백팩",
+      "겨울 관리",
+      "조임끈"
+    ],
+    "image": "../assets/story/drawstring-backpack-snow-in-folds.webp",
+    "imageAlt": "AI 연출 사진. 눈이 남은 현관 밖 나무 벤치에 흰 스트링 백팩을 세운 모습",
+    "images": [
+      "../assets/story/drawstring-backpack-snow-in-folds.webp",
+      "../assets/story/drawstring-backpack-snow-in-folds-detail.webp",
+      "../assets/story/drawstring-backpack-snow-in-folds-reference.webp"
+    ],
+    "url": "drawstring-backpack-snow-in-folds.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "현관에 들여놓기 전후 관리 순서",
+    "coreQuestion": "눈이 붙은 스트링 백팩을 현관에 내려놓고 다시 닫기 전까지 어느 주름과 끈을 확인할까요?"
+  },
+  {
     "id": "backpack-side-bottle-zipper-hand-clearance",
     "title": "옆주머니에 물병을 넣으니 백팩 지퍼에 손이 닿기 어렵다면",
     "date": "2026-12-23",

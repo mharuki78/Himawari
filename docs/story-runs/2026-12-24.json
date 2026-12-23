@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-24",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-24T07:59:38.374+09:00",
+    "scheduledAt": "2026-12-24T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-24T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "fd473e63af2974cedfbadbb2ba4ecf49eda3717c",
+  "publicationBaselineEvidence": "backups/story-2026-12-24/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-24.deployment.json",
+  "posts": [
+    {
+      "model": "No.1089",
+      "color": "블루",
+      "id": "backpack-file-chair-back-pressure",
+      "title": "파일을 넣은 백팩을 멘 채 의자에 기대면 어디가 눌릴까",
+      "summary": "파일을 세워 둔 백팩을 멘 채 앉을 때 가방과 등받이가 먼저 만나는 자리를 봅니다. 낮은 등받이와 높은 등받이에서 가방을 어디에 두면 좋을지 살펴봅니다.",
+      "coreQuestion": "파일을 넣은 백팩을 의자 등받이에 기대면 어느 부분이 눌리고 파일과 가방을 어디에 두면 좋을까요?",
+      "editorialForm": "높이가 다른 등받이 두 가지 비교",
+      "related": "backpack-strap-pressed-against-chair-back",
+      "tags": [
+        "백팩 사용",
+        "서류 파일",
+        "등받이"
+      ],
+      "productId": "coupang-5984791b8c6c5fb2",
+      "url": "https://himawari.co.kr/story/backpack-file-chair-back-pressure.html",
+      "dimensionsCm": {
+        "width": 29.5,
+        "height": 42,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-file-chair-back-pressure.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-24/catalog-1089.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-file-chair-back-pressure.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-1089.jpg",
+          "role": "의자 높이와 몸에 멘 가방 위치",
+          "alt": "AI 착용 연출 사진. 밝은 파란 백팩을 메고 회색 파일을 손에 든 채 나무 의자 옆에 선 사람",
+          "caption": "AI 착용 연출. 의자 앞에 선 상태에서 백팩 밑단과 등받이 높이가 함께 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-1089-hero.png",
+          "prompt": "Landscape photorealistic natural Korean daily-life magazine photograph. person a fictional adult Korean woman wearing slate wool cardigan and dark trousers, source product No.1089 Blue (29.5 cm wide × 42 cm high × 12 cm deep), light ice blue body with large white circular logo high center, matching short twin top handles with subtle join, pale blue large covered rectangular front pocket and zip over upper round corner, pale blue side open pocket with small pull, matching shoulder straps. No brand logos on clothing. Prompt reference only bag. Wide side view of her beside an unoccupied community reading-room wooden chair under soft daytime window light, bag on both shoulders, pausing before sitting rather than leaning against the chair. She holds a plain gray slim A4 document folder in her hand beside her thigh, clearly separate from bag; no suggestion it fits. Product outer face visible from rear-side three-quarter angle, keep bag in main focus, chair back legible but no hidden bag features or altered geometry. Authentic expression, gentle winter palette. No letters on background or objects.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 No.1089 블루와 옅은 파란 몸판, 흰 원형 라벨 위치, 밝은 손잡이와 스트랩, 앞주머니 덮개 및 지퍼, 세로 폭의 비율을 비교했습니다. 파일을 손에 따로 들어 수납 여부를 제시하지 않습니다.",
+          "generatedSha256": "b74ff2d0aa2c793c7e07c90415c1a2f1551288dceeed6dededddcddf290b3ba0"
+        },
+        {
+          "image": "assets/story/backpack-file-chair-back-pressure-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-1089.jpg",
+          "role": "파일을 가방과 따로 놓은 모습",
+          "alt": "AI 연출 사진. 나무 상판에 밝은 파란 백팩을 세우고 옆에 회색 파일을 놓은 모습",
+          "caption": "AI 연출. 파일을 가방 밖에 두고 가방이 닿을 만한 의자 등받이 위치를 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-1089-detail.png",
+          "prompt": "Landscape editorial photograph using attached physical reference as the only guide. person a fictional adult Korean woman wearing slate wool cardigan and dark trousers, source product No.1089 Blue (29.5 cm wide × 42 cm high × 12 cm deep), light ice blue body with large white circular logo high center, matching short twin top handles with subtle join, pale blue large covered rectangular front pocket and zip over upper round corner, pale blue side open pocket with small pull, matching shoulder straps. No brand logos on clothing. Prompt reference only bag. Do not include person if possible. Frame a pale blue bag standing upright on a pale wooden counter at the left of a backed wooden chair. A plain gray stiff folder rests on the counter edge next to the bag, kept between the bag and chair in apparent spacing but clearly outside. Low tabletop three-quarter view, use realistic scaled proportions. Demonstrates where to put a closed bag and separate a folder; no pressure test, no internal layout, no contents seen. Tight crop toward chair's back rail with product held sharp.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진 기준 원형 라벨, 짧은 두 손잡이, 위에서 아래로 이어지는 몸통 지퍼, 덮인 앞주머니와 옆주머니, 옅은 파란색과 크기 비율을 비교했습니다.",
+          "generatedSha256": "966551381f864c63778deae324db9e4c022bfefa8b08d1591c1f579a03c50400"
+        },
+        {
+          "image": "assets/story/backpack-file-chair-back-pressure-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-24/catalog-1089.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. No.1089 블루의 큰 앞주머니와 지퍼, 옆주머니",
+          "caption": "No.1089 블루의 실제 제품 사진입니다. 몸판 밑단과 앞주머니가 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-5984791b8c6c5fb2/main-eLSgNwsdKSc9Fgpg6vgF9FXMvc3jNr.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2702
+    },
+    {
+      "model": "No.124S",
+      "color": "옐로우",
+      "id": "backpack-handle-black-fastener-photo-check",
+      "title": "백팩 손잡이 아래 검은 점은 무엇을 고정할까",
+      "summary": "백팩 손잡이 아래 검은 점이 천 띠에 붙은 자리를 봅니다. 정면과 옆 사진에서 각각 알 수 있는 점과 실물을 확인할 때 볼 곳을 짚습니다.",
+      "coreQuestion": "백팩 윗손잡이 아래 원형 부품이 어느 부분을 고정하는지 사진과 실물에서 무엇을 확인할 수 있을까요?",
+      "editorialForm": "제품 사진 읽기 문답",
+      "related": "bag-stitch-lines-reading",
+      "tags": [
+        "백팩 손잡이",
+        "제품 사진",
+        "연결부"
+      ],
+      "productId": "coupang-89f32d8ebba306ec",
+      "url": "https://himawari.co.kr/story/backpack-handle-black-fastener-photo-check.html",
+      "dimensionsCm": {
+        "width": 22,
+        "height": 33,
+        "depth": 14
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 34페이지의 124S 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-handle-black-fastener-photo-check.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-24/catalog-124S.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-handle-black-fastener-photo-check.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-124S.jpg",
+          "role": "앞면 전체에서 찾는 손잡이 연결부",
+          "alt": "AI 연출 사진. 연한 노란색 백팩 앞면의 손잡이 띠와 갈색 밑단이 보이는 모습",
+          "caption": "AI 연출. 손잡이 끝의 검은 부분과 앞주머니 지퍼가 놓인 자리가 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-124S-hero.png",
+          "prompt": "Photorealistic editorial studio still life in landscape. the exact Himawari No.124S Yellow (22 cm wide × 33 cm high × 14 cm deep), pale butter yellow/cream body and twin short handles with small original black wrapped join, twin pale short webbing anchor tabs each with two small dark circular heads, original centered black rectangular wordmark patch, single black horizontal front pocket zip across the opening, tan narrow bottom panel, small dark side zip pulls. Use only reference product shape with no extra rivets/buttons, no added straps or pockets. Full unobstructed three-quarter front view of upright bag on warm-white broad worktable with bright diffuse window light, a plain unmarked small index card set aside on table. Focus on two short handle tabs and overall distribution of black hardware. Clean close view with readable stitch lines but no manufactured cutaway. Retain original strap-to-tab locations and double tops, no text except logo.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 연노랑 몸체, 갈색 밑단, 중앙 검정 라벨, 검은 가로 지퍼, 양쪽 손잡이 띠의 원형 부품과 위쪽 비율을 확인했습니다.",
+          "generatedSha256": "9e5b8832b922f54efad4d108d35c3bf973aea0dc4b2254ab64d7b11f921e46a5"
+        },
+        {
+          "image": "assets/story/backpack-handle-black-fastener-photo-check-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-124S.jpg",
+          "role": "손잡이 띠에 나란히 붙은 작은 원형 부품",
+          "alt": "AI 연출 사진. 백팩의 검은 원형 부품과 손잡이 띠에 가까이 다가간 모습",
+          "caption": "AI 연출. 검은 원형 부품은 손잡이 아래 밝은 띠 위에 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-124S-detail.png",
+          "prompt": "Landscape macro editorial photo from just above the front of the same physical bag. the exact Himawari No.124S Yellow (22 cm wide × 33 cm high × 14 cm deep), pale butter yellow/cream body and twin short handles with small original black wrapped join, twin pale short webbing anchor tabs each with two small dark circular heads, original centered black rectangular wordmark patch, single black horizontal front pocket zip across the opening, tan narrow bottom panel, small dark side zip pulls. Use only reference product shape with no extra rivets/buttons, no added straps or pockets. Camera concentrates on upper pale fabric panel, handle feet and small black dots fastened at actual original positions. Entire wordmark and edge of black front zip below remain identifiable, pale upper seam visible. One adult fingertip near left handle webbing if helpful with normal anatomy; not pulling or covering dots. Reveal position and stitching only, no interior, no unseen material backing, no loose parts, no typography or overlays. Soft side light for the dark fastener heads without making up construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 사진과 부품 개수와 위치, 띠의 폭, 점 아래 몸판과 검정 라벨, 밝은 원단의 색을 함께 확인했습니다. 가려진 내부 결합 방식은 표현하지 않습니다.",
+          "generatedSha256": "4b921f728bc5f7b4500c0aeea831606e3a46cec67db502206f57e7e071cd19f9"
+        },
+        {
+          "image": "assets/story/backpack-handle-black-fastener-photo-check-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-24/catalog-124S.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. 연한 노란색과 갈색 밑단의 No.124S 옐로우 백팩 앞면",
+          "caption": "No.124S 옐로우의 실제 제품 사진입니다. 손잡이 띠와 검은 원형 부품이 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-89f32d8ebba306ec/main-RZbO1NbGDv0opC3TEzfRgp5JrIzNtG.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2637
+    },
+    {
+      "model": "No.0514",
+      "color": "화이트",
+      "id": "drawstring-backpack-snow-in-folds",
+      "title": "눈 묻은 스트링 백팩을 실내에 들이기 전에 볼 곳",
+      "summary": "스트링 백팩 입구에 눈이 붙으면 조임끈과 원단 주름 사이를 봅니다. 현관에서 눈을 털고 입구를 다시 닫기까지 물기가 옮겨 갈 만한 곳을 살핍니다.",
+      "coreQuestion": "눈이 붙은 스트링 백팩을 현관에 내려놓고 다시 닫기 전까지 어느 주름과 끈을 확인할까요?",
+      "editorialForm": "현관에 들여놓기 전후 관리 순서",
+      "related": "backpack-overlapping-shoulder-straps-drying",
+      "tags": [
+        "스트링 백팩",
+        "겨울 관리",
+        "조임끈"
+      ],
+      "productId": "no-0514-4ffd1ec6",
+      "url": "https://himawari.co.kr/story/drawstring-backpack-snow-in-folds.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 19페이지의 0514 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/drawstring-backpack-snow-in-folds.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-24/catalog-0514.jpg",
+      "images": [
+        {
+          "image": "assets/story/drawstring-backpack-snow-in-folds.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-0514.jpg",
+          "role": "눈이 보이는 현관 밖에 둔 백팩 전체",
+          "alt": "AI 연출 사진. 눈이 남은 현관 밖 나무 벤치에 흰 스트링 백팩을 세운 모습",
+          "caption": "AI 연출. 실외에서 가방을 받쳤을 때 입구와 몸판 앞쪽 조임끈의 위치가 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-0514-hero.png",
+          "prompt": "Landscape Korean winter gear editorial photograph, fidelity first. exact Himawari No.0514 mini White as shown (external 30 cm wide × 43 cm high × 15 cm deep according to the product catalog), pearly white silver-light soft fabric, rounded small carry loop, gathered top, attached thin black double drawcord with original black lock and long black loop draped down front, front horizontal curved pocket with black pull at left and original black triangular patch on lower right, side ties and white straps, scale and colors from actual reference. Do not change the color to gray or add waterproof details. The backpack upright on a dry slatted bench by a residential entry, with just a few isolated fresh tiny white snow grains lodged amid the upper fold, a little snow on the ground beyond the doorstep. Natural pale overcast winter daylight. Full front three-quarter bag from waist height, main opening stays closed and black cord drapes in its original path. No falling snow blur, no wet stain or claim, no person or invented pockets. Realistic scale, exact pouch and black triangular logo.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본 색과 부드러운 형태, 접힌 윗부분, 두 줄의 검은 조임끈과 조절 부품, 밝은 어깨끈, 아래 검은 삼각 라벨 및 앞포켓 위치와 비율을 확인했습니다.",
+          "generatedSha256": "3af9fa67934c790ad904dd0cc5e0adfa98d8298e0f8b087a32f997dac29f00e4"
+        },
+        {
+          "image": "assets/story/drawstring-backpack-snow-in-folds-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-24/catalog-0514.jpg",
+          "role": "입구에 모인 원단과 조임끈 근접",
+          "alt": "AI 연출 사진. 흰 스트링 백팩의 입구 주름과 검은 조임끈을 가까이서 본 모습",
+          "caption": "AI 연출. 겹친 원단 사이로 조임끈이 나오는 곳을 가까이서 봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-24/generated-0514-detail.png",
+          "prompt": "Landscape 3:2 macro editorial photograph of ONLY the upper third of the product in the attached reference, from a high 55-degree oblique angle above and looking diagonally downward across the gathered top. This is the exact Himawari No.0514 white soft cord-top mini backpack, catalog external 30 × 43 × 15 cm. Crop OFF the lower front pouch and bottom entirely. At near left center are the original thin black doubled drawcord and its black cord lock, at upper right are a small pale folded carry handle and the gathered white pearly fabric touching it. The upper part occupies about 80% of frame in this extremely close composition. Natural cool indirect daylight from a nearby window brings out folds. On a pale wood bench, with a dry white towel appearing soft in the background. Leave the bag unaltered and tightly gathered as in the source. No newly opened compartment, no added hardware, no changes in straps, logo or materials, no obstruction from props. Tiny white specks on wood only are optional. This must be a tightly cropped side-diagonal top detail, not a front full bag photo.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본에서 비교할 수 있는 흰 손잡이, 진주빛 겉감, 모아진 입구와 검은 조절 부품, 두 줄 조임끈의 위치와 비율을 확인했습니다. 몸판과 라벨은 별도의 전체 사진으로 검수했습니다. 위쪽 사선의 근접 촬영이라 대표 사진과 보이는 범위가 다릅니다.",
+          "generatedSha256": "a51f096f5acca45283a41e2664aaefc83b8ae7c7727739d78ac346b363bbc113"
+        },
+        {
+          "image": "assets/story/drawstring-backpack-snow-in-folds-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-24/catalog-0514.jpg",
+          "role": "실제 제품",
+          "alt": "실제 제품 사진. 흰 No.0514의 주름진 입구와 검은 조임끈, 삼각 라벨",
+          "caption": "No.0514 화이트 미니의 실제 제품 사진입니다. 입구 주름과 조임끈이 앞판으로 내려오는 위치가 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4ffd1ec6-000b-4ab1-9447-48902dc07ccb/main-rL7kz12UMS3kQNB2RXfrYDTFO3Whmk.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2571
+    }
+  ]
+}
