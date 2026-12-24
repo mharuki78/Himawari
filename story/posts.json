@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-gift-wrap-handle",
+    "title": "백팩을 선물로 포장할 때 손잡이를 밖으로 빼도 될까",
+    "date": "2026-12-25",
+    "summary": "노란 손잡이를 드러내고 종이 띠만 두를 때와 쇼핑백에 담아 건넬 때, 백팩을 들면 포장지가 어디에 걸리는지 살펴봅니다.",
+    "description": "노란 손잡이를 드러내고 종이 띠만 두를 때와 쇼핑백에 담아 건넬 때, 백팩을 들면 포장지가 어디에 걸리는지 살펴봅니다.",
+    "tags": [
+      "백팩 선물",
+      "손잡이",
+      "선물 포장"
+    ],
+    "image": "../assets/story/backpack-gift-wrap-handle.webp",
+    "imageAlt": "AI 연출 사진. 노란 백팩 옆에 초록색 쇼핑백과 붉은 리본을 놓은 탁자",
+    "images": [
+      "../assets/story/backpack-gift-wrap-handle.webp",
+      "../assets/story/backpack-gift-wrap-handle-detail.webp",
+      "../assets/story/backpack-gift-wrap-handle-reference.webp"
+    ],
+    "url": "backpack-gift-wrap-handle.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "선물을 건네는 장소에 따른 포장법 비교",
+    "coreQuestion": "백팩 손잡이를 포장 밖으로 내놓아도 선물을 들어 건넬 때 종이가 흘러내리거나 지퍼에 걸리지 않게 하려면 어떻게 쌀까요?"
+  },
+  {
+    "id": "backpack-left-hand-pocket-zip-test",
+    "title": "왼손으로 백팩 앞주머니를 열 때 어느 쪽 지퍼가 편할까",
+    "date": "2026-12-25",
+    "summary": "앞주머니 두 곳의 지퍼 고리가 가운데에 모여 있습니다. 왼손으로 각각 열어 보고 카드를 쥔 채 다시 닫아 보면 어느 쪽이 편한지 알 수 있습니다.",
+    "description": "앞주머니 두 곳의 지퍼 고리가 가운데에 모여 있습니다. 왼손으로 각각 열어 보고 카드를 쥔 채 다시 닫아 보면 어느 쪽이 편한지 알 수 있습니다.",
+    "tags": [
+      "앞주머니",
+      "왼손잡이",
+      "지퍼 고리"
+    ],
+    "image": "../assets/story/backpack-left-hand-pocket-zip-test.webp",
+    "imageAlt": "AI 연출 사진. 민트색 백팩을 벤치에 세우고 그 옆에 노란 카드지갑과 남색 장갑을 놓은 모습",
+    "images": [
+      "../assets/story/backpack-left-hand-pocket-zip-test.webp",
+      "../assets/story/backpack-left-hand-pocket-zip-test-detail.webp",
+      "../assets/story/backpack-left-hand-pocket-zip-test-reference.webp"
+    ],
+    "url": "backpack-left-hand-pocket-zip-test.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "지퍼를 움직이고 카드를 집어 보는 양손 동작 실험",
+    "coreQuestion": "백팩을 받치는 손과 카드를 꺼낸 손이 다를 때 왼손잡이는 두 앞주머니 가운데 어느 쪽을 편하게 여닫을까요?"
+  },
+  {
+    "id": "backpack-top-handle-jacket-hood",
+    "title": "후드를 내리면 백팩 윗손잡이에 걸리는 이유",
+    "date": "2026-12-25",
+    "summary": "후드를 뒤로 넘길 때 가운데가 백팩 손잡이에 걸리는 경우와 옆자락이 어깨끈 밑에 눌리는 경우를 나눠 봅니다. 끈 길이를 바꾸기 전에 외투를 입고 해 볼 동작도 소개합니다.",
+    "description": "후드를 뒤로 넘길 때 가운데가 백팩 손잡이에 걸리는 경우와 옆자락이 어깨끈 밑에 눌리는 경우를 나눠 봅니다. 끈 길이를 바꾸기 전에 외투를 입고 해 볼 동작도 소개합니다.",
+    "tags": [
+      "백팩 착용",
+      "후드",
+      "겨울 외투"
+    ],
+    "image": "../assets/story/backpack-top-handle-jacket-hood.webp",
+    "imageAlt": "AI 착용 연출 사진. 아이보리색 재킷에 카키 백팩을 메고 후드를 검은 윗손잡이 위로 내린 모습",
+    "images": [
+      "../assets/story/backpack-top-handle-jacket-hood.webp",
+      "../assets/story/backpack-top-handle-jacket-hood-detail.webp",
+      "../assets/story/backpack-top-handle-jacket-hood-reference.webp"
+    ],
+    "url": "backpack-top-handle-jacket-hood.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "후드가 걸리는 위치로 원인을 좁혀 가는 착용 상담",
+    "coreQuestion": "외투 후드를 쓰고 내릴 때 백팩 윗손잡이에 걸리는지 어깨끈에 눌리는지 어떻게 구분할까요?"
+  },
+  {
     "id": "backpack-file-chair-back-pressure",
     "title": "파일을 넣은 백팩을 멘 채 의자에 기대면 어디가 눌릴까",
     "date": "2026-12-24",

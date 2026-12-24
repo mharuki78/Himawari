@@ -1,0 +1,239 @@
+{
+  "date": "2026-12-25",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-25T07:59:21.436+09:00",
+    "scheduledAt": "2026-12-25T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-25T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "51f43cd074ca825cf165f63335a4dacf429b725b",
+  "publicationBaselineEvidence": "backups/story-2026-12-25/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-25.deployment.json",
+  "posts": [
+    {
+      "model": "No.124",
+      "color": "옐로우",
+      "id": "backpack-gift-wrap-handle",
+      "title": "백팩을 선물로 포장할 때 손잡이를 밖으로 빼도 될까",
+      "summary": "노란 손잡이를 드러내고 종이 띠만 두를 때와 쇼핑백에 담아 건넬 때, 백팩을 들면 포장지가 어디에 걸리는지 살펴봅니다.",
+      "coreQuestion": "백팩 손잡이를 포장 밖으로 내놓아도 선물을 들어 건넬 때 종이가 흘러내리거나 지퍼에 걸리지 않게 하려면 어떻게 쌀까요?",
+      "editorialForm": "선물을 건네는 장소에 따른 포장법 비교",
+      "related": "backpack-gift-recipient-guide",
+      "tags": [
+        "백팩 선물",
+        "손잡이",
+        "선물 포장"
+      ],
+      "productId": "no-124-17f88dcb",
+      "url": "https://himawari.co.kr/story/backpack-gift-wrap-handle.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-gift-wrap-handle.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-25/catalog-124.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-gift-wrap-handle.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-124.jpg",
+          "role": "포장하기 전 가방과 쇼핑백 높이 비교",
+          "alt": "AI 연출 사진. 노란 백팩 옆에 초록색 쇼핑백과 붉은 리본을 놓은 탁자",
+          "caption": "AI 연출. 백팩 윗선과 손잡이가 쇼핑백 입구보다 높이 올라와 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-124-hero.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.124, soft butter-yellow 28 cm wide x 40 cm high x 17 cm deep. Preserve the tall rectangular body, short double yellow carry handles held with a narrow black keeper at the crown, two black dots per front handle patch, black shoulder straps behind, small black rectangular centered badge with white Himawari wordmark, cream box front pocket with one horizontal black zipper and straight hanging pull at viewer left, tan brown bottom edge and side pockets. Photograph the entire upright closed bag in the middle of a warm oak gift wrapping table in a quiet apartment with natural early winter window light. Front view slightly above tabletop, 50mm. A large open unprinted forest green paper gift bag with short paper handles stands empty just to its right, a loose burgundy ribbon and a sheet of ivory tissue on the left. Do not tie anything onto the backpack. A calm holiday editorial still life, realistic contact, no people. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "연노란 네모 몸판과 갈색 밑단, 검은 가로 지퍼와 앞주머니 높이, 직사각 로고, 손잡이 밑 검은 점과 뒤쪽 어깨끈을 원본과 대조했습니다. 포장재는 크기 예시입니다.",
+          "generatedSha256": "b0753ffe1e94b9d52fa1bdbbbca2895f720bf1d4909e469966fe831799c53796"
+        },
+        {
+          "image": "assets/story/backpack-gift-wrap-handle-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-124.jpg",
+          "role": "종이가 닿을 손잡이와 입구 양 끝",
+          "alt": "AI 연출 사진. 포장지 위에 눕힌 노란 백팩의 손잡이와 검은 띠 옆에 놓인 연두색 리본",
+          "caption": "AI 연출. 위에서 보니 손잡이 뒤로 어깨끈이 겹치고 양옆으로 입구 끝이 나와 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-124-detail.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.124, soft butter-yellow 28 cm wide x 40 cm high x 17 cm deep. Preserve the tall rectangular body, short double yellow carry handles held with a narrow black keeper at the crown, two black dots per front handle patch, black shoulder straps behind, small black rectangular centered badge with white Himawari wordmark, cream box front pocket with one horizontal black zipper and straight hanging pull at viewer left, tan brown bottom edge and side pockets. Tight straight-down overhead detail, not an upright view. The backpack lies on its back on an ivory sheet of tissue on a deep wine-red worktop. Frame only the upper half of the yellow backpack large, emphasizing the complete arched handle, its black keeper and black back straps, both patches, the central brand badge, and upper side zipper ends. One separate unknotted sage-green grosgrain ribbon curls on the tissue beside the handle, never through it. Beautiful soft directional window light, fine grain. No people or gift bags. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본 상단의 검은 고정 띠와 아치, 검은 어깨끈, 밑동 양쪽 각 두 점, 작은 검은 로고와 양끝 지퍼 위치를 맞춰 봤습니다. 근접 구도에는 앞주머니가 나오지 않습니다.",
+          "generatedSha256": "5f90a346a3f5c776cb5226a021530b3ee14d4896e12195c84c18f1e83a93996f"
+        },
+        {
+          "image": "assets/story/backpack-gift-wrap-handle-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-25/catalog-124.jpg",
+          "role": "실제 제품의 앞판과 앞주머니",
+          "alt": "실제 제품 사진. No.124 옐로우의 노란 손잡이와 앞주머니를 가로지르는 검은 지퍼",
+          "caption": "No.124 옐로우의 실제 제품 사진입니다. 검은 지퍼 손잡이가 앞주머니 왼쪽에 길게 내려와 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/17f88dcb-5a29-4663-98c7-79b4f2a760b0/main-VLZqyDe6kAsPDiED09K8SkIkO6ElpZ.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2757
+    },
+    {
+      "model": "No.1230",
+      "color": "민트",
+      "id": "backpack-left-hand-pocket-zip-test",
+      "title": "왼손으로 백팩 앞주머니를 열 때 어느 쪽 지퍼가 편할까",
+      "summary": "앞주머니 두 곳의 지퍼 고리가 가운데에 모여 있습니다. 왼손으로 각각 열어 보고 카드를 쥔 채 다시 닫아 보면 어느 쪽이 편한지 알 수 있습니다.",
+      "coreQuestion": "백팩을 받치는 손과 카드를 꺼낸 손이 다를 때 왼손잡이는 두 앞주머니 가운데 어느 쪽을 편하게 여닫을까요?",
+      "editorialForm": "지퍼를 움직이고 카드를 집어 보는 양손 동작 실험",
+      "related": "backpack-left-right-front-pockets",
+      "tags": [
+        "앞주머니",
+        "왼손잡이",
+        "지퍼 고리"
+      ],
+      "productId": "no-1230-4419256b",
+      "url": "https://himawari.co.kr/story/backpack-left-hand-pocket-zip-test.html",
+      "dimensionsCm": {
+        "width": 32,
+        "height": 40,
+        "depth": 18
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 15페이지의 1230 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-left-hand-pocket-zip-test.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-25/catalog-1230.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-left-hand-pocket-zip-test.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-1230.jpg",
+          "role": "두 앞주머니와 실험에 쓸 물건",
+          "alt": "AI 연출 사진. 민트색 백팩을 벤치에 세우고 그 옆에 노란 카드지갑과 남색 장갑을 놓은 모습",
+          "caption": "AI 연출. 가방을 마주 보고 앉으면 검은 망 위로 지퍼 두 줄이 나란히 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-1230-hero.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.1230 pale mint, outer width 32 cm, height 40 cm, depth 18 cm. Round dome, black piping and a short black loop. Preserve exactly the matched pair of mint front pouches with twin BLACK mesh flaps, rounded black binding, one small horizontal zip on each, both little black cord loop pulls placed nearest the central divide as photographed. Black triangle Himawari badge only on the lower viewer-right pouch. Two black main zipper pulls at apex. Do not mirror. Medium front view of this one upright closed backpack on a long low pale concrete bench in an indoor contemporary art school foyer. A single small mustard card holder rests on the bench to viewer left and a plain folded dark blue glove beside it. Daylight reflected from matte tiles, quiet shadow. Entire backpack facing squarely toward camera near frame center. Clear balanced view of the two pockets and their opposing pulls. No people. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "둥근 윗선과 상단 고리, 민트색 몸판, 검은 망과 테두리, 가운데로 모인 두 앞주머니 지퍼와 오른쪽 삼각 라벨, 어깨끈과 넓은 몸통 비율을 확인했습니다.",
+          "generatedSha256": "5954e2c07c6287e5322084ce59d090b8ad14083a78d2a358b33f9f094f3a96c0"
+        },
+        {
+          "image": "assets/story/backpack-left-hand-pocket-zip-test-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-1230.jpg",
+          "role": "서로 반대편 끝에 놓인 지퍼 고리",
+          "alt": "AI 연출 사진. 백팩 앞쪽의 두 가로 지퍼와 검은 망 위에 늘어진 고리를 비스듬히 내려다본 모습",
+          "caption": "AI 연출. 왼쪽 주머니에서는 오른쪽 끝에, 오른쪽 주머니에서는 왼쪽 끝에 고리가 놓여 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-1230-detail.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.1230 pale mint, outer width 32 cm, height 40 cm, depth 18 cm. Round dome, black piping and a short black loop. Preserve exactly the matched pair of mint front pouches with twin BLACK mesh flaps, rounded black binding, one small horizontal zip on each, both little black cord loop pulls placed nearest the central divide as photographed. Black triangle Himawari badge only on the lower viewer-right pouch. Two black main zipper pulls at apex. Do not mirror. Make an intimate near-macro, slight diagonal from upper left down on the front of this bag resting face-up on light muted blue linen. Fill the width with the pair of black mesh flaps, showing the two small horizontal zipper tracks and their black flexible pulls near the center seam in fine focus, continuing into the two lower pale mint pockets with the little triangle badge on viewer right. Crop away the top handle and bottom edge. Just fabric and bag, no props or hands. Cool window light. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "실물의 두 앞주머니에 각각 달린 검은 고리 위치, 망 아래 둥근 마감과 삼각 로고 방향을 대조했습니다. 어깨끈은 화면 밖이며 내부 구조나 수납은 보여 주지 않습니다.",
+          "generatedSha256": "118a5183465546e8ab2aa6ca2fe78b39f358148e9d7a89b00e7c2d98e593befa"
+        },
+        {
+          "image": "assets/story/backpack-left-hand-pocket-zip-test-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-25/catalog-1230.jpg",
+          "role": "실제 제품의 두 주머니 위치",
+          "alt": "실제 제품 사진. No.1230 민트의 검은 망이 달린 두 앞주머니와 오른쪽 삼각 라벨",
+          "caption": "No.1230 민트의 실제 제품 사진입니다. 가방을 마주 봤을 때 오른쪽 주머니 아래에 검은 삼각형이 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4419256b-1ebf-4c1b-a820-456c9e4e507e/main-JNlhfBlRE80ziG0hiBl20igi2NeiDb.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2806
+    },
+    {
+      "model": "No.1084H",
+      "color": "카키",
+      "id": "backpack-top-handle-jacket-hood",
+      "title": "후드를 내리면 백팩 윗손잡이에 걸리는 이유",
+      "summary": "후드를 뒤로 넘길 때 가운데가 백팩 손잡이에 걸리는 경우와 옆자락이 어깨끈 밑에 눌리는 경우를 나눠 봅니다. 끈 길이를 바꾸기 전에 외투를 입고 해 볼 동작도 소개합니다.",
+      "coreQuestion": "외투 후드를 쓰고 내릴 때 백팩 윗손잡이에 걸리는지 어깨끈에 눌리는지 어떻게 구분할까요?",
+      "editorialForm": "후드가 걸리는 위치로 원인을 좁혀 가는 착용 상담",
+      "related": "coat-fitting-backpack-off",
+      "tags": [
+        "백팩 착용",
+        "후드",
+        "겨울 외투"
+      ],
+      "productId": "coupang-0aadc0839ff0eeec",
+      "url": "https://himawari.co.kr/story/backpack-top-handle-jacket-hood.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-top-handle-jacket-hood.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-25/catalog-1084H.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-top-handle-jacket-hood.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-1084H.jpg",
+          "role": "후드를 내렸을 때의 착용 위치 예시",
+          "alt": "AI 착용 연출 사진. 아이보리색 재킷에 카키 백팩을 메고 후드를 검은 윗손잡이 위로 내린 모습",
+          "caption": "AI 착용 연출. 재킷 후드가 양쪽 어깨끈 위로 내려와 검은 손잡이 윗부분에 닿습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-1084H-hero.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.1084H, soft muted khaki olive, 28.5 cm wide x 39 cm high x 12 cm deep. Tall slim rectangular body with rounded top corners, black binding and black bottom trim, two short black carry handles held together, round black badge with the small khaki brush-shaped Himawari wordmark between the two black tabs, khaki box front pocket with horizontal fabric lip, black narrow pull with a silver dot on viewer left, main perimeter zip. Khaki shoulder straps with black webbing ends. Street style editorial, single stylish fictional Korean male adult age 25 with short tousled dark hair wearing an ivory hooded winter jacket, dark straight jeans, standing by a pale brick wall and a dark green door, looking casually to his left. Close rear three-quarter portrait from head to hips with a clear profile. The lowered empty hood rests OUTSIDE above the top rim and behind the neck, not trapped under straps. Bag sits flush and centered on his mid-back, both straps taut over his shoulders, bottom near waist. Correct modest size relative to his body, visible upper handles and full front. Cool diffused daylight. Natural candid stance. No extra people. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "카키 몸판과 검은 테두리, 원형 라벨, 앞주머니 덮인 지퍼와 두 술의 위치, 어깨끈 색과 지지 방향, 윗손잡이, 등 중앙에 놓인 세로 39cm 가방 비율을 비교했습니다.",
+          "generatedSha256": "3d0db24180314d6d061826679f3b49f2d278fbdca996970e04a679daca5ab0ba"
+        },
+        {
+          "image": "assets/story/backpack-top-handle-jacket-hood-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-25/catalog-1084H.jpg",
+          "role": "후드의 오목한 안쪽과 가방 손잡이 높이",
+          "alt": "AI 연출 사진. 나무 벤치 위에 외투의 후드를 펼치고 옆에 카키 백팩을 세운 모습",
+          "caption": "AI 연출. 벤치에 벗어 둔 외투 옆으로 백팩의 둥근 손잡이가 솟아 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-25/generated-1084H-detail.png",
+          "prompt": "Make one photorealistic landscape 3:2 magazine photograph, edge to edge. Use the attached product photo as the exact bag reference. Himawari No.1084H, soft muted khaki olive, 28.5 cm wide x 39 cm high x 12 cm deep. Tall slim rectangular body with rounded top corners, black binding and black bottom trim, two short black carry handles held together, round black badge with the small khaki brush-shaped Himawari wordmark between the two black tabs, khaki box front pocket with horizontal fabric lip, black narrow pull with a silver dot on viewer left, main perimeter zip. Khaki shoulder straps with black webbing ends. Quiet wardrobe still life. In close three-quarter view from slightly above, the closed backpack is upright on a slatted wooden entryway bench, the upper rim and short black loop handles, round patch and top of pocket in crisp focus. An unworn light ivory hooded jacket is draped separately on the bench immediately to its left, with the open hood and collar visibly folded toward camera. Frame tightly, handles entirely visible and bottom of the backpack cropped. No human. Soft afternoon winter sunshine on cream plaster. Retain the reference proportions, original pocket count, colors, handles and small logo. No diagram, no other text, no watermark, no invented construction.",
+          "generator": "imagegen",
+          "fidelityNotes": "몸판 위를 가로지르는 지퍼와 검은 짧은 손잡이, 카키 어깨끈과 앞주머니 덮개, 검은 원형 라벨의 상대 크기와 위치를 실물 원본과 비교했습니다.",
+          "generatedSha256": "d34eb66d87b58788d31e79b4a98149a3b1377718c9105918961975d0359f3ff3"
+        },
+        {
+          "image": "assets/story/backpack-top-handle-jacket-hood-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-25/catalog-1084H.jpg",
+          "role": "실제 제품의 손잡이와 어깨끈",
+          "alt": "실제 제품 사진. No.1084H 카키의 네모난 몸판 위로 솟은 검은 손잡이와 양옆에 놓인 어깨끈",
+          "caption": "No.1084H 카키의 실제 제품 사진입니다. 둥근 손잡이 양쪽으로 몸판 윗선이 보입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d0b19f4d-5b81-4227-b1e3-dda24f41713a/main-wVYZf5PgZhz0fIBD9m7znW9Gn539v0.jpg"
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2718
+    }
+  ]
+}
