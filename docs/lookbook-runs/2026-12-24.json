@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-24",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-24T08:59:49.081+09:00",
+    "scheduledAt": "2026-12-24T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-24/deployment.json",
+  "baselineCommit": "eadc235807fc95282233d9344e228e53b697121b",
+  "baselineEvidence": "backups/lookbook-2026-12-24/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-24/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-24/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-24-everyday-1211",
+      "date": "2026-12-24",
+      "category": "everyday",
+      "title": "빵집 창가에서",
+      "model": "1211",
+      "color": "핑크",
+      "productId": "coupang-6c251867ca1551fd",
+      "scene": "회색 패딩에 분홍 백팩을 메고 빵집 진열창을 봐요.",
+      "alt": "AI 착용 연출. 분홍색 No.1211 백팩을 등에 메고 빵집 앞에 서 있는 모습.",
+      "image": "/assets/lookbook/2026-12-24-everyday-1211.webp",
+      "thumbnail": "/assets/lookbook/2026-12-24-everyday-1211-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "stationary streetwear portrait",
+        "angle": "near-straight rear at eye height",
+        "framing": "head-to-upper-thigh, bag centered",
+        "activity": "standing and looking toward a bakery window with the backpack worn on both shoulders",
+        "setting": "pavement outside a bakery display window"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-24/ref-1211.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c251867ca1551fd/main-jhsPfpFhbBScsrdVj0Awrz69HbFmWE.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6c251867ca1551fd",
+      "dimensionsCm": [
+        26,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 56페이지의 1211 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-24/generated-1211-redo.png",
+      "prompt": "One natural photorealistic vertical 2:3 streetwear editorial photograph for the Himawari LookBook (1024×1536). Use attached original bag photograph as exact product reference. Featured subject is one fictional young Korean adult woman age 24, peaceful, casually stylish, dark hair in a short ponytail, light stone-gray lightweight padded jacket with ordinary shoulder seams and charcoal trousers. An unposed medium portrait from upper head to mid-thigh. Eye-level, almost directly from behind, offset about 12 degrees toward her right only, so both shoulders and the whole front face of the backpack are visible; a subtle natural turn of her head reveals a small side profile. She is standing on a dry light-gray pavement at a small corner bakery's outdoor menu window, looking at the window ahead, arms relaxed naturally. No legible foreground sign. Backpack worn on her BACK in the ordinary mode with its two genuine shoulder straps sitting neatly over her left and right shoulders. It rests flat in the center of her back following the body's vertical axis, top below the shoulder line, base near lower back/upper hip. Neither strap crosses her throat, touches an arm out of place or floats away. The bag is a genuine No.1211 Pink: external 26 cm width × 40 cm height × 17 cm depth. It occupies around 40% of frame width, scaling correctly to the adult torso. Preserve exact warm dusty pink fabric, top handle tabs and two original black dots each, original thin pink carry handle and dark shoulder-hardware detail, small white centered Himawari wordmark, original large bottom U-shaped black zipper with two silver pulls near the middle, and black side tabs. No new clip, charm, stripe, branding or pocket. Soft winter daylight, simple uncluttered mood, normal perspective lens, no severe camera tilt, no close body cropping, no bizarre garment and only one bag.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 No.1211 핑크와 나란히 보았습니다. 분홍 몸판, 얇은 윗손잡이, 연결 띠의 작은 검은 점, 중앙의 흰 글자, 앞주머니의 곡선 지퍼와 은색 손잡이 두 개, 옆 검은 부품과 어깨끈을 확인했습니다. 젊은 성인 모델이 양쪽 끈을 걸고 서 있으며 가방이 어깨 아래에서 상체의 가운데에 놓입니다. 26 × 40 × 17 cm의 외부 치수와 착용 비율을 대조했습니다.",
+      "generatedSha256": "8b664f8bde795ed82a68113059f06cad2ecb771778ba10908689d648cccf56c6"
+    },
+    {
+      "id": "2026-12-24-city-8029",
+      "date": "2026-12-24",
+      "category": "city",
+      "title": "돌기둥이 늘어선 길",
+      "model": "8029",
+      "color": "블루라임",
+      "productId": "coupang-eb0e638e682ff1ab",
+      "scene": "청재킷에 파란 백팩을 메고 기둥 사이를 걸어요. 연두색 앞주머니가 눈에 띄어요.",
+      "alt": "AI 착용 연출. 파란색과 연두색 No.8029 백팩을 양어깨에 메고 돌기둥 옆을 걷는 전신 모습.",
+      "image": "/assets/lookbook/2026-12-24-city-8029.webp",
+      "thumbnail": "/assets/lookbook/2026-12-24-city-8029-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental walking portrait",
+        "angle": "lateral rear-three-quarter at mid-height",
+        "framing": "wide full-body with columns and pavement",
+        "activity": "walking between columns with the backpack worn on both shoulders",
+        "setting": "covered outdoor stone colonnade"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-24/ref-8029.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-eb0e638e682ff1ab/main-X8E6kQWRAUeugdc7MtlNbAsILE8FIy.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-eb0e638e682ff1ab",
+      "dimensionsCm": [
+        27,
+        39,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 45페이지의 8029 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-24/generated-8029-redo.png",
+      "prompt": "Exactly one photorealistic vertical 1024×1536 street-fashion editorial LookBook image. Attached original image is exact product reference for Himawari No.8029 Blue Lime, 27 cm wide × 39 cm high × 14 cm deep. Fictional visibly young Korean adult man age 25, contemporary dark denim overshirt, oatmeal knit below, relaxed dark trousers, pale athletic shoes. Walks at a natural easy pace along a broad covered pavement with muted stone columns and winter morning daylight, coming from the left half of the frame toward the right. The shot is a wider full-body environmental photograph showing clear step and surrounding space, camera at about hip height at a lateral three-quarter angle from behind him, normal optical perspective, no exaggerated low-angle foreshortening. He carries no bag in his hands: his two original orange shoulder straps sit properly over both shoulders and the bag hangs centered ON HIS BACK, flush to his torso, lower edge around waist/upper hip. Show the complete outside of the bag through the side-rear camera angle, retain natural modest perspective and do not turn the bag toward the camera independently of his body. Keep original cobalt blue panels, orange body perimeter/base and original orange handle and shoulder straps, upper neon-lime rounded rectangular zip pocket with tiny white label in its lower-right spot, lower blue pocket and small centered orange pouch with lime flap and single orange snap, accurate proportions. The body scale stays realistic: width about his back width minus the arms, height about from mid-shoulder blades to upper hips. Both head and shoes inside the portrait. No other person, no text overlays, no invented straps, no extra bag or bag swinging sideways.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 No.8029 블루라임의 파랑과 주황 테두리, 연두색 상단 포켓, 흰 사각 라벨, 파란 아래 포켓 위의 연두 덮개와 주황 스냅, 주황 손잡이와 끈을 확인했습니다. 젊은 성인 모델 등이 움직이는 방향을 따라 가방이 놓이고 양쪽 어깨끈이 몸에 닿습니다. 외부 치수 27 × 39 × 14 cm에 비춰 가방과 상체의 비율을 봤습니다.",
+      "generatedSha256": "d7eff663867fdf2393891106f4427612d12857c318f4b2897edf56873d791fbe"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-24/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-24/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-24/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-24/accepted-images.json"
+}

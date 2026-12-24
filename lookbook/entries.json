@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-24-everyday-1211",
+    "date": "2026-12-24",
+    "category": "everyday",
+    "title": "빵집 창가에서",
+    "model": "1211",
+    "color": "핑크",
+    "productId": "coupang-6c251867ca1551fd",
+    "scene": "회색 패딩에 분홍 백팩을 메고 빵집 진열창을 봐요.",
+    "alt": "AI 착용 연출. 분홍색 No.1211 백팩을 등에 메고 빵집 앞에 서 있는 모습.",
+    "image": "/assets/lookbook/2026-12-24-everyday-1211.webp",
+    "thumbnail": "/assets/lookbook/2026-12-24-everyday-1211-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-24-city-8029",
+    "date": "2026-12-24",
+    "category": "city",
+    "title": "돌기둥이 늘어선 길",
+    "model": "8029",
+    "color": "블루라임",
+    "productId": "coupang-eb0e638e682ff1ab",
+    "scene": "청재킷에 파란 백팩을 메고 기둥 사이를 걸어요. 연두색 앞주머니가 눈에 띄어요.",
+    "alt": "AI 착용 연출. 파란색과 연두색 No.8029 백팩을 양어깨에 메고 돌기둥 옆을 걷는 전신 모습.",
+    "image": "/assets/lookbook/2026-12-24-city-8029.webp",
+    "thumbnail": "/assets/lookbook/2026-12-24-city-8029-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-23-everyday-0423",
     "date": "2026-12-23",
     "category": "everyday",
