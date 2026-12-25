@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-25",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-25T09:02:03.668+09:00",
+    "scheduledAt": "2026-12-25T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-25/deployment.json",
+  "baselineCommit": "3a0b3f801971819db65a87384990ab1fa280f6fe",
+  "baselineEvidence": "backups/lookbook-2026-12-25/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-25/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-25/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-25-travel-9018",
+      "date": "2026-12-25",
+      "category": "travel",
+      "title": "등대가 보이는 바닷길",
+      "model": "9018",
+      "color": "스카이블루",
+      "productId": "coupang-31a073e472204da7",
+      "scene": "빨간 목도리를 두르고 바닷가를 걸어요. 하늘색 백팩은 한 손에 들었어요.",
+      "alt": "AI 착용 연출. 남색 코트에 빨간 목도리를 두른 여성이 스카이블루 No.9018 백팩의 파란 손잡이를 쥐고 바닷가를 걷는 모습.",
+      "image": "/assets/lookbook/2026-12-25-travel-9018.webp",
+      "thumbnail": "/assets/lookbook/2026-12-25-travel-9018-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "seaside walking portrait with a hand-carried backpack",
+        "angle": "front",
+        "framing": "full-body",
+        "activity": "오른손으로 파란 손잡이를 모아 쥐고 바닷가를 걷는다.",
+        "setting": "멀리 붉은 등대가 보이는 햇살 밝은 바닷길"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-25/ref-9018.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-31a073e472204da7/main-VvGuFJk55Aiv7aRChAQOURoB5PsSkN.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-31a073e472204da7",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 40페이지의 9018 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-25/generated-9018.png",
+      "prompt": "Make one photorealistic Korean street-fashion photograph for a premium Himawari winter lookbook, 1024 x 1536 portrait 2:3 full bleed. The one attached photo is the exact product reference. A fictional stylish young Korean adult woman age 24 with fresh expressive features and chin length dark straight bob is strolling toward camera on a sunny coastal promenade. Clear sea with silvery glints, straight horizon, distant out-of-focus red lighthouse at the far left; clean airy winter blue, uncluttered concrete path. She gives a relaxed small smile while looking out to the water, a little wind in her hair. Short deep navy pea coat with a wide collar over a cream sweater, red fine ribbed scarf, relaxed light washed jeans. From the FRONT, camera level and slightly off center, normal 55mm lens at the model's waist height, near full length portrait from a little above her head to mid shin. Crisp editorial focus on bag, face and hand, delicate winter sun on natural skin. Keep the entire bag inside the frame.\nShe carries just the referenced No.9018 Sky Blue backpack by its paired short blue handles IN her right hand (picture left). Relaxed straight arm at her side. Her fingers visibly curl around BOTH short handles together in a single believable grip with gravity pulling them taut. Backpack hangs vertically right beside the outside of her right thigh at natural arm's length, top near fingertips, bottom just below knee, close enough to graze her jeans; leave the bag clear of her leg. Front faces camera naturally. Long shoulder straps fall behind the bag, no straps on her shoulders or crossing her body. Her free hand in coat pocket. Use the exact 28 cm wide, 40 cm tall, 17 cm deep product at real scale on a 167 cm woman. Maintain the powder sky-blue top trim and patch pocket with flap, warm ivory body, true royal blue short handles mounted via light metal rings and cross-stitched ivory tabs, blue side pockets, navy bottom strip, slim horizontal cream zip above the flap, two slim ivory vertical buckle straps with silver hardware on the flap, and tiny centered ivory rectangular Himawari patch as in the attached photo. Preserve exact construction, hardware placement and scale. No redesign, enlarged logo, extra pockets, tags, text overlay, other people, other bags, fisheye or tilted horizon.",
+      "fidelityReviewed": true,
+      "fidelityReview": "젊은 성인 여성의 머리부터 신발까지 보이는 정면 사진이다. 손가락으로 파란 손잡이를 감쌌고 양쪽 연결 고리로 힘이 실린다. 가방 몸판이 오른쪽 허벅지 옆에 곧게 내려오며 바닥은 무릎 아래에 놓인다. 빈 어깨끈은 앞면을 가로지르지 않는다. 화면 너비 약 27%를 차지하고 몸판의 높이가 인물 키의 약 4분의 1로 외부 치수 28 × 40 × 17cm와 비교해 자연스럽다. 원본의 크림색 몸판과 하늘색 덮개, 가로 지퍼, 밝은 버클 두 개, 중앙의 작은 사각 로고와 짙은 파란 밑단을 대조했다. 작은 라벨의 아래 글씨는 선명하게 읽히지 않는다.",
+      "generatedSha256": "3b1ea475492c925725f130919b7709eb1e7d09375ec20030dc7175b13a3fd808"
+    },
+    {
+      "id": "2026-12-25-city-1010",
+      "date": "2026-12-25",
+      "category": "city",
+      "title": "창가에서 고른 LP",
+      "model": "1010",
+      "color": "카키",
+      "productId": "coupang-3d4fbf39120dea6f",
+      "scene": "카키색 백팩을 멘 채 진열대에서 LP 한 장을 꺼내 표지를 살펴봐요.",
+      "alt": "AI 착용 연출. 적갈색 골덴 재킷에 카키색 No.1010 백팩을 양쪽 어깨에 멘 남성이 창가에서 LP 표지를 보는 모습.",
+      "image": "/assets/lookbook/2026-12-25-city-1010.webp",
+      "thumbnail": "/assets/lookbook/2026-12-25-city-1010-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close candid record shop portrait with both shoulder straps in use",
+        "angle": "rear-three-quarter-right",
+        "framing": "head-to-hips",
+        "activity": "양쪽 어깨에 백팩을 메고 음반 표지를 두 손으로 들어 살핀다.",
+        "setting": "창으로 빛이 들어오는 작은 음반 가게의 나무 진열대"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-25/ref-1010.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-3d4fbf39120dea6f/main-7eLzz0VGYkIX3KVApCVQWErMCnTqwM.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-3d4fbf39120dea6f",
+      "dimensionsCm": [
+        33,
+        45,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 50페이지의 1010 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-25/generated-1010.png",
+      "prompt": "One candid naturalistic editorial portrait photo, 2:3 vertical 1024 x 1536, for the winter Himawari LookBook. Use the attached original product reference for the exact olive khaki backpack, not for pose or background. A fictional fashionable young Korean adult man about 25 with clean youthful features, short textured black hair, a rust red corduroy work jacket over a white crewneck and washed dark trousers, is browsing vinyl records at a small independent record shop. Capture a genuine calm moment: he is looking down in profile at the top of a square record sleeve he is lifting a few inches from a waist-high row of LPs on his RIGHT. Show vinyl bins to the right, another record tucked in a wooden shelf behind, warm wood, oblique soft window light with amber highlights, no readable album title or signage. Camera at shoulder height, standing slightly behind him and to his right about 28 degrees from his back, level 50 mm lens. Intimate portrait with whole head and profile visible, framed down to just below hips. Natural shoulders, forearms reaching gently forward and away from bag. His body almost upright. Keep his bag and his profile the two sharp focal points; tiny film grain, softly defocused background, true natural clothing texture. \nHe wears ONE No.1010 backpack entirely ON HIS BACK using BOTH original black padded shoulder straps. The two straps follow the shoulders into the back panel with natural load and contact shadows. The backpack sits centered flat against his back, its main body from a little below the shoulder line to belt/upper hips, its angle matches his torso exactly, no dangling off to one side. It is a tall rectangular backpack 33 cm wide by 45 cm tall by 15 cm deep on a 181 cm adult, fits within his shoulder width, keep entire bag in view including base. Match the photo exactly: desaturated light sage khaki woven fabric with matching khaki front flap pocket, black piping on main perimeter, black bottom edge, short black carry handles with small keeper and exactly two short black cross-stitched front tabs with dark rectangular rings. One front flap with a SMALL white rectangular Himawari patch with thin black outline centered between two black buckle straps with round studs, correct spacing and length. Keep upper panel plain, no other logos, charms, pocket or zips. No bag in hands, no chest strap, no cutouts or collage, no mirror, no extra people, no captions, no extreme lens perspective.",
+      "fidelityReviewed": true,
+      "fidelityReview": "젊은 성인 남성의 옆얼굴과 양손에 든 음반, 등 쪽 가방 전체가 보인다. 검은 어깨끈 두 줄이 어깨선을 따르고 오른쪽 아래 끈이 팔 뒤로 이어진다. 몸판이 재킷에 닿아 있고 위는 어깨선 아래, 밑단은 허리 부근이다. 화면 너비 약 39%로 어깨 폭 안에 들어오며 세로로 긴 몸판과 인물의 비율을 외부 치수 33 × 45 × 15cm와 비교했다. 원본의 연한 카키색과 검은 테두리, 손잡이 고리와 네모난 고정 탭, 덮개 앞주머니의 검은 버클 두 개와 중앙의 검은 테 흰 로고를 확인했다. 실내 빛에서 원본보다 약간 따뜻한 색으로 보인다.",
+      "generatedSha256": "179b997c35a178c02948f0486742cddbcdcadce4ee266cc613d246c61638cde6"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-25/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-25/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-25/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-25/accepted-images.json"
+}

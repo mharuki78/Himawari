@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-25-travel-9018",
+    "date": "2026-12-25",
+    "category": "travel",
+    "title": "등대가 보이는 바닷길",
+    "model": "9018",
+    "color": "스카이블루",
+    "productId": "coupang-31a073e472204da7",
+    "scene": "빨간 목도리를 두르고 바닷가를 걸어요. 하늘색 백팩은 한 손에 들었어요.",
+    "alt": "AI 착용 연출. 남색 코트에 빨간 목도리를 두른 여성이 스카이블루 No.9018 백팩의 파란 손잡이를 쥐고 바닷가를 걷는 모습.",
+    "image": "/assets/lookbook/2026-12-25-travel-9018.webp",
+    "thumbnail": "/assets/lookbook/2026-12-25-travel-9018-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-25-city-1010",
+    "date": "2026-12-25",
+    "category": "city",
+    "title": "창가에서 고른 LP",
+    "model": "1010",
+    "color": "카키",
+    "productId": "coupang-3d4fbf39120dea6f",
+    "scene": "카키색 백팩을 멘 채 진열대에서 LP 한 장을 꺼내 표지를 살펴봐요.",
+    "alt": "AI 착용 연출. 적갈색 골덴 재킷에 카키색 No.1010 백팩을 양쪽 어깨에 멘 남성이 창가에서 LP 표지를 보는 모습.",
+    "image": "/assets/lookbook/2026-12-25-city-1010.webp",
+    "thumbnail": "/assets/lookbook/2026-12-25-city-1010-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-24-everyday-1211",
     "date": "2026-12-24",
     "category": "everyday",
