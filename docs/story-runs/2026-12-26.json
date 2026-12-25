@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-26T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-26T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "0519694ef27d3a8543f6285194e188ae36152166",
@@ -85,8 +85,17 @@
           "fidelityNotes": "실제 상품 원본에서 남색 손잡이와 흰 띠, 모자 장식과 로고, 빨간 끈이 달린 흰 지퍼와 밑단을 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2797
+      "publicationStatus": "verified",
+      "bodyChars": 2797,
+      "publication": {
+        "publishedAt": "2026-12-25T23:27:09.138Z",
+        "modifiedAt": "2026-12-25T23:27:09.138Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "articleSha256": "70cd7db3a470ce112b5a677157cfa23674d89ee43ffe3a456a3f3d670dffdb20"
+      }
     },
     {
       "model": "No.194L",
@@ -160,8 +169,17 @@
           "fidelityNotes": "원본의 연보라 몸판과 끈, 앞주머니의 라벨과 회베이지색 장식, 고리와 손잡이 및 세로 비율을 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2900
+      "publicationStatus": "verified",
+      "bodyChars": 2900,
+      "publication": {
+        "publishedAt": "2026-12-25T23:27:09.138Z",
+        "modifiedAt": "2026-12-25T23:27:09.138Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "articleSha256": "2fdbf992361782f00e2a8bbefe7f430ad40b8dd36f07f525478cbfec5e24e31e"
+      }
     },
     {
       "model": "No.9018",
@@ -235,8 +253,17 @@
           "fidelityNotes": "원본의 베이지색 손잡이와 끈, 검은 버클 두 개, 로고, 가로 지퍼와 주머니의 비율을 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2898
+      "publicationStatus": "verified",
+      "bodyChars": 2898,
+      "publication": {
+        "publishedAt": "2026-12-25T23:27:09.138Z",
+        "modifiedAt": "2026-12-25T23:27:09.138Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-26/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-26/first-deployment-history.json",
+        "articleSha256": "2985b4897758b64b5574d6851715342d4773f750d0150a74fbaf66ae97cc8e31"
+      }
     }
   ]
 }
