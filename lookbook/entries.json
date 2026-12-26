@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-26-travel-1084h",
+    "date": "2026-12-26",
+    "category": "travel",
+    "title": "전망대에서 본 빨간 케이블카",
+    "model": "1084H",
+    "color": "옐로우",
+    "productId": "coupang-fb74cee47de70239",
+    "scene": "남색 코트 위에 노란 백팩을 멨어요. 전망대 난간에 팔을 얹고 하늘을 올려다봐요.",
+    "alt": "AI 착용 연출. 노란색 No.1084H 백팩을 양쪽 어깨에 멘 여성이 난간에 기대어 웃는 옆모습. 눈 덮인 산 위로 빨간 케이블카가 지나간다.",
+    "image": "/assets/lookbook/2026-12-26-travel-1084h.webp",
+    "thumbnail": "/assets/lookbook/2026-12-26-travel-1084h-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-26-everyday-188l",
+    "date": "2026-12-26",
+    "category": "everyday",
+    "title": "사진 찍을 땐 브이",
+    "model": "188L",
+    "color": "블랙",
+    "productId": "coupang-4efcb6a5f2ae7b88",
+    "scene": "검은 백팩을 무릎에 세우고 카메라를 보며 활짝 웃어요.",
+    "alt": "AI 착용 연출. 파란 커튼 앞에 앉은 남성이 무릎에 올린 검은색 No.188L 백팩 옆을 한 손으로 잡고 다른 손으로 브이를 그리는 모습.",
+    "image": "/assets/lookbook/2026-12-26-everyday-188l.webp",
+    "thumbnail": "/assets/lookbook/2026-12-26-everyday-188l-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-25-travel-9018",
     "date": "2026-12-25",
     "category": "travel",

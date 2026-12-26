@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-26",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-26T08:58:55.526+09:00",
+    "scheduledAt": "2026-12-26T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-26/deployment.json",
+  "baselineCommit": "46745afca4571a85921e90bdfe43e60e09f8f80f",
+  "baselineEvidence": "backups/lookbook-2026-12-26/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-26/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-26/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-26-travel-1084h",
+      "date": "2026-12-26",
+      "category": "travel",
+      "title": "전망대에서 본 빨간 케이블카",
+      "model": "1084H",
+      "color": "옐로우",
+      "productId": "coupang-fb74cee47de70239",
+      "scene": "남색 코트 위에 노란 백팩을 멨어요. 전망대 난간에 팔을 얹고 하늘을 올려다봐요.",
+      "alt": "AI 착용 연출. 노란색 No.1084H 백팩을 양쪽 어깨에 멘 여성이 난간에 기대어 웃는 옆모습. 눈 덮인 산 위로 빨간 케이블카가 지나간다.",
+      "image": "/assets/lookbook/2026-12-26-travel-1084h.webp",
+      "thumbnail": "/assets/lookbook/2026-12-26-travel-1084h-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "winter environmental portrait",
+        "angle": "slightly low rear three-quarter with left-facing profile",
+        "framing": "mid-thigh up, off-center with open sky on the left",
+        "activity": "난간에 팔을 얹고 고개를 살짝 들어 웃는다.",
+        "setting": "눈 덮인 산과 빨간 케이블카가 보이는 야외 전망대"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-26/source-166.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-fb74cee47de70239/main-fIbvxDkaMc6IDsoriGGZR5AZXFDTEv.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-fb74cee47de70239",
+      "dimensionsCm": [
+        28.5,
+        39,
+        12
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-26/generated-1084H.png",
+      "prompt": "Make one new ORIGINAL photorealistic Korean winter street-fashion lookbook photo, 1024 × 1536, portrait 2:3 full bleed. Use the supplied real studio product photo as the strict identity reference ONLY for the backpack. A stylish fictional young adult Korean woman age 24 with short dark bob tucked behind her ear, a few loose hairs in the breeze, navy wool cropped pea jacket and cream wide cord trousers, is standing relaxed at a brushed steel railing above snowy pine ridges, both hands comfortably resting ahead on the rail. She looks slightly up to the left at a tiny single red cable car passing over distant snow covered slopes in the upper left, with an easy delighted smile in real profile. Luminous crisp blue sky, a fine cable line far from her face. Modern, aspirational but candid Korean travel editorial with tactile fabric, clear bright winter sunshine and natural color. Keep her entire head with space above, off-center to the right. Low hip-height camera looking slightly up from just to her left behind her, 25 degrees away from straight rear, 45mm lens, framed from mid-thigh up, horizon level. Show the whole back and bag, and her beautiful expressive profile without twisting her neck. The camera sees the broad front panel of the bag worn ON HER BACK. Foreground uncluttered. Preserve exact normal real backpack size 28.5 cm wide × 39 cm tall × 12 cm deep, around 30% of frame height. The pack sits flat and centered against her mid-back, top below her shoulders, bottom near her waist. BOTH yellow padded shoulder straps snugly over her shoulders, around each arm to brown webbing at each lower side connection. Real weight, tension, foreshortening and contact with coat. Exactly match the reference: warm golden mustard yellow tall boxy backpack, softly squared corners, brown bottom trim strip, brown short handle with tan keeper and two vertical brown anchor tabs framing a single small round tan stitched Himawari patch near the upper center, yellow side sleeve, dark perimeter piping, large plain yellow low front pocket with narrow folded top welt over horizontal zip, long slender tan pull on viewer left. Preserve the actual logo, material and proportions. No other logos, no invented pockets or straps, no hands holding the bag, no scarf draped over it, no other people, no labels, captions, frames or watermarks.",
+      "fidelityReviewed": true,
+      "fidelityReview": "제품 원본과 출력 전체를 직접 비교했다. 노란 몸판의 각진 윤곽과 갈색 밑단, 손잡이와 고리, 둥근 로고 패치, 앞주머니 가로 덮개와 왼쪽 지퍼 끈, 옆주머니를 확인했다. 원본 오른쪽 아래의 본체 지퍼 손잡이는 이 각도에서 뚜렷하지 않다. 젊은 성인 모델의 두 어깨에 노란 끈이 걸리고, 왼팔 아래로 갈색 끈이 이어진다. 가방이 등판을 따라 허리에 닿고 손잡이는 목 뒤에 걸리지 않는다. 가방 몸판이 화면 높이의 약 31%이며 어깨보다 좁다. 28.5 × 39 × 12 cm 제품을 멘 모습으로 비율과 난간에 기댄 팔, 옆얼굴의 방향이 자연스럽다.",
+      "generatedSha256": "49a7d13e0e4940cdb7a9f5336314078f97d5dba2bb75d572047b518820b7dc6f"
+    },
+    {
+      "id": "2026-12-26-everyday-188l",
+      "date": "2026-12-26",
+      "category": "everyday",
+      "title": "사진 찍을 땐 브이",
+      "model": "188L",
+      "color": "블랙",
+      "productId": "coupang-4efcb6a5f2ae7b88",
+      "scene": "검은 백팩을 무릎에 세우고 카메라를 보며 활짝 웃어요.",
+      "alt": "AI 착용 연출. 파란 커튼 앞에 앉은 남성이 무릎에 올린 검은색 No.188L 백팩 옆을 한 손으로 잡고 다른 손으로 브이를 그리는 모습.",
+      "image": "/assets/lookbook/2026-12-26-everyday-188l.webp",
+      "thumbnail": "/assets/lookbook/2026-12-26-everyday-188l-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "direct flash self-portrait booth",
+        "angle": "front eye-level",
+        "framing": "centered seated portrait from head to knees",
+        "activity": "무릎 위에 세운 백팩 옆을 잡고 얼굴 옆으로 브이를 그린다.",
+        "setting": "청록색 주름 커튼 앞 셀프 사진관"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-26/source-137.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4e742056-98a1-4bb6-a43c-7220963eef84/main-xBR9EEBlKpEohLd9gHDRXGBBlIMZPQ.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4efcb6a5f2ae7b88",
+      "dimensionsCm": [
+        28,
+        39,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 57페이지의 188L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-26/generated-188L.png",
+      "prompt": "Create ONE full-bleed 1024 by 1536 vertical 2:3 realistic contemporary Korean fashion editorial photograph, as if taken in a self-portrait photo booth. Use the attached real catalog product image as an exact visual constraint for the bag. Direct eye-level portrait, 55mm, square-on, close seated crop from air just above the head to just below the knees, one person centered. Backdrop only a softly pleated turquoise-blue studio curtain, light restrained direct flash, film grain, crisp details and rich blacks. A stylish, clearly young adult Korean man age 24, tousled black hair swept off the eyes, warm open grin toward lens, simple silver stud, light heather gray ribbed crewneck sweater with a wide cobalt stripe across the upper sleeves, loose indigo jeans. He sits comfortably upright with thighs level, knees close, at ease. One hand beside his cheek makes a playful small V sign, his other hand gently steadies the side edge of the backpack. Natural shoulders, anatomically correct hands. He has set the reference black backpack upright on his lap, front facing camera. Gravity: its flat base is visibly resting on top of BOTH denim thighs, close to his abdomen, knees visible beyond lower corners; its back and padded shoulder straps lie between him and bag. It is NOT worn on his front and does not hang from his neck. Show his whole expressive face, neck, shoulders, the ENTIRE black bag from its handles to base and clear contact with his lap. Preserve real scale 28 cm width by 39 cm body height by 15 cm depth, top at mid chest, narrower than shoulders. Leave both front buckles and logo clear. Exactly the matte black rectangular Himawari backpack in the reference, gently rounded square top corners, double short black web handles with keeper, two black rectangular rings on cross-stitched black anchor tabs and twin slender black zipper pulls between them at the top center, broad projecting lower pocket with rounded foldover flap, small subtle tonal rectangular embossed black Himawari label in its center and two slender black vertical tab straps secured by two black traditional metal pin buckles. Reproduce the real stitching, smooth nylon fabric and dark hardware with clear detail in shadows. No bright lettering or extra features, no interfering props or additional people, no collages, borders, text overlays, date stamps or watermarks.",
+      "fidelityReviewed": true,
+      "fidelityReview": "제품 원본과 출력 전체를 직접 비교했다. 검은 직사각 몸판과 짧은 손잡이, 교차 박음질이 있는 두 연결부, 위쪽 지퍼 끈 한 쌍, 둥근 모서리의 앞주머니 덮개와 검은 사각 로고, 핀 버클 두 개, 옆주머니가 보인다. 원본은 사선, 출력은 정면이어서 등판 쪽 어깨끈은 가려진다. 젊은 성인 모델의 가슴에 끈이 걸리지 않고 두 허벅지가 바닥을 받친다. 왼손이 옆만 짚어 버클을 가리지 않는다. 얼굴 옆 오른손과 팔의 연결도 자연스럽다. 몸판이 화면 높이의 약 42%이며 어깨보다 폭이 좁아 28 × 39 × 15 cm 크기에 비춰 무리가 없다.",
+      "generatedSha256": "e17942f5624fb09b5fdbb1fc8b469d3db270e01e81124388309dfd42bfc29c5c"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-26/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-26/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-26/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-26/accepted-images.json"
+}
