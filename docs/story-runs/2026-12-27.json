@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-27T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-27T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "816c680e1b6d4b170dfb5a597c4a97bd3d594317",
@@ -85,8 +85,17 @@
           "fidelityNotes": "실제 상품 정면 원본에서 윗부분의 검은 띠, 손잡이 밑동의 장식과 작은 검은 탭, 양옆 지퍼 끝과 앞주머니, 갈색 바닥을 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2751
+      "publicationStatus": "verified",
+      "bodyChars": 2751,
+      "publication": {
+        "publishedAt": "2026-12-26T23:28:49.865Z",
+        "modifiedAt": "2026-12-26T23:28:49.865Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "articleSha256": "a05f179e610f381ac20c5d35283cbdf8efd02470d9c3b55b57c711306e017fde"
+      }
     },
     {
       "title": "신발 끈을 묶으려고 숙이면 백팩이 목 쪽으로 밀려올 때",
@@ -160,8 +169,17 @@
           "fidelityNotes": "실제 상품의 검은 손잡이, 베이지색 윗면, 가로 지퍼와 검은 둥근 테두리, 로고, 아래쪽 두 손잡이와 옆주머니를 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2824
+      "publicationStatus": "verified",
+      "bodyChars": 2824,
+      "publication": {
+        "publishedAt": "2026-12-26T23:28:49.865Z",
+        "modifiedAt": "2026-12-26T23:28:49.865Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "articleSha256": "699b5937304913396ea5a1573dfb915a7629acafd4638b1ba55510333559e2b0"
+      }
     },
     {
       "title": "백팩을 보관할 때 앞주머니에도 종이를 채워야 할까",
@@ -235,8 +253,17 @@
           "fidelityNotes": "정면 원본에서 검은 어깨끈과 고정 부품, 손잡이와 로고, 좌우 지퍼가 가운데로 휘는 방향, 옆면의 검은 띠와 주머니 사이 간격을 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2970
+      "publicationStatus": "verified",
+      "bodyChars": 2970,
+      "publication": {
+        "publishedAt": "2026-12-26T23:28:49.865Z",
+        "modifiedAt": "2026-12-26T23:28:49.865Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-27/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-27/first-deployment-history.json",
+        "articleSha256": "b8a8457635f491558e153009ca27f5dd0625f8b408a304f1138f11665b4f304b"
+      }
     }
   ]
 }
