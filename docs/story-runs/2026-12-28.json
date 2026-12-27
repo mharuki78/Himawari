@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-28T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-28T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "1c318e7d1e6046fd0142b5cc6b411b9cb946861f",
@@ -85,8 +85,17 @@
           "fidelityNotes": "제품 목록의 No.9001 원본에서 네모난 라벨, 분홍 손잡이와 어깨끈, 앞면 지퍼와 옆주머니 위치를 확인하고 제조사 카탈로그 62쪽 기준 외부 치수를 대조했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2856
+      "publicationStatus": "verified",
+      "bodyChars": 2856,
+      "publication": {
+        "publishedAt": "2026-12-27T23:26:54.278Z",
+        "modifiedAt": "2026-12-27T23:26:54.278Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "articleSha256": "902ccb8fb0b32f6bc913c5d4f29b92ec68c9c1b55bae6354100533a5d392863f"
+      }
     },
     {
       "id": "backpack-shirt-hem-rides-up",
@@ -160,8 +169,17 @@
           "fidelityNotes": "원본에서 초록색 손잡이와 검은 고정띠, 양어깨 끈, 로고 표식, 전면과 측면 포켓, 밑단 비율을 확인했다. 제조사 카탈로그 35쪽 기준 28 × 40 × 17cm와 대조했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2960
+      "publicationStatus": "verified",
+      "bodyChars": 2960,
+      "publication": {
+        "publishedAt": "2026-12-27T23:26:54.278Z",
+        "modifiedAt": "2026-12-27T23:26:54.278Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "articleSha256": "c2d8e8fb6d55ea81bcba34a27a65c3b51ecffa4df73bd0aaa0b5645e76079c95"
+      }
     },
     {
       "id": "backpack-loose-coin-behind-lining",
@@ -235,8 +253,17 @@
           "fidelityNotes": "원본에서 둥근 패치와 손잡이, 넓은 앞주머니, 본체 지퍼 위치, 갈색 바닥과 양쪽 끈을 확인했다. 제품 정보의 제조사 카탈로그 26쪽 외부 크기 28.5 × 39 × 12cm를 대조했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2856
+      "publicationStatus": "verified",
+      "bodyChars": 2856,
+      "publication": {
+        "publishedAt": "2026-12-27T23:26:54.278Z",
+        "modifiedAt": "2026-12-27T23:26:54.278Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-28/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-28/first-deployment-history.json",
+        "articleSha256": "d2cfe62b568dd6a7085992443a843397949ba29f507a26cc275d90e2c4559b1e"
+      }
     }
   ]
 }
