@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-27-city-0515",
+    "date": "2026-12-27",
+    "category": "city",
+    "title": "자판기 앞에서",
+    "model": "0515",
+    "color": "블랙",
+    "productId": "coupang-10dad798410970bf",
+    "scene": "빨간 패딩에 검은 백팩을 멨어요. 자판기 불빛에 가방이 반짝여요.",
+    "alt": "AI 착용 연출. 빨간 패딩 위에 검은색 No.0515 백팩을 양쪽 어깨에 멘 남성이 웃으며 자판기 버튼을 누르는 모습.",
+    "image": "/assets/lookbook/2026-12-27-city-0515.webp",
+    "thumbnail": "/assets/lookbook/2026-12-27-city-0515-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-27-everyday-1027",
+    "date": "2026-12-27",
+    "category": "everyday",
+    "title": "노란 튤립 한 다발",
+    "model": "1027",
+    "color": "스카이블루",
+    "productId": "coupang-9cdc76b7386ab4a2",
+    "scene": "꽃집에서 나오며 노란 튤립을 내려다봐요. 오른손엔 하늘색 백팩을 들었어요.",
+    "alt": "AI 착용 연출. 꽃집을 나서는 여성이 왼팔에 노란 튤립을 안고 오른손으로 스카이블루 No.1027 백팩의 분홍색 손잡이를 잡은 전신 모습.",
+    "image": "/assets/lookbook/2026-12-27-everyday-1027.webp",
+    "thumbnail": "/assets/lookbook/2026-12-27-everyday-1027-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-26-travel-1084h",
     "date": "2026-12-26",
     "category": "travel",

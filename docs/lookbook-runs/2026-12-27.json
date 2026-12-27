@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-27T09:00:44.905+09:00",
+    "scheduledAt": "2026-12-27T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-27/deployment.json",
+  "baselineCommit": "28fa9f0f8dea524b2b23bb8b01e57d9dff1df729",
+  "baselineEvidence": "backups/lookbook-2026-12-27/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-27/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-27/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-27-city-0515",
+      "date": "2026-12-27",
+      "category": "city",
+      "title": "자판기 앞에서",
+      "model": "0515",
+      "color": "블랙",
+      "productId": "coupang-10dad798410970bf",
+      "scene": "빨간 패딩에 검은 백팩을 멨어요. 자판기 불빛에 가방이 반짝여요.",
+      "alt": "AI 착용 연출. 빨간 패딩 위에 검은색 No.0515 백팩을 양쪽 어깨에 멘 남성이 웃으며 자판기 버튼을 누르는 모습.",
+      "image": "/assets/lookbook/2026-12-27-city-0515.webp",
+      "thumbnail": "/assets/lookbook/2026-12-27-city-0515-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "해 질 무렵 자판기 조명으로 가방 표면과 옆얼굴을 비춘 거리 인물 사진",
+        "angle": "등 뒤에서 오른쪽 옆얼굴과 버튼을 누르는 손이 함께 보이는 사선",
+        "framing": "머리부터 허벅지 위까지 가까이 담고 가방이 화면 가로의 절반가량을 차지한다.",
+        "activity": "자판기에 진열된 음료를 바라보며 오른손 검지로 버튼을 누른다.",
+        "setting": "겨울 저녁 눈이 조금 남은 길가의 음료 자판기"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-27/source-76.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-10dad798410970bf/main-JUU6EvaLxLj5Ib5vCscwlsIbRhiwyg.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-10dad798410970bf",
+      "dimensionsCm": [
+        35,
+        46,
+        18
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 4페이지의 0515 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-27/generated-0515.png",
+      "prompt": "Use this studio product photo as a strict physical reference for the exact backpack in one NEW photorealistic Korean street-fashion lookbook photograph, vertical 2:3 full bleed 1024x1536. Cinematic candid, magazine-quality natural skin texture. No panels, no overlaid text. \nAt blue hour on a winter evening in Seoul, a stylish fictional 24-year-old Korean man with tousled dark hair, bright friendly grin seen in profile, in an unbranded vivid tomato-red high-neck sporty padded jacket without hood and washed dark jeans, choosing a drink at a luminous outdoor vending machine. Close street portrait from just above his head to the upper thighs, no missing head or cut-off bag, level camera, normal lens. We see his back turned about 25 degrees towards the machine at frame RIGHT, his face in clean smiling right profile looking at a row of drinks, one right index finger touching a selection button. Soft glowing drink colors occupy a slim strip on the right, deep cobalt dusk on left, no other people, no legible signs. White side-light and soft on-camera fill clearly shape black fabric and seam detail. \nHero is the EXACT reference Himawari No.0515 BLACK 35 cm wide x 46 high x 18 deep, full-size but normal human backpack on 180cm adult, occupying about 44 percent of frame width. Naturally worn on both shoulders, straps bear weight against the jacket, backpack centered flush against spine from below shoulders to belt level. No gap, no excessive tilt, nothing blocking bag. Show its entire front almost straight-on. Preserve this soft slightly shiny crinkled nylon silhouette, gathered drawstring neck with small ruched grab loop, twin dark drawcords, curved seams, smooth wide black front with small true white \"Himawari\" and tiny \"EST.2010\" under it, side pockets, two small bottom tabs and single black matching clipped oblong zip pouch hanging along the viewer RIGHT upper side exactly as in reference. Reproduce hardware and logo placement faithfully. No extra buckles, logo patches, straps across front, patterns or extra bags. Realistic anatomy, realistic load, texture and scale.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 원본과 생성본 전체 및 가방 확대 화면을 직접 비교했다. 검은 원단의 광택과 위쪽 주름, 조임끈 두 줄과 짧은 손잡이, 전면 흰색 Himawari 로고와 그 아래 작은 글씨, 양옆 주머니, 오른쪽에 걸린 검은 파우치 한 개와 하단 탭 두 개를 확인했다. 작은 파우치의 세부 글자는 기울어져 선명하지 않다. 35 × 46 × 18cm 외형과 어깨 폭을 대조했다. 젊은 성인 남성의 양쪽 어깨에 넓은 끈이 걸리고 가방 중심은 등 가운데에 있다. 밑단이 패딩 끝보다 살짝 높고 몸통과 맞닿아 있다. 손가락이 버튼에 닿고 오른팔이 가방을 가리지 않는다. 옆얼굴의 표정과 자세가 자연스럽다.",
+      "generatedSha256": "e795b7af5c9b542e70031796ce009c12f9998cda8301443449208d53807ca0c1"
+    },
+    {
+      "id": "2026-12-27-everyday-1027",
+      "date": "2026-12-27",
+      "category": "everyday",
+      "title": "노란 튤립 한 다발",
+      "model": "1027",
+      "color": "스카이블루",
+      "productId": "coupang-9cdc76b7386ab4a2",
+      "scene": "꽃집에서 나오며 노란 튤립을 내려다봐요. 오른손엔 하늘색 백팩을 들었어요.",
+      "alt": "AI 착용 연출. 꽃집을 나서는 여성이 왼팔에 노란 튤립을 안고 오른손으로 스카이블루 No.1027 백팩의 분홍색 손잡이를 잡은 전신 모습.",
+      "image": "/assets/lookbook/2026-12-27-everyday-1027.webp",
+      "thumbnail": "/assets/lookbook/2026-12-27-everyday-1027-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "자연광 아래 꽃집 문과 길을 함께 담은 걸음 사진",
+        "angle": "앞에서 걷는 방향을 살짝 비스듬히 바라본 시선",
+        "framing": "머리부터 두 신발과 바닥의 그림자까지 담은 전신. 가방이 화면 왼쪽 아래 가로의 약 4분의 1을 차지한다.",
+        "activity": "꽃다발을 왼팔에 안고 오른손으로 가방의 짧은 손잡이를 모아 든 채 한 걸음 내딛는다.",
+        "setting": "햇살이 드는 연녹색 꽃집 문 앞 보도"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-27/source-60.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-9cdc76b7386ab4a2/main-pwy9tlwUztV1eovTA58aYPOHt6u71G.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-9cdc76b7386ab4a2",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 28페이지의 1027 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-27/generated-1027.png",
+      "prompt": "Create one new portrait 2:3, 1024 × 1536 full-bleed editorial fashion street photograph for a Korean bag lookbook using the attached studio photo as the EXACT product reference. Beautiful soft clear winter morning light, fresh color, crisp shadows, believable film texture. Full length relaxed candid of a stylish fictional young Korean woman age 23, glossy shoulder-length black hair moving lightly with her step, joyful smile and lively eyes as she glances down toward yellow tulips wrapped in brown paper tucked in her LEFT arm on viewer's RIGHT. She's stepping out of a little florist with a pale sage painted storefront and galvanized flower buckets, on a sunny stone sidewalk. Oatmeal short shearling jacket over a buttery knit, dark indigo loose straight jeans and cream trainers. Only one person. Show her entire figure from hair down to the soles of both shoes with modest margins, 85% frame height, subtle off-center composition, camera at waist height from across the pavement, near frontal three-quarter, natural effortless unposed short walking stride. No signage or text overlay.\nIn her RIGHT hand on viewer's LEFT of frame she carries the exact reference Himawari No.1027 SKY BLUE backpack by BOTH short pink top handles gathered together, fingers curled naturally, straight relaxed arm hanging beside her thigh, its weight pulling down, not swinging away, fully exposed against a simple soft background. The bag hangs vertically just outside her leg, its broad front facing camera with a little of the right side visible like the original, no hand obscuring its front. It is a normal backpack 28cm wide, 40cm tall plus short handles, 17cm deep on a 166cm adult. Bag body about a quarter of her height, top near mid-thigh, bottom below knee, not a mini purse or suitcase. Keep the padded shoulder straps tucked immediately behind bag. Exact tall squared shape, vanilla cream top panel, cream side pocket, very pale powder sky blue large lower front zip pocket and sides, blush pink base piping and short handles with two silver rivets, grey handle keeper, one slim blush pink matching vertical rounded rectangular zip pouch clipped to viewer RIGHT pink handle base and hanging over right of front pocket. Preserve subtle small original light \"Himawari\" wordmarks on top and pouch. No extra straps, handles, pouches, logos or bags. Natural hands, realistic feet, physical contact and scale. Tulips far from the bag. Keep her face and product sharp.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성본 전체 및 손잡이부터 밑단까지 확대해 대조했다. 크림색 상단과 옆주머니, 연한 하늘색 앞주머니와 수평 지퍼, 연분홍 밑단과 손잡이 두 개, 회색 고정 띠, 은색 단추, 앞에서 본 오른쪽의 분홍 파우치를 확인했다. 윗면과 파우치의 작은 로고는 위치와 옅은 색이 일치하며 아래의 작은 글씨는 판독하기 어렵다. 몸판 높이는 전신의 약 4분의 1로 28 × 40 × 17cm 외형과 어울린다. 젊은 성인 여성의 오른손이 모은 손잡이를 감싸고 가방은 손 아래 허벅지 바깥에서 무릎 아래로 곧게 내려온다. 뒤로 가린 어깨끈은 착용 장면에서 드러나지 않는다. 꽃다발과 가방이 겹치지 않고 시선과 발걸음이 자연스럽다.",
+      "generatedSha256": "f6e08e43ebfd85a051242e517bd59ecc82baa6279aea46837c3aebb49ce5148b"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-27/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-27/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-27/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-27/accepted-images.json"
+}
