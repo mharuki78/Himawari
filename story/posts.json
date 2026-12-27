@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-flat-dust-bag-width",
+    "title": "백팩 보관 주머니, 납작하게 잰 가로가 몇 cm면 될까",
+    "date": "2026-12-28",
+    "summary": "No.9001의 가로 28cm와 폭 17cm로 보관 주머니의 입구를 가늠해 봅니다. 집에 있는 백팩과 끈 한 줄로 계산값을 다시 확인하는 방법도 소개합니다.",
+    "description": "No.9001의 가로 28cm와 폭 17cm로 보관 주머니의 입구를 가늠해 봅니다. 집에 있는 백팩과 끈 한 줄로 계산값을 다시 확인하는 방법도 소개합니다.",
+    "tags": [
+      "백팩 보관",
+      "보관 주머니",
+      "가방 치수"
+    ],
+    "image": "../assets/story/backpack-flat-dust-bag-width.webp",
+    "imageAlt": "AI 연출. 나무 바닥에 분홍색과 회색이 섞인 No.9001 백팩과 납작한 흰 천 주머니를 나란히 놓은 모습",
+    "images": [
+      "../assets/story/backpack-flat-dust-bag-width.webp",
+      "../assets/story/backpack-flat-dust-bag-width-detail.webp",
+      "../assets/story/backpack-flat-dust-bag-width-reference.webp"
+    ],
+    "url": "backpack-flat-dust-bag-width.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "치수 계산 예제와 실물 대조",
+    "coreQuestion": "옆폭이 없는 보관 주머니의 가로를 백팩의 어느 둘레와 비교해야 할까?"
+  },
+  {
+    "id": "backpack-shirt-hem-rides-up",
+    "title": "백팩을 메고 걸으면 왜 셔츠 뒷자락만 올라갈까",
+    "date": "2026-12-28",
+    "summary": "셔츠 뒷자락이 허리까지 올라왔다면 백팩을 멘 직후, 걸음을 멈췄을 때, 벗는 순간을 나눠 보세요. 언제 옷이 접히느냐에 따라 손볼 곳이 달라집니다.",
+    "description": "셔츠 뒷자락이 허리까지 올라왔다면 백팩을 멘 직후, 걸음을 멈췄을 때, 벗는 순간을 나눠 보세요. 언제 옷이 접히느냐에 따라 손볼 곳이 달라집니다.",
+    "tags": [
+      "백팩 착용",
+      "셔츠",
+      "등판"
+    ],
+    "image": "../assets/story/backpack-shirt-hem-rides-up.webp",
+    "imageAlt": "AI 착용 연출. 짧은 회색 재킷 위에 No.124 그린 백팩을 양어깨로 멘 젊은 여성이 파란 셔츠 자락을 내어 입고 걷는 뒷모습",
+    "images": [
+      "../assets/story/backpack-shirt-hem-rides-up.webp",
+      "../assets/story/backpack-shirt-hem-rides-up-detail.webp",
+      "../assets/story/backpack-shirt-hem-rides-up-reference.webp"
+    ],
+    "url": "backpack-shirt-hem-rides-up.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "착용 동작을 세 장면으로 나눈 관찰기",
+    "coreQuestion": "백팩을 멜 때 접힌 셔츠와 걷는 동안 조금씩 딸려 올라가는 셔츠를 어떻게 구별할까?"
+  },
+  {
+    "id": "backpack-loose-coin-behind-lining",
+    "title": "백팩을 다 비웠는데 안감 뒤에서 동전 소리가 난다면",
+    "date": "2026-12-28",
+    "summary": "백팩을 기울일 때마다 달그락거린다면 지퍼 손잡이부터 잡아 보세요. 안감 너머로 물건이 움직일 때 천을 뜯지 않고 확인할 수 있는 범위와 수선 문의 방법을 짚습니다.",
+    "description": "백팩을 기울일 때마다 달그락거린다면 지퍼 손잡이부터 잡아 보세요. 안감 너머로 물건이 움직일 때 천을 뜯지 않고 확인할 수 있는 범위와 수선 문의 방법을 짚습니다.",
+    "tags": [
+      "백팩 수선",
+      "안감",
+      "지퍼 손잡이"
+    ],
+    "image": "../assets/story/backpack-loose-coin-behind-lining.webp",
+    "imageAlt": "AI 연출. 청회색 탁자 위에 세운 No.1084H 베이지와 동전 두 개를 놓은 흰 접시",
+    "images": [
+      "../assets/story/backpack-loose-coin-behind-lining.webp",
+      "../assets/story/backpack-loose-coin-behind-lining-detail.webp",
+      "../assets/story/backpack-loose-coin-behind-lining-reference.webp"
+    ],
+    "url": "backpack-loose-coin-behind-lining.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "증상별 수선 문답",
+    "coreQuestion": "백팩 안감 뒤에 단단한 물건이 만져질 때 어디까지 직접 확인하고 언제 수선을 맡겨야 할까?"
+  },
+  {
     "id": "backpack-s-hook-fit",
     "title": "백팩 손잡이에 맞는 S자 고리, 입구만 재면 될까",
     "date": "2026-12-27",

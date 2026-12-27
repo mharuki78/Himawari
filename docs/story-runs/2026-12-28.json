@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-28",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-28T07:59:04.079+09:00",
+    "scheduledAt": "2026-12-28T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-28T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "1c318e7d1e6046fd0142b5cc6b411b9cb946861f",
+  "publicationBaselineEvidence": "backups/story-2026-12-28/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-28.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-flat-dust-bag-width",
+      "title": "백팩 보관 주머니, 납작하게 잰 가로가 몇 cm면 될까",
+      "editorialForm": "치수 계산 예제와 실물 대조",
+      "coreQuestion": "옆폭이 없는 보관 주머니의 가로를 백팩의 어느 둘레와 비교해야 할까?",
+      "summary": "No.9001의 가로 28cm와 폭 17cm로 보관 주머니의 입구를 가늠해 봅니다. 집에 있는 백팩과 끈 한 줄로 계산값을 다시 확인하는 방법도 소개합니다.",
+      "related": "backpack-product-vs-package-size",
+      "tags": [
+        "백팩 보관",
+        "보관 주머니",
+        "가방 치수"
+      ],
+      "model": "No.9001",
+      "color": "핑크그레이",
+      "productId": "no-9001-235b690a",
+      "url": "https://himawari.co.kr/story/backpack-flat-dust-bag-width.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-flat-dust-bag-width.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-28/source-7.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-flat-dust-bag-width.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-7.jpg",
+          "role": "백팩과 보관 주머니의 가로 비교",
+          "alt": "AI 연출. 나무 바닥에 분홍색과 회색이 섞인 No.9001 백팩과 납작한 흰 천 주머니를 나란히 놓은 모습",
+          "caption": "AI 연출. 옆폭이 없는 주머니를 펼쳐 백팩과 나란히 놓았습니다. 주머니는 비교용 소품입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-9001-hero.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.9001 Pink Grey size 28 cm wide, 40 tall and 17 deep. Dusty grey mauve front upper body, soft salmon rose-pink trim, double short handles snapped together, two small gold rivets per base, tiny cream label within pink rectangle, single low front all rose zip pocket with left tan pull and pale gold teeth, pink side slip pocket, pink padded straps. True overhead wide flat lay from directly above a honey oak floor. The closed bag lies on its back, in full view on the left with handles up, front toward camera and natural straps tucked beneath. On the right a single larger EMPTY ivory cotton drawstring dust bag laid entirely flat in a wide plain rectangle with no gusset, open relaxed top hem and thin cords. The two objects are clearly separated. Raking winter sunshine and soft cast shadows, the restrained quiet of a Seoul apartment. No person.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 나란히 보며 회보라색 몸판, 분홍 앞주머니와 옆주머니, 손잡이 양쪽 리벳 두 개씩, 작은 사각 로고의 위치와 어깨끈 두 줄을 확인했다. 정면에서 본 폭과 높이가 자연스럽다. 라벨의 작은 문구나 소품 크기는 실측 근거로 쓰지 않는다.",
+          "generatedSha256": "4b03087808f7869157e46b43950e5e40206d643c9e95d37042b443f0f5e56848"
+        },
+        {
+          "image": "assets/story/backpack-flat-dust-bag-width-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-7.jpg",
+          "role": "둘레를 잴 때 포함할 앞주머니와 옆면",
+          "alt": "AI 연출. No.9001을 비스듬히 보며 분홍색 앞주머니와 옆주머니가 만나는 모서리를 확대한 모습",
+          "caption": "AI 연출. 앞주머니가 앞으로 나온 만큼 백팩을 감싸는 천도 더 필요합니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-9001-detail.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.9001 Pink Grey size 28 cm wide, 40 tall and 17 deep. Dusty grey mauve front upper body, soft salmon rose-pink trim, double short handles snapped together, two small gold rivets per base, tiny cream label within pink rectangle, single low front all rose zip pocket with left tan pull and pale gold teeth, pink side slip pocket, pink padded straps. Intimate product study at table height on a pale oak shelf. Shoot diagonally toward the right-hand corner of the closed standing backpack. TIGHT CROP centered on the lower half of the bag filling frame, showing how the front zip pouch stands out from the body, the piping line into the bottom corner and the side slip pocket. Include the floor of the shelf, terminate frame ABOVE the zipper and BELOW the badge, no handles in frame. Soft window light with warm shadows. No props or people.",
+          "generator": "imagegen",
+          "fidelityNotes": "근접 사진에서 원본과 같은 금색 지퍼와 왼쪽에 늘어진 손잡이, 분홍 테두리와 측면 포켓 높이, 오른쪽 끈 일부, 바닥 모서리의 깊이와 배색을 확인했다. 로고와 윗손잡이는 구도 밖이다.",
+          "generatedSha256": "f4f3cb3323ecbeece4503603ea6ca0f3c17c4493da9b15aa7a801ff24a7713e5"
+        },
+        {
+          "image": "assets/story/backpack-flat-dust-bag-width-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-28/source-7.jpg",
+          "role": "실제 제품 외형과 치수",
+          "alt": "실제 제품 사진. No.9001 핑크그레이의 윗손잡이와 앞주머니, 오른쪽 옆면",
+          "caption": "No.9001 핑크그레이 실제 제품 사진입니다. 외부 크기는 가로 28cm, 세로 40cm, 폭 17cm입니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/235b690a-598f-493d-a450-c422f3741cb6/main-pJg9QJNCke763hNXj5BYwDBEOh3ALB.jpg",
+          "fidelityNotes": "제품 목록의 No.9001 원본에서 네모난 라벨, 분홍 손잡이와 어깨끈, 앞면 지퍼와 옆주머니 위치를 확인하고 제조사 카탈로그 62쪽 기준 외부 치수를 대조했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2856
+    },
+    {
+      "id": "backpack-shirt-hem-rides-up",
+      "title": "백팩을 메고 걸으면 왜 셔츠 뒷자락만 올라갈까",
+      "editorialForm": "착용 동작을 세 장면으로 나눈 관찰기",
+      "coreQuestion": "백팩을 멜 때 접힌 셔츠와 걷는 동안 조금씩 딸려 올라가는 셔츠를 어떻게 구별할까?",
+      "summary": "셔츠 뒷자락이 허리까지 올라왔다면 백팩을 멘 직후, 걸음을 멈췄을 때, 벗는 순간을 나눠 보세요. 언제 옷이 접히느냐에 따라 손볼 곳이 달라집니다.",
+      "related": "backpack-knitwear-contact-check",
+      "tags": [
+        "백팩 착용",
+        "셔츠",
+        "등판"
+      ],
+      "model": "No.124",
+      "color": "그린",
+      "productId": "coupang-8b1c3c32f9737b82",
+      "url": "https://himawari.co.kr/story/backpack-shirt-hem-rides-up.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 35페이지의 124 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-shirt-hem-rides-up.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-28/source-132.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-shirt-hem-rides-up.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-132.jpg",
+          "role": "걸을 때 등과 옷자락이 보이는 착용 장면",
+          "alt": "AI 착용 연출. 짧은 회색 재킷 위에 No.124 그린 백팩을 양어깨로 멘 젊은 여성이 파란 셔츠 자락을 내어 입고 걷는 뒷모습",
+          "caption": "AI 착용 연출. 걸음을 멈췄을 때 백팩 아래로 셔츠가 얼마나 나와 있는지 보세요.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-124-hero.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.124 Green 28 cm across, 40 cm tall, 17 cm deep. Deep green almost black pine green boxy body, small black rectangular badge with tiny white Himawari, green loop handles together with black snap keeper and two black rivets per base, dark padded shoulder straps, single low pine-green outboard pocket with exposed black horizontal zip and pull at left, narrow cognac-orange brown bottom strip. Stylish candid Korean street style photograph of one young Korean adult woman aged 23 walking along a sunlit Seoul sidewalk beside a silver ribbed shop facade, early winter, straight dark bob tucked behind one ear, natural profile with a relaxed half smile looking ahead. Short charcoal wool blouson layered over an untucked pale blue oxford shirt with visible hem extending below the jacket, washed indigo wide jeans. Rear three-quarter portrait, camera just behind, nearly square to bag, head to mid thigh visible with breathing room. The green backpack worn with BOTH straps over shoulders evenly, centered on and naturally resting flush against her back, bottom near belt, shirt tails distinctly visible beneath it. Keep backpack sharp, medium size in center with nearly full front face visible. Authentic current Korean fashion editorial, directional sunlight. No other people.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 짙은 초록 몸판, 작은 검은 사각 로고, 검은 가로 지퍼와 왼쪽 손잡이, 손잡이 고정띠와 갈색 밑단을 확인했다. 젊은 성인의 양어깨에 끈이 걸리고 등 가운데에 가방이 닿는다. 몸통 대비 높이와 폭에 어색한 늘어짐이 없다.",
+          "generatedSha256": "1f83c7c523e1dab085133498c474587862d3340be0046a0c521f83f40ec7f003"
+        },
+        {
+          "image": "assets/story/backpack-shirt-hem-rides-up-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-132.jpg",
+          "role": "등판 밑선과 옷자락의 위치 비교",
+          "alt": "AI 착용 연출. No.124의 갈색 밑단과 그 아래로 보이는 회색 재킷 끝, 연한 파란색 셔츠 뒷자락",
+          "caption": "AI 착용 연출. 백팩 밑선과 재킷 끝이 가까워 두 옷이 함께 접히는지 살펴보기 좋은 차림입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-124-detail.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.124 Green 28 cm across, 40 cm tall, 17 cm deep. Deep green almost black pine green boxy body, small black rectangular badge with tiny white Himawari, green loop handles together with black snap keeper and two black rivets per base, dark padded shoulder straps, single low pine-green outboard pocket with exposed black horizontal zip and pull at left, narrow cognac-orange brown bottom strip. Tight straight rear photograph, distinctly a detail study of where the bottom of the backpack grazes an untucked powder-blue oxford shirt tail at the waist of one young Korean adult walking outdoors, short charcoal wool jacket, indigo jeans. She wears bag correctly and securely on both shoulders. Crop from halfway down the bag through upper thighs. Frame only the LOWER part of this exact bag including front pocket, thin cognac base resting naturally against lower back just at waistband and the shirt tail visible well below, gently folded once in the center and smooth to either side. Natural light, distant city blur. No head or label or handles in frame.",
+          "generator": "imagegen",
+          "fidelityNotes": "근거리 후면에서 검은 가로 지퍼와 왼쪽 손잡이, 녹색 포켓의 비율, 가는 갈색 바닥띠가 원본과 맞는다. 허리 근처에서 재킷과 맞닿고 두 옷자락이 이어진다. 위쪽 로고와 끈은 화면 밖이다.",
+          "generatedSha256": "4e6317473d177e96700321000bc2d1da5eb52933909762b4801aed09a07a3742"
+        },
+        {
+          "image": "assets/story/backpack-shirt-hem-rides-up-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-28/source-132.jpg",
+          "role": "실제 제품 앞면과 밑단",
+          "alt": "실제 제품 사진. No.124 그린의 짙은 초록색 앞주머니와 검은 지퍼, 아래쪽의 갈색 띠",
+          "caption": "No.124 그린 실제 제품 사진입니다. 가방 앞면 아래에 갈색 띠가 가늘게 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8b1c3c32f9737b82/main-tMDkOi5DHD6LH5ZGmVwECKAknoILYf.jpg",
+          "fidelityNotes": "원본에서 초록색 손잡이와 검은 고정띠, 양어깨 끈, 로고 표식, 전면과 측면 포켓, 밑단 비율을 확인했다. 제조사 카탈로그 35쪽 기준 28 × 40 × 17cm와 대조했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2960
+    },
+    {
+      "id": "backpack-loose-coin-behind-lining",
+      "title": "백팩을 다 비웠는데 안감 뒤에서 동전 소리가 난다면",
+      "editorialForm": "증상별 수선 문답",
+      "coreQuestion": "백팩 안감 뒤에 단단한 물건이 만져질 때 어디까지 직접 확인하고 언제 수선을 맡겨야 할까?",
+      "summary": "백팩을 기울일 때마다 달그락거린다면 지퍼 손잡이부터 잡아 보세요. 안감 너머로 물건이 움직일 때 천을 뜯지 않고 확인할 수 있는 범위와 수선 문의 방법을 짚습니다.",
+      "related": "backpack-front-pocket-coin-corner",
+      "tags": [
+        "백팩 수선",
+        "안감",
+        "지퍼 손잡이"
+      ],
+      "model": "No.1084H",
+      "color": "베이지",
+      "productId": "coupang-acb0415d178416fa",
+      "url": "https://himawari.co.kr/story/backpack-loose-coin-behind-lining.html",
+      "dimensionsCm": {
+        "width": 28.5,
+        "height": 39,
+        "depth": 12
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 26페이지의 H1084 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-loose-coin-behind-lining.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-28/source-158.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-loose-coin-behind-lining.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-158.jpg",
+          "role": "빈 가방과 따로 꺼내 둔 소지품",
+          "alt": "AI 연출. 청회색 탁자 위에 세운 No.1084H 베이지와 동전 두 개를 놓은 흰 접시",
+          "caption": "AI 연출. 백팩에서 꺼낸 물건은 소리가 섞이지 않게 옆으로 치워 둡니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-1084H-hero.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.1084H beige 28.5 cm wide 39 cm tall 12 cm deep, warm sand beige soft rectangular backpack with rounded corners, two short woven brown handles with tan keeper, tone-on-tone round tan stitched badge with understated pale brand, dark brown perimeter zipper with two tan pull tabs at lower right, ONE large boxy front pocket with wide fabric lip obscuring zipper except single tan pull on left, brown base, beige shoulder straps and brown webbing. Quiet cinematic still life of this exact closed bag upright facing nearly squarely forward on a slate blue counter at home, whole bag visible with a margin at top, straps resting naturally behind. Off-center to the right. In the foreground to the left a tiny shallow white saucer with just TWO small dull silver coins, details out of focus, no legible markings, plausible scale. Slate blue plaster wall gradation, soft bright morning side light, subtle grain, shot from just above counter height. No person, no damage.",
+          "generator": "imagegen",
+          "fidelityNotes": "제품 원본의 베이지색 모서리 곡선과 갈색 손잡이, 원형 로고, 큰 앞주머니 하나, 왼쪽과 오른쪽의 지퍼 손잡이 수, 양옆 어깨끈과 갈색 바닥을 대조했다. 동전은 밖에 놓았고 실제 고장이나 내부 구조를 연출하지 않았다.",
+          "generatedSha256": "5f621e956d834c41be1f4130d635227ba77e10ef362a9081627fc26144af0f6f"
+        },
+        {
+          "image": "assets/story/backpack-loose-coin-behind-lining-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-28/source-158.jpg",
+          "role": "소리가 날 수 있는 외부 부품",
+          "alt": "AI 연출. 비스듬히 누운 No.1084H의 본체 지퍼 손잡이 두 개와 앞주머니 왼쪽 손잡이 한 개",
+          "caption": "AI 연출. 오른쪽에 모인 본체 지퍼 손잡이를 가볍게 잡고 가방을 기울여 보세요.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-28/generated-1084H-detail.png",
+          "prompt": "Create one professional Korean lifestyle magazine photograph, landscape 3:2 1536x1024. The supplied product photo is the exact merchandise reference. Match all visible construction details of this single bag, silhouette, matte textile texture, color blocking, stitching, metalwork, label scale and the exact small Himawari branding from the reference. No added graphics, readable external text, rulers, measurements, extra products, collage, floating straps or invented pockets. Realistic proportions and contact shadows, crisp photographic detail and beautiful intentional composition. Himawari No.1084H beige 28.5 cm wide 39 cm tall 12 cm deep, warm sand beige soft rectangular backpack with rounded corners, two short woven brown handles with tan keeper, tone-on-tone round tan stitched badge with understated pale brand, dark brown perimeter zipper with two tan pull tabs at lower right, ONE large boxy front pocket with wide fabric lip obscuring zipper except single tan pull on left, brown base, beige shoulder straps and brown webbing. Close angled still life looking down obliquely at this exact closed backpack lying face up on a soft blue-grey linen covered bench. Focus on the bottom right front corner from the reference and how the dark main zipper with its two tan pull tabs meets the brown bottom trim next to the closed exterior pocket. Deliberately crop the other side and whole upper half out of frame. The pocket bottom edge, seam, and both main pulls in sharp focus with realistic shadows. No damage, no interior, no coins, no hands, no tools.",
+          "generator": "imagegen",
+          "fidelityNotes": "아래쪽 사선 구도로 베이지 포켓 위를 가린 천, 갈색 지퍼와 두 개의 손잡이, 오른쪽 어깨끈 조절부와 하단 연결 위치가 원본과 맞는다. 윗부분 로고는 구도 밖이다. 안감이나 파손 부위를 새로 만들지 않았다.",
+          "generatedSha256": "9fe6a7444a07809ab10ee7738985e1156d05a0b20690a93f79cdfa3107893973"
+        },
+        {
+          "image": "assets/story/backpack-loose-coin-behind-lining-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-28/source-158.jpg",
+          "role": "실제 제품의 지퍼와 주머니 위치",
+          "alt": "실제 제품 사진. No.1084H 베이지의 둥근 로고 아래 앞주머니와 오른쪽 아래로 모인 본체 지퍼 손잡이",
+          "caption": "No.1084H 베이지 실제 제품 사진입니다. 앞주머니를 기준으로 어느 쪽에서 소리가 나는지 설명해 보세요.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-acb0415d178416fa/main-LLY4wdgucHdnJh0yvfCGUIusORUZLr.jpg",
+          "fidelityNotes": "원본에서 둥근 패치와 손잡이, 넓은 앞주머니, 본체 지퍼 위치, 갈색 바닥과 양쪽 끈을 확인했다. 제품 정보의 제조사 카탈로그 26쪽 외부 크기 28.5 × 39 × 12cm를 대조했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2856
+    }
+  ]
+}
