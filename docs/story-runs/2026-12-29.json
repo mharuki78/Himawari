@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-29",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-29T07:59:56.467+09:00",
+    "scheduledAt": "2026-12-29T08:00:00+09:00"
+  },
+  "scheduledSlot": "2026-12-29T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "6947619d2cb44e62745081fb254e6d651170e5a5",
+  "publicationBaselineEvidence": "backups/story-2026-12-29/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2026-12-29.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-umbrella-rear-coverage",
+      "title": "우산을 써도 백팩 앞주머니만 젖는 이유",
+      "editorialForm": "우산과 백팩의 위치를 옆과 위에서 살피는 사진 해설",
+      "coreQuestion": "어깨는 말랐는데 등에 멘 백팩 앞주머니만 젖는다면 우산의 어느 가장자리와 가방의 어느 지점을 맞춰 봐야 할까?",
+      "summary": "우산을 평소처럼 들었을 때 백팩이 등 뒤로 얼마나 나오는지 살펴봅니다. 앞주머니 하나만 젖었을 때와 양쪽이 다 젖었을 때는 보는 방향이 달라요.",
+      "tags": [
+        "백팩",
+        "우산",
+        "앞주머니"
+      ],
+      "color": "민트",
+      "related": "backpack-water-resistant-fabric",
+      "model": "No.1230",
+      "productId": "no-1230-4419256b",
+      "url": "https://himawari.co.kr/story/backpack-umbrella-rear-coverage.html",
+      "dimensionsCm": {
+        "width": 32,
+        "height": 40,
+        "depth": 18
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 15페이지의 1230 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-umbrella-rear-coverage.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-29/source-10.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-umbrella-rear-coverage.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-10.jpg",
+          "role": "우산을 든 손과 등 뒤 가방의 위치",
+          "alt": "AI 착용 연출. 노란 우산을 오른손에 들고 민트색 No.1230 백팩을 양어깨에 멘 모습",
+          "caption": "AI 착용 연출 사진입니다. 우산대는 몸 앞에 있고 백팩의 두 앞주머니는 등 뒤로 나와 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-1230-hero.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use the attached real catalog photograph as exact design reference for Himawari No.1230, a pale desaturated mint nylon backpack measuring width 32 cm, height 40 cm, depth 18 cm. Rounded top, short thin black loop, black piping around main top zipper, 2 loop pulls, exactly TWO large matching tall mint pockets side by side with a double black vertical line down the middle, each has a horizontal black zipper with cord loop above a black mesh panel with thick black edge and rounded lower corners. Black inverted triangle Himawari logo low on the viewer RIGHT pocket only. Absolutely preserve the reference colors, pocket positions and proportions, no added pouch or graphics. A single cinematic candid medium fashion editorial on a softly rainy Korean street, from behind and slightly to the side at shoulder level. A fictional stylish Korean woman aged 24 in a tobacco brown short raincoat, tidy dark bob, cheerful expressive side profile facing right, wearing the exact backpack snugly on BOTH shoulders. Camera captures her hips up AND the umbrella. Her right hand in front holds shaft of one plain warm mustard-yellow umbrella, angled a little forward, overhead. Important visual story: the BACK EDGE of the canopy ends just before the projecting front of the bag so rainfall can reach its outer pocket. Show the entire backpack sharply, top comes just below shoulders and bottom at her belt, realistic medium scale against her back. Both straps naturally follow shoulders. A few tiny rain droplets, damp pavement and beautifully soft reflections, modern Seoul street style. No other people, no unphysical hand or pole running through the person. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 원본과 비교했다. 민트색 둥근 몸판, 검은 윗손잡이와 지퍼 선, 앞주머니 두 개와 망사, 오른쪽 아래 삼각 로고가 맞는다. 양어깨에 끈이 걸리고 밑단은 허리 근처에 온다. 32 × 40 × 18 cm와 비교해 인물 대비 비율이 자연스럽다. 우산의 실제 가림 범위를 재는 사진은 아니다.",
+          "generatedSha256": "d8399bb2cea2df876fdb263d6b7e0cef0b395fd3490c17b2df387ad820c61ea0"
+        },
+        {
+          "image": "assets/story/backpack-umbrella-rear-coverage-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-10.jpg",
+          "role": "좌우 앞주머니 겉면 비교",
+          "alt": "AI 연출. No.1230의 두 앞주머니와 오른쪽 바깥에 보이는 작은 물자국을 가까이서 본 모습",
+          "caption": "AI 연출 사진입니다. 오른쪽 주머니의 바깥 모서리와 왼쪽의 같은 자리를 비교해 보세요.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-1230-detail.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use the attached real catalog photograph as exact design reference for Himawari No.1230, a pale desaturated mint nylon backpack measuring width 32 cm, height 40 cm, depth 18 cm. Rounded top, short thin black loop, black piping around main top zipper, 2 loop pulls, exactly TWO large matching tall mint pockets side by side with a double black vertical line down the middle, each has a horizontal black zipper with cord loop above a black mesh panel with thick black edge and rounded lower corners. Black inverted triangle Himawari logo low on the viewer RIGHT pocket only. Absolutely preserve the reference colors, pocket positions and proportions, no added pouch or graphics. An intimate editorial detail in soft rainy daylight, rear-facing crop of the lower two-thirds of the same backpack on a young adult in a brown raincoat seen from directly behind. The two adjacent front pockets fill most of the scene, the seam of the center pair, black mesh panels and BOTH small zippers very clear; lower right logo entirely visible. Tiny irregular darkened speckles from a light drizzle on just the right-hand mint pocket near its outer edge, other side comparatively dry. Subtle, not glossy waterproof beads, no stains or damage. Only a soft wash of grey wet street and brown coat at edges. No head, no hands, no umbrella crossing the product. An authentic editorial close-up, not a scientific diagram. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "검은 망사와 지퍼 두 줄, 고리 손잡이, 가운데 세로 테두리와 삼각 로고를 원본에서 대조했다. 상단은 의도적으로 잘랐다. 비에 젖는 양을 재현한 시험은 아니다.",
+          "generatedSha256": "817108a21cc2f49de70c1bc7e3eab22a6b50ab76584fca0b021933fc1a68e569"
+        },
+        {
+          "image": "assets/story/backpack-umbrella-rear-coverage-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-29/source-10.jpg",
+          "role": "실제 제품 정면",
+          "alt": "실제 제품 사진. No.1230 민트의 둥근 상단과 검은 망사가 달린 앞주머니 두 개",
+          "caption": "No.1230 민트 실제 제품 사진입니다. 두 앞주머니 사이로 검은 테두리가 나란히 내려옵니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4419256b-1ebf-4c1b-a820-456c9e4e507e/main-JNlhfBlRE80ziG0hiBl20igi2NeiDb.jpg",
+          "fidelityNotes": "실제 제품 정면에서 손잡이, 옅은 민트 바탕, 검은 테두리와 양쪽 망사, 로고 위치 확인."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2885
+    },
+    {
+      "id": "backpack-kitchen-scale-contact",
+      "title": "빈 백팩을 주방 저울에 올릴 때마다 무게가 달라진다면",
+      "editorialForm": "재는 방법에 따라 달라지는 빈 가방 무게를 짚는 문답",
+      "coreQuestion": "큰 백팩을 작은 저울에 올릴 때 끈과 바닥이 닿는 곳, 받침의 무게, 표시 단위를 어떻게 구분할까?",
+      "summary": "백팩을 살짝 돌려 놓았더니 저울 숫자가 바뀝니다. 늘어진 끈부터 받침과 영점까지, 빈 가방을 다시 재기 전에 생기는 의문을 풀어봅니다.",
+      "tags": [
+        "가방 무게",
+        "주방 저울",
+        "백팩"
+      ],
+      "color": "그레이",
+      "related": "backpack-loaded-weight-budget",
+      "model": "No.0513",
+      "productId": "no-0513-8be6ce31",
+      "url": "https://himawari.co.kr/story/backpack-kitchen-scale-contact.html",
+      "dimensionsCm": {
+        "width": 30,
+        "height": 43,
+        "depth": 15
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-kitchen-scale-contact.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-29/source-20.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-kitchen-scale-contact.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-20.jpg",
+          "role": "백팩과 주방 저울 크기 비교",
+          "alt": "AI 연출. No.0513 그레이 백팩 옆에 작은 주방 저울과 파란 쟁반을 따로 놓은 모습",
+          "caption": "AI 연출 사진입니다. 작은 저울에 백팩을 올리기 전에 바닥과 끈이 어디까지 늘어질지 살펴봅니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-0513-hero.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use attached photograph as exact product reference. Himawari No.0513 grey nylon drawstring backpack, external body 30 cm wide x 43 cm high x 15 cm deep, soft charcoal grey upper with wide horizontal overlap seam at front, black base, two grey side pockets, pale blush pink gathered rim around the main opening AND rim of both side pockets, black top carry loop, black toggle and long fine speckled black drawcord looping down center; front wide two-tone low zip pocket with two small zipper tails to the viewer left, tiny white outlined black upside-down triangular logo in lower right exactly as photo. Respect the same front geometry, matte texture and proportions. Calm editorial still life. Wide view slightly from above a tidy light ash kitchen worktop. This complete backpack stands lightly filled out by its natural shape on the counter on the left, front toward camera, both backpack and its base fully visible. Beside it on the right is a SEPARATE much smaller low digital home kitchen scale, about 16 cm across, simple ivory body with steel top and a dark blank display, no numbers readable. The backpack is NOT on the scale. A low empty pale blue rectangular serving tray on the far side of counter. Daylight from a side window, natural shadows, softly blurred pale green tile backsplash. A lived-in home, no people, no food. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본의 회색과 검정 배색, 분홍색 입구 세 곳, 중앙 조임끈, 앞주머니와 흰 삼각 테두리 로고를 확인했다. 30 × 43 × 15 cm 가방이 작은 저울보다 크게 보이는 비율이 자연스럽다. 무게 표시는 없다.",
+          "generatedSha256": "3fc9f4a462f686a9d5acf96442652195097f0c4cd901d9a18cf3927344bdd1f7"
+        },
+        {
+          "image": "assets/story/backpack-kitchen-scale-contact-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-20.jpg",
+          "role": "저울 밖으로 늘어진 어깨끈 끝",
+          "alt": "AI 연출. 저울 위에 쟁반과 No.0513 백팩을 올려놓고 검은 끈 한쪽이 조리대에 닿은 모습",
+          "caption": "AI 연출 사진입니다. 가방 바닥은 쟁반 위에 있지만 오른쪽 끈 끝은 조리대에 걸쳐 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-0513-detail.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use attached photograph as exact product reference. Himawari No.0513 grey nylon drawstring backpack, external body 30 cm wide x 43 cm high x 15 cm deep, soft charcoal grey upper with wide horizontal overlap seam at front, black base, two grey side pockets, pale blush pink gathered rim around the main opening AND rim of both side pockets, black top carry loop, black toggle and long fine speckled black drawcord looping down center; front wide two-tone low zip pocket with two small zipper tails to the viewer left, tiny white outlined black upside-down triangular logo in lower right exactly as photo. Respect the same front geometry, matte texture and proportions. Photographic instructional close-up at the height of a blond wood kitchen counter. The grey and black backpack stands on a pale blue rigid rectangular flat tray with a shallow lip; this tray is centered on a small white digital kitchen scale so the tray is raised a few centimeters clear of the wood. Front facing. Focus on the BLACK LOWER FRONT and pink-rimmed side pocket of the bag, triangular logo and one loose BLACK shoulder webbing strap end coming from behind the pack, draping off the tray edge and RESTING on the wooden countertop outside the scale. The loose strap touching the worktop is the point of the picture. Do not add a new strap to the front. Scale display is not visible from this angle. Crop away the bag top. Natural soft raking daylight showing the gap under the tray. No people, numbers or diagrams. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "같은 투톤 몸판과 양쪽 분홍색 테두리, 조임끈과 앞지퍼, 로고가 일치한다. 가방 위는 화면 밖이다. 어깨끈 끝을 받침 밖으로 늘어뜨린 예시로, 상단 연결부는 보이지 않는다.",
+          "generatedSha256": "cef7c87fee4488c161a25cec4e27891bf63887ea28d9abd2b22bc81c94009a56"
+        },
+        {
+          "image": "assets/story/backpack-kitchen-scale-contact-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-29/source-20.jpg",
+          "role": "실제 제품의 길게 내려오는 끈",
+          "alt": "실제 제품 사진. No.0513 그레이의 입구에서 검은 조임끈이 앞주머니 아래까지 이어진 모습",
+          "caption": "No.0513 그레이 실제 제품 사진입니다. 가운데 끈 외에도 양쪽 주머니에 짧은 끈이 달려 있습니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/8be6ce31-4392-4fb2-8689-4586d3369b43/main-oEZ5RxO8FWcg1BO85gTA3cRxuJ2tdw.jpg",
+          "fidelityNotes": "원본의 중앙 조임끈 길이와 양옆의 짧은 끈, 로고, 몸판 배색을 직접 확인했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2937
+    },
+    {
+      "id": "backpack-shoulder-pouch-wrap",
+      "title": "백팩 어깨끈에 달 휴대폰 파우치, 끈 너비만 재면 될까",
+      "editorialForm": "어깨끈에 감는 파우치를 고르는 두 후보 비교",
+      "coreQuestion": "휴대폰 파우치의 고정띠가 백팩 어깨끈을 감쌀 수 있어도 어떤 경우에 파우치를 달 자리가 부족할까?",
+      "summary": "등에 멨을 때 파우치를 놓을 자리부터 찾습니다. 한 줄로 감는 파우치와 두 줄로 감는 파우치가 같은 어깨끈에서 어디에 걸리는지 비교해 봅니다.",
+      "tags": [
+        "백팩 어깨끈",
+        "휴대폰 파우치",
+        "가방 선택"
+      ],
+      "color": "네이비",
+      "related": "backpack-strap-adjuster-underarm-contact",
+      "model": "No.1211",
+      "productId": "coupang-01bab6bcd7cd5306",
+      "url": "https://himawari.co.kr/story/backpack-shoulder-pouch-wrap.html",
+      "dimensionsCm": {
+        "width": 26,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 56페이지의 1211 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-shoulder-pouch-wrap.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2026-12-29/source-125.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-shoulder-pouch-wrap.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-125.jpg",
+          "role": "고정띠 개수가 다른 별도 파우치 비교",
+          "alt": "AI 연출. 네이비 No.1211 백팩 옆에 뒷면의 띠가 한 줄인 파우치와 두 줄인 파우치를 따로 놓은 모습",
+          "caption": "AI 연출 사진입니다. 오른쪽 두 파우치는 고정띠를 비교하려고 놓은 소품입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-1211-hero.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use the provided real catalog photograph as exact reference for navy Himawari No.1211 adult backpack width 26 cm height 40 cm depth 17 cm. Matte navy boxy vertical shape, two short navy carry handles gathered with narrow black band, two dark rivets per handle attachment, small white Himawari wordmark centered high, one large navy front pocket with dark curved zip and paired dark metal pulls, top zip ends trail slightly on either side. Two broad navy padded shoulder straps BEHIND bag, each one with a black webbing strip and one black plastic buckle exactly as reference near top. Preserve all parts and proportions. Do not attach ANYTHING to this backpack, shoulder straps or zippers. Soft morning daylight in a minimalist study. Product editorial showing an entire upright navy backpack almost straight on at the left of a cork-top worktable. Both shoulder strap tops with their black clasps stay visible behind the handle. On the right, lying separately on the table with a clear gap to the bag, two generic slim phone pouches face down with backs up, each 18 by 10 cm. One olive pouch has ONE broad horizontal black fabric wrap band across its back, one rust-orange pouch has TWO narrower parallel horizontal black wrap bands spaced vertically on its back. No attachment to backpack. Diffuse cream wall and soft diagonal window shadow in background, organized but not sterile. Keep all three objects clearly separate. No people or phone. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "실제 정면과 비교했다. 26 × 40 × 17 cm 비율의 남색 직사각 몸판, 흰 글자, 앞주머니의 지퍼 두 개와 위 손잡이 검은 띠, 양쪽 어깨끈의 검은 부품을 확인했다. 파우치는 연결되지 않은 비교 소품이다.",
+          "generatedSha256": "48416e19a2057a0cfcac484aec4c983bfe6d5c1a5cda1d5e4809ab25d5a586fb"
+        },
+        {
+          "image": "assets/story/backpack-shoulder-pouch-wrap-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2026-12-29/source-125.jpg",
+          "role": "어깨끈 위쪽 부품과 손잡이 구분",
+          "alt": "AI 연출. No.1211 백팩의 손잡이 뒤로 보이는 양쪽 어깨끈과 검은 버클을 확대한 모습",
+          "caption": "AI 연출 사진입니다. 손잡이를 묶은 검은 띠 뒤로 양쪽 어깨끈의 버클이 보입니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2026-12-29/generated-1211-detail.png",
+          "prompt": "Create one photorealistic landscape 3:2 horizontal magazine photograph. Use the provided real catalog photograph as exact reference for navy Himawari No.1211 adult backpack width 26 cm height 40 cm depth 17 cm. Matte navy boxy vertical shape, two short navy carry handles gathered with narrow black band, two dark rivets per handle attachment, small white Himawari wordmark centered high, one large navy front pocket with dark curved zip and paired dark metal pulls, top zip ends trail slightly on either side. Two broad navy padded shoulder straps BEHIND bag, each one with a black webbing strip and one black plastic buckle exactly as reference near top. Preserve all parts and proportions. Do not attach ANYTHING to this backpack, shoulder straps or zippers. A precise near-frontal close detail photograph from slightly above of the UPPER THIRD of this navy pack standing upright on the cork table with neutral cream background. Frame the tops of BOTH padded navy shoulder straps rising behind the carry handles and the two existing black clips on their webbing faithfully, in sharp focus. Focus on where the padded fabric meets the black buckles and the limited bare strap area. The short twin navy handle, connecting black tab, two pairs of rivets and white wordmark are visible at bottom. Crop off the lower pocket and base. Soft directional daylight and clear woven texture. No hands, accessories, rulers or phone pouches in this image. No text overlays, watermarks, invented labels or extra logos, no collage, no graphic effects. True-to-life proportions and realistic gravity. No advertising copy.",
+          "generator": "imagegen",
+          "fidelityNotes": "남색 어깨끈 두 줄과 그 위 검은 띠·버클, 짧은 손잡이와 양쪽 고정점, 중앙 흰 로고가 원본과 맞는다. 아래 주머니는 구도 밖이며 버클 용도나 조절 범위는 추정하지 않았다.",
+          "generatedSha256": "57b01de64cdb80c99c9da13150a0adf9c8a4b99a5d9c6b69d7f75eb1753f808b"
+        },
+        {
+          "image": "assets/story/backpack-shoulder-pouch-wrap-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2026-12-29/source-125.jpg",
+          "role": "실제 제품에서 확인할 어깨끈의 범위",
+          "alt": "실제 제품 사진. No.1211 네이비 백팩의 윗손잡이와 그 뒤로 솟은 어깨끈 두 개",
+          "caption": "No.1211 네이비 실제 제품 사진입니다. 이 각도에서는 어깨끈 아래쪽이 가방에 가립니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-01bab6bcd7cd5306/main-1kn80rPMgZL0c4zCnLdjQI5HlXCByK.jpg",
+          "fidelityNotes": "카탈로그 사진의 어깨끈 상단, 두 검은 버클, 고정점, 흰 글자와 앞쪽의 큰 주머니를 직접 확인했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 3108
+    }
+  ]
+}

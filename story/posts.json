@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-umbrella-rear-coverage",
+    "title": "우산을 써도 백팩 앞주머니만 젖는 이유",
+    "date": "2026-12-29",
+    "summary": "우산을 평소처럼 들었을 때 백팩이 등 뒤로 얼마나 나오는지 살펴봅니다. 앞주머니 하나만 젖었을 때와 양쪽이 다 젖었을 때는 보는 방향이 달라요.",
+    "description": "우산을 평소처럼 들었을 때 백팩이 등 뒤로 얼마나 나오는지 살펴봅니다. 앞주머니 하나만 젖었을 때와 양쪽이 다 젖었을 때는 보는 방향이 달라요.",
+    "tags": [
+      "백팩",
+      "우산",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-umbrella-rear-coverage.webp",
+    "imageAlt": "AI 착용 연출. 노란 우산을 오른손에 들고 민트색 No.1230 백팩을 양어깨에 멘 모습",
+    "images": [
+      "../assets/story/backpack-umbrella-rear-coverage.webp",
+      "../assets/story/backpack-umbrella-rear-coverage-detail.webp",
+      "../assets/story/backpack-umbrella-rear-coverage-reference.webp"
+    ],
+    "url": "backpack-umbrella-rear-coverage.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "우산과 백팩의 위치를 옆과 위에서 살피는 사진 해설",
+    "coreQuestion": "어깨는 말랐는데 등에 멘 백팩 앞주머니만 젖는다면 우산의 어느 가장자리와 가방의 어느 지점을 맞춰 봐야 할까?"
+  },
+  {
+    "id": "backpack-kitchen-scale-contact",
+    "title": "빈 백팩을 주방 저울에 올릴 때마다 무게가 달라진다면",
+    "date": "2026-12-29",
+    "summary": "백팩을 살짝 돌려 놓았더니 저울 숫자가 바뀝니다. 늘어진 끈부터 받침과 영점까지, 빈 가방을 다시 재기 전에 생기는 의문을 풀어봅니다.",
+    "description": "백팩을 살짝 돌려 놓았더니 저울 숫자가 바뀝니다. 늘어진 끈부터 받침과 영점까지, 빈 가방을 다시 재기 전에 생기는 의문을 풀어봅니다.",
+    "tags": [
+      "가방 무게",
+      "주방 저울",
+      "백팩"
+    ],
+    "image": "../assets/story/backpack-kitchen-scale-contact.webp",
+    "imageAlt": "AI 연출. No.0513 그레이 백팩 옆에 작은 주방 저울과 파란 쟁반을 따로 놓은 모습",
+    "images": [
+      "../assets/story/backpack-kitchen-scale-contact.webp",
+      "../assets/story/backpack-kitchen-scale-contact-detail.webp",
+      "../assets/story/backpack-kitchen-scale-contact-reference.webp"
+    ],
+    "url": "backpack-kitchen-scale-contact.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "재는 방법에 따라 달라지는 빈 가방 무게를 짚는 문답",
+    "coreQuestion": "큰 백팩을 작은 저울에 올릴 때 끈과 바닥이 닿는 곳, 받침의 무게, 표시 단위를 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-shoulder-pouch-wrap",
+    "title": "백팩 어깨끈에 달 휴대폰 파우치, 끈 너비만 재면 될까",
+    "date": "2026-12-29",
+    "summary": "등에 멨을 때 파우치를 놓을 자리부터 찾습니다. 한 줄로 감는 파우치와 두 줄로 감는 파우치가 같은 어깨끈에서 어디에 걸리는지 비교해 봅니다.",
+    "description": "등에 멨을 때 파우치를 놓을 자리부터 찾습니다. 한 줄로 감는 파우치와 두 줄로 감는 파우치가 같은 어깨끈에서 어디에 걸리는지 비교해 봅니다.",
+    "tags": [
+      "백팩 어깨끈",
+      "휴대폰 파우치",
+      "가방 선택"
+    ],
+    "image": "../assets/story/backpack-shoulder-pouch-wrap.webp",
+    "imageAlt": "AI 연출. 네이비 No.1211 백팩 옆에 뒷면의 띠가 한 줄인 파우치와 두 줄인 파우치를 따로 놓은 모습",
+    "images": [
+      "../assets/story/backpack-shoulder-pouch-wrap.webp",
+      "../assets/story/backpack-shoulder-pouch-wrap-detail.webp",
+      "../assets/story/backpack-shoulder-pouch-wrap-reference.webp"
+    ],
+    "url": "backpack-shoulder-pouch-wrap.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "어깨끈에 감는 파우치를 고르는 두 후보 비교",
+    "coreQuestion": "휴대폰 파우치의 고정띠가 백팩 어깨끈을 감쌀 수 있어도 어떤 경우에 파우치를 달 자리가 부족할까?"
+  },
+  {
     "id": "backpack-flat-dust-bag-width",
     "title": "백팩 보관 주머니, 납작하게 잰 가로가 몇 cm면 될까",
     "date": "2026-12-28",
