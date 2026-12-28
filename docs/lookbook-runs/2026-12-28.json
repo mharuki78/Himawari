@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-28T09:01:35.188+09:00",
+    "scheduledAt": "2026-12-28T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-28/deployment.json",
+  "baselineCommit": "78d801239bcd613a036ac7bedbf8e177a912ae9f",
+  "baselineEvidence": "backups/lookbook-2026-12-28/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-28/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-28/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-28-everyday-0403",
+      "date": "2026-12-28",
+      "category": "everyday",
+      "title": "테니스장 벤치에서",
+      "model": "0403",
+      "color": "민트",
+      "productId": "coupang-ae9fd0c86784de82",
+      "scene": "빨간 벤치에 앉아 한 손엔 테니스공을 들고 다른 손으론 민트색 백팩 손잡이를 잡았어요.",
+      "alt": "AI 착용 연출. 테니스장 벤치에 앉은 여성이 옆에 세운 민트색 No.0403 백팩의 검은 손잡이를 잡고 웃는 모습",
+      "image": "/assets/lookbook/2026-12-28-everyday-0403.webp",
+      "thumbnail": "/assets/lookbook/2026-12-28-everyday-0403-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "seated courtside portrait with hand on handles",
+        "angle": "elevated front three-quarter",
+        "framing": "head to knees, complete bag at lower left",
+        "activity": "앉아서 한 손에 테니스공을 들고 옆에 세운 백팩 손잡이를 잡고 웃는다.",
+        "setting": "낮 햇살이 비치는 야외 테니스장의 빨간 벤치"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-28/source-165.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-ae9fd0c86784de82/main-4GzTZXdZ2TToIcWcU2miq9WUC899uW.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-ae9fd0c86784de82",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 22페이지의 0403 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다. 외부 크기는 백팩 기준이며 숄더백은 별도 23 × 18 cm로 표기됩니다. 900 g의 구성품 포함 여부는 미기재입니다.",
+      "generatedSource": "backups/lookbook-2026-12-28/generated-0403.png",
+      "prompt": "Create one photorealistic Korean street-fashion lookbook photograph, vertical 2:3 1024x1536, using the attached white-background photo as the exact product reference. A candid bright winter afternoon between games at an outdoor tennis club. Elevated diagonal front three-quarter view from the next tier up, with a natural 50mm lens. Frame a fictional 23-year-old Korean woman from just above her ponytail to below the knees, seated comfortably on a broad painted vermilion bench beside the court. Her face is near top right and the complete mint backpack lower left. She is laughing spontaneously looking up toward a friend off-camera. Contemporary Seoul sport fashion, high dark ponytail, subtle silver studs, plum zip track jacket with small white sleeve piping, white fitted tee and loose ivory track pants. A bright tennis ball in her far hand at her lap. Her near hand naturally closes around the two gathered SHORT black carry handles of the backpack beside her hip as she gets ready to pick it up. The elbow bends easily down at her side. Bag upright right up against the outside of her thigh, entire underside STILL FIRMLY planted on the same seat as her, real contact shadow. The handle must actually pass inside her grip, with the thumb against the fingers. Preserve believable human anatomy, distance and gravity. Both backpack shoulder straps naturally folded down behind the bag, not being worn. The camera clearly sees the whole backpack from a slight front-right angle close to that of the product photo, both front and right gusset. Actual Himawari 0403 body 28 cm wide x 40 cm high x 17 cm deep, narrower than her shoulders; top below her armpit when seated. Match the reference exactly: very pale icy mint matte body, boxy tall rectangular silhouette, narrow black foot trim, black top handles sewn onto wide black tabs, black zip, open side pocket, broad stitched front slip pocket with small black lower right Himawari patch. Absolutely retain the large matching slim rectangular rounded 18cm-wide 23cm-high mint pouch hanging by ONE small central black clip on the front with black zip edging, a single black snap and its own black Himawari label, draped by gravity across the front just as in the source. No extra straps or patches. Outfit and hand must not cover the pouch. Low afternoon sun, clean believable shadows and real fabric grain. Green court and white court lines recede diagonally in soft focus beyond the red seats. Fashion editorial color separation with clean lifelike skin and flyaways; sharp focus on her and product. No captions, collages, borders, watermarks, extra people or other bags.",
+      "fidelityReviewed": true,
+      "fidelityReview": "source-165.jpg와 생성 원본을 나란히 봤다. 옅은 민트색 사각 몸판, 검은 밑단과 짧은 손잡이, 옆주머니와 앞주머니, 앞 중앙 고리에 달린 파우치의 검은 테두리와 똑딱이, 두 검은 로고 패치의 위치가 맞는다. 패치 아래 작은 문자는 원본과 똑같이 읽히지는 않는다. 어깨끈은 뒤에 가려져 있다. 젊은 성인이 벤치에 팔꿈치를 대고 손잡이를 감싸 쥐었다. 가방 옆면이 허벅지에 닿고 밑면이 좌판에 놓여 그림자가 이어진다. 본체는 앉은 사람의 허리 위까지 오며 외부 치수 28 × 40 × 17 cm와 별도 가방 23 × 18 cm에 비해 어색하게 커 보이지 않는다.",
+      "generatedSha256": "4c44fbfe385c77f33582ce3d1f6445428819aa74f7c8375cbc09105e8f378b3c"
+    },
+    {
+      "id": "2026-12-28-travel-0422",
+      "date": "2026-12-28",
+      "category": "travel",
+      "title": "머리 위로 지나가는 가오리",
+      "model": "0422",
+      "color": "네이비",
+      "productId": "coupang-6c20958952091694",
+      "scene": "연노란 재킷에 네이비 백팩을 메고 수조를 올려다봐요. 머리 위로 가오리 한 마리가 지나가요.",
+      "alt": "AI 착용 연출. 수족관 터널에서 가오리를 올려다보는 남성의 등에 네이비 No.0422 백팩과 앞쪽 장식 두 개가 보이는 모습",
+      "image": "/assets/lookbook/2026-12-28-travel-0422.webp",
+      "thumbnail": "/assets/lookbook/2026-12-28-travel-0422-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "wearable back detail with an overhead ray",
+        "angle": "rear, slightly low looking up",
+        "framing": "upper thighs to overhead tank, backpack centered on torso",
+        "activity": "두 어깨에 백팩을 메고 고개를 돌려 위로 지나가는 가오리를 바라본다.",
+        "setting": "푸른 수조와 물고기가 보이는 실내 수족관 터널"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-28/source-83.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c20958952091694/main-cegdqcySl8VzND6n6LNT5eJGX7Kfij.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6c20958952091694",
+      "dimensionsCm": [
+        30,
+        40,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 54페이지의 0422 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-28/generated-0422.png",
+      "prompt": "Photograph a cinematic, very realistic vertical 2:3 1024x1536 Korean fashion lookbook portrait with the exact backpack in the attached white-background reference. A fictional stylish young adult Korean man aged 24 stands just inside a luminous deep-blue aquarium tunnel. A graceful single broad stingray glides above in the water across the upper part of the frame, a few small silver fish in the distance. He looks up to his left with a delighted smile in clearly lit side profile, loose dark hair swept up slightly, naturally upright relaxed neck. Light butter-yellow short fine wale corduroy blouson with collar down over a white t-shirt, washed indigo jeans, arms relaxed at his sides. Modern Korean street snap. Camera at his lower back, gently tilted up, near rear three-quarter from about 18 degrees to one side, natural 40mm perspective. Frame from the upper hips through his head, leaving breathing room for the ray. Juxtapose the crisp backpack and the ray. Beautiful soft directional white light from the walkway illuminates his face and the textured bag so it reads accurately blue navy, with cool rippling turquoise light on his jacket. No darkness on the product, no extreme distortion. He is wearing the medium adult daypack properly on BOTH shoulders; the two matching padded straps follow the contours of his shoulders under tension and return under each arm at the sides of the bag. Bag rests flat and centered on the upper and mid back, top a little below the shoulders and bottom at the waistband, naturally pulled close to his torso, his jacket creases under it. No floating, no dangling off his hips, no twisting torso. Camera clearly sees the whole unobstructed exterior front of the bag. Match attached reference literally: Himawari 0422, 30 cm wide x 40 cm high x 15 cm deep, only about two thirds as wide as his shoulders. Rounded dome of heathered navy fabric with a short black carry loop, black zipper with two pulls, side slip pockets, broad rectangular low front zip pocket with small black and white woven logo patch at lower RIGHT. The two short black vertical tabs and D-rings near top front have exactly two distinct hanging accessories facing camera as in the photo, one round navy coin case with small gold 'Himawari' logo on viewer LEFT and one scalloped square navy fabric smiling character with embroidered white eyes and smile on viewer RIGHT, both hanging just above the pocket. No other straps, accessories, or pockets across front. Retain seams, scale and placement of every part. Fine material detail on the bag and both charms, true-to-life editorial styling and natural skin texture, colorful luminous background with softly blurred fish. No signage, no overlays, no border, no extra people or bags.",
+      "fidelityReviewed": true,
+      "fidelityReview": "source-83.jpg와 생성 원본을 대조했다. 남색 원단의 결, 둥근 윗부분, 검은 고리와 지퍼 손잡이 두 개, 옆주머니, 가로 지퍼가 달린 앞주머니와 오른쪽 아래 검은 라벨이 보인다. 왼쪽에는 금색 Himawari 글씨가 있는 원형 파우치, 오른쪽에는 웃는 얼굴 장식이 각각 고리에 달려 있다. 작은 보조 문구까지 동일하다고 보기는 어렵다. 젊은 성인의 양어깨를 따라 남색 끈이 팽팽하게 걸리고, 등 가운데 놓인 가방 밑단은 재킷 허리 시보리 바로 위에 온다. 본체 폭은 어깨보다 좁고 30 × 40 × 15 cm의 외형과 자연스럽게 어울린다. 목과 팔은 편안하고 고개를 들어도 몸통과 가방은 나란하다.",
+      "generatedSha256": "0b4425678782246cf26e67eeadc95198435ed2307aac29062f27993a7b5e0d6d"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-28/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-28/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-28/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-28/accepted-images.json"
+}

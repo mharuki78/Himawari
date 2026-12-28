@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-28-everyday-0403",
+    "date": "2026-12-28",
+    "category": "everyday",
+    "title": "테니스장 벤치에서",
+    "model": "0403",
+    "color": "민트",
+    "productId": "coupang-ae9fd0c86784de82",
+    "scene": "빨간 벤치에 앉아 한 손엔 테니스공을 들고 다른 손으론 민트색 백팩 손잡이를 잡았어요.",
+    "alt": "AI 착용 연출. 테니스장 벤치에 앉은 여성이 옆에 세운 민트색 No.0403 백팩의 검은 손잡이를 잡고 웃는 모습",
+    "image": "/assets/lookbook/2026-12-28-everyday-0403.webp",
+    "thumbnail": "/assets/lookbook/2026-12-28-everyday-0403-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-28-travel-0422",
+    "date": "2026-12-28",
+    "category": "travel",
+    "title": "머리 위로 지나가는 가오리",
+    "model": "0422",
+    "color": "네이비",
+    "productId": "coupang-6c20958952091694",
+    "scene": "연노란 재킷에 네이비 백팩을 메고 수조를 올려다봐요. 머리 위로 가오리 한 마리가 지나가요.",
+    "alt": "AI 착용 연출. 수족관 터널에서 가오리를 올려다보는 남성의 등에 네이비 No.0422 백팩과 앞쪽 장식 두 개가 보이는 모습",
+    "image": "/assets/lookbook/2026-12-28-travel-0422.webp",
+    "thumbnail": "/assets/lookbook/2026-12-28-travel-0422-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-27-city-0515",
     "date": "2026-12-27",
     "category": "city",
