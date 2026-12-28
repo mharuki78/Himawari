@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-29T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-29T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "6947619d2cb44e62745081fb254e6d651170e5a5",
@@ -85,8 +85,17 @@
           "fidelityNotes": "실제 제품 정면에서 손잡이, 옅은 민트 바탕, 검은 테두리와 양쪽 망사, 로고 위치 확인."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2885
+      "publicationStatus": "verified",
+      "bodyChars": 2885,
+      "publication": {
+        "publishedAt": "2026-12-28T23:26:12.670Z",
+        "modifiedAt": "2026-12-28T23:26:12.670Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "articleSha256": "f53ff7d5e27a0242f51942be85e94abe00b0ba95ca1fc6f57fe8dd94ec63f18d"
+      }
     },
     {
       "id": "backpack-kitchen-scale-contact",
@@ -160,8 +169,17 @@
           "fidelityNotes": "원본의 중앙 조임끈 길이와 양옆의 짧은 끈, 로고, 몸판 배색을 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2937
+      "publicationStatus": "verified",
+      "bodyChars": 2937,
+      "publication": {
+        "publishedAt": "2026-12-28T23:26:12.670Z",
+        "modifiedAt": "2026-12-28T23:26:12.670Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "articleSha256": "8ee95a9d609aa72b6c495d362c7368f07940fb12a3db5c8dd977489f1ac5e0a1"
+      }
     },
     {
       "id": "backpack-shoulder-pouch-wrap",
@@ -235,8 +253,17 @@
           "fidelityNotes": "카탈로그 사진의 어깨끈 상단, 두 검은 버클, 고정점, 흰 글자와 앞쪽의 큰 주머니를 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 3108
+      "publicationStatus": "verified",
+      "bodyChars": 3108,
+      "publication": {
+        "publishedAt": "2026-12-28T23:26:12.670Z",
+        "modifiedAt": "2026-12-28T23:26:12.670Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-29/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-29/first-deployment-history.json",
+        "articleSha256": "76093baa85dd9727046e8639b6b85c912703b20d7d25d59117ffd5f3faa9991b"
+      }
     }
   ]
 }

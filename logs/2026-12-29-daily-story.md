@@ -7,3 +7,5 @@
 - 글 목록과 홈 최신 글은 story/posts.json을 함께 읽는다. 날짜별 manifest는 docs/story-runs/2026-12-29.json에, 검수본과 진행 기록은 backups/story-2026-12-29/에 남긴다. 최초 배포와 시각 보완 배포를 나누고 운영 검증 결과는 backups/story-runs/2026-12-29.deployment.json 및 published-verification.txt에 기록한다.
 - 본문 분량 2885자, 2937자, 3108자. 날짜별 스키마와 준비 검증, 기존 글 및 RSS 보존 검사, 관련 테스트 20개를 통과했다. 로컬 Chrome PC와 모바일에서 사진, 제품 링크, 이야기 목록과 홈 최신 글을 확인했다.
 - 전체 테스트 489개 중 488개 통과. 변경 전후 동일하게 test/black-friday-banner.test.js 59행의 기존 배너 테스트 한 건이 null의 url을 읽어 실패했다. 해당 파일과 배너 기능은 수정하지 않았다.
+
+준비 검증과 관련 테스트를 통과했다. 전체 테스트 결과는 위에 기록했다. 최초 콘텐츠 커밋 dc9c12da6173d1be3b268a105f30408f6ad8f388의 운영 배포 dpl_3k8yWvRrKzD4mG6TBV5D1NB8Ki1d는 2026-12-28T23:26:12.670Z에 READY였다. 기준 READY 이후의 목록 1페이지와 해당 글을 포함한 READY 배포 1건의 상세 원본을 보존했다. 최초 콘텐츠 커밋의 글 목록에는 시각이 없음을 대조했다. 이 실제 시각과 완전한 article 해시를 목록, manifest, RSS, 구조화 데이터에 기록한다.
