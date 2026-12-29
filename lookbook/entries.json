@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-29-city-194l",
+    "date": "2026-12-29",
+    "category": "city",
+    "title": "에스컬레이터를 타고",
+    "model": "194L",
+    "color": "라벤더",
+    "productId": "coupang-08039b2ac81db358",
+    "scene": "남색 점퍼 위에 라벤더색 백팩을 멨어요. 한 손은 난간에 가볍게 얹고요.",
+    "alt": "AI 착용 연출. 라벤더색 No.194L 백팩을 양쪽 어깨에 멘 여성이 에스컬레이터 난간에 손을 얹고 웃는 모습",
+    "image": "/assets/lookbook/2026-12-29-city-194l.webp",
+    "thumbnail": "/assets/lookbook/2026-12-29-city-194l-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-29-everyday-1208",
+    "date": "2026-12-29",
+    "category": "everyday",
+    "title": "사진 부스 앞에서",
+    "model": "1208",
+    "color": "버건디",
+    "productId": "coupang-4c7e75a83bf2319b",
+    "scene": "버건디색 백팩을 두 손으로 들고 사진 부스에 살짝 기대 섰어요.",
+    "alt": "AI 착용 연출. 크림색 니트를 입은 남성이 사진 부스 앞에서 버건디색 No.1208 백팩의 짧은 손잡이를 두 손으로 잡고 웃는 모습",
+    "image": "/assets/lookbook/2026-12-29-everyday-1208.webp",
+    "thumbnail": "/assets/lookbook/2026-12-29-everyday-1208-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-28-everyday-0403",
     "date": "2026-12-28",
     "category": "everyday",

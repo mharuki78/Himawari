@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-29",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-29T09:01:38.400+09:00",
+    "scheduledAt": "2026-12-29T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-29/deployment.json",
+  "baselineCommit": "4b32a3a7be8740e30b3404a8a32aaf0cf14b699e",
+  "baselineEvidence": "backups/lookbook-2026-12-29/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-29/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-29/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-29-city-194l",
+      "date": "2026-12-29",
+      "category": "city",
+      "title": "에스컬레이터를 타고",
+      "model": "194L",
+      "color": "라벤더",
+      "productId": "coupang-08039b2ac81db358",
+      "scene": "남색 점퍼 위에 라벤더색 백팩을 멨어요. 한 손은 난간에 가볍게 얹고요.",
+      "alt": "AI 착용 연출. 라벤더색 No.194L 백팩을 양쪽 어깨에 멘 여성이 에스컬레이터 난간에 손을 얹고 웃는 모습",
+      "image": "/assets/lookbook/2026-12-29-city-194l.webp",
+      "thumbnail": "/assets/lookbook/2026-12-29-city-194l-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "candid escalator portrait",
+        "angle": "rear three-quarter at shoulder level",
+        "framing": "close head-to-hips portrait",
+        "activity": "오른손을 난간에 얹고 에스컬레이터를 타며 웃는다.",
+        "setting": "푸른 타일 벽과 은색 난간이 있는 실내 에스컬레이터"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-29/source-153.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-08039b2ac81db358/main-mkrOsxkr3orTIBRMVe620YMpIMn39j.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-08039b2ac81db358",
+      "dimensionsCm": [
+        28,
+        39,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 44페이지의 194L 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-29/generated-194L.png",
+      "prompt": "Photorealistic-natural. Create ONE new, striking Korean winter street fashion editorial portrait for a backpack lookbook, vertical 2:3, 1024×1536. The attached catalog image is the strict physical reference for the one backpack. Candid observer one step behind and just to the side of a stylish fictional 23-year-old Korean woman on an ascending indoor metro escalator in Seoul, diagonals of charcoal handrail, ribbed stainless steel and a soft blur of ice-blue wall tiles. Closer rear three-quarter shot from the shoulder height of a fellow passenger, from just above her hair to high thighs, bag fully framed and dominant, sharp, with negative space toward her gaze. Her torso faces up the escalator, near hand lightly resting on its rail to the side, only her head turns a little toward a companion off frame. See her lively smiling profile, dimple and loose wisps of dark hair, high messy bun, tiny silver ear stud. Short ink navy bomber jacket, loose washed indigo jeans. Cool reflected daylight, soft directional window highlights, clean contrast, the candid energy and precise styling of a Korean street snap; human skin texture, optical photograph. No staged twisting.\nMatch the exact No.194L lavender backpack in the reference, 28 cm wide × 39 tall × 15 deep, compact natural human scale. The bag lies flat and upright against her mid-back, top below shoulder line and bottom at her waistband. BOTH real padded lavender shoulder straps run over corresponding shoulders with natural tension and continue behind bag, no detached or added straps. Preserve the original boxy light lavender fabric and piping, silver fittings, two short lavender handles bound by taupe snap keeper, two taupe X-stitched tabs with metal loops high on the front. Single lower front pocket, curved flap, two vertical taupe buckle straps, tiny pale rectangular Himawari patch centered on flap, side zipper. Prioritize the original patch, hardware, shape, color and all proportions. No charms, extra bags, extra pockets, unrelated logos, readable signage, lettering outside the existing product logo, watermark, border or collage. Natural anatomy. No other visible people.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성본을 나란히 놓고 확인했다. 연한 라벤더색 세로형 몸판, 회베이지색 연결 탭 두 곳과 금속 고리, 짧은 손잡이와 묶음띠, 덮개 주머니 중앙의 밝은 Himawari 패치, 버클 두 개와 왼쪽 지퍼가 보인다. 28 × 39 × 15 cm인 가방이 양어깨보다 좁고 등 위쪽부터 점퍼 허리 시보리까지 닿는다. 양쪽 끈은 어깨를 감싸고 가방은 옷에 붙어 있다. 젊은 성인 여성의 옆얼굴과 난간 위 손이 자연스럽고 가방 전체가 화면에 들어온다. 머리 올림 부분만 프레임 위에서 조금 잘린다.",
+      "generatedSha256": "c80fd79dc549b272106ab036bdba1ce59db232f281a3b9a650789ff320877922"
+    },
+    {
+      "id": "2026-12-29-everyday-1208",
+      "date": "2026-12-29",
+      "category": "everyday",
+      "title": "사진 부스 앞에서",
+      "model": "1208",
+      "color": "버건디",
+      "productId": "coupang-4c7e75a83bf2319b",
+      "scene": "버건디색 백팩을 두 손으로 들고 사진 부스에 살짝 기대 섰어요.",
+      "alt": "AI 착용 연출. 크림색 니트를 입은 남성이 사진 부스 앞에서 버건디색 No.1208 백팩의 짧은 손잡이를 두 손으로 잡고 웃는 모습",
+      "image": "/assets/lookbook/2026-12-29-everyday-1208.webp",
+      "thumbnail": "/assets/lookbook/2026-12-29-everyday-1208-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "direct-flash environmental fashion portrait",
+        "angle": "front at waist level",
+        "framing": "full-body",
+        "activity": "두 손으로 짧은 손잡이를 잡고 다리를 가볍게 포갠 채 옆을 보며 웃는다.",
+        "setting": "노란 타일 벽과 짙은 붉은 커튼이 있는 즉석 사진 부스 앞"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-29/source-102.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-4c7e75a83bf2319b/main-wRdC3nOAX5jQex1M1Gikmke1lkafDR.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-4c7e75a83bf2319b",
+      "dimensionsCm": [
+        29,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-29/generated-1208.png",
+      "prompt": "Photorealistic-natural. ONE vertical 2:3 (1024x1536) authentic fashion photograph. Exact product from the supplied reference, placed in a new portrait. Full length standing portrait with both shoes on the floor, a little ground and headroom, eye-catching centered nearly frontal composition, natural 50mm perspective from waist height. A handsome, playful fictional 24-year-old Korean man with wavy black hair in a tousled fringe and a warm spontaneous laughing smile, glancing off to the side. He pauses outside a small vintage analog photo booth, weight on one leg and one shoulder leaned lightly on its silver metal door frame. Rich burgundy photo booth curtain, pale butter tiled wall and dark terrazzo floor. Bright warm off-axis direct flash, crisp subtle shadows and a hint of analog grain, a spontaneous Korean street style snap. Thick soft oatmeal fisherman sweater over a white T-shirt, baggy charcoal wool trousers and retro white sneakers. No hats. No signage or other people. Both arms hang naturally down in front of his thighs; hands next to each other loosely gripping the pair of short top handles of ONE fitted burgundy backpack. It hangs vertically by gravity from the actual hand grips slightly in front of his thigh, base just below knee, no gap between fingers and handles, natural tension. Front of bag completely unobscured and facing camera, readable detail, black shoulder straps fall behind it. No body wrap, no floating object, no complex hand gestures.\nReplicate the exact No.1208 in the reference, 29 cm width × 40 cm height × 17 depth, realistic relative to a 178cm tall adult. Same wine burgundy woven fabric, tall subtly tapered doctor's bag shape with folded side ends, short matching twin rounded burgundy handles with four dark rivets on two rectangular burgundy tabs, small black patch reading Himawari in white between them, same twin front pockets and two black mirrored curving zipper tracks like the reference, side slips, black back straps behind. No new straps, logos, buckles, other bags or objects. Keep the entire person and bag in sharp focus. No text besides original bag patch. No collage, watermark, digital artifacts or artificial skin.",
+      "fidelityReviewed": true,
+      "fidelityReview": "버건디색 몸판, 위쪽 양옆의 접힌 끝, 리벳 네 개와 손잡이 밑단 사이의 검은 로고 패치, 서로 마주 보는 두 곡선 지퍼와 양옆 주머니를 원본과 대조했다. 전신 사진이라 로고의 작은 글씨는 원본보다 덜 선명하다. 짧은 손잡이 가운데는 두 손에 가려지고 어깨끈은 등판 뒤로 감춰진다. 손잡이 양 끝이 양손 아래로 이어지고 몸판은 허벅지 앞에서 무릎께까지 수직으로 내려온다. 29 × 40 × 17 cm 크기와 젊은 성인 남성의 신장 대비 비율, 팔과 손목 방향, 양발 자세가 자연스럽다.",
+      "generatedSha256": "3539cecfe0b85f1b8aa3eff33bbfb2fe5f287725c2617c300e6902d769f2509d"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-29/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-29/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-29/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-29/accepted-images.json"
+}
