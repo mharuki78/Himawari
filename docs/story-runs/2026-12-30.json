@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-30T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-30T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "65549157934ac2925ca34b119d56da45b1199601",
@@ -85,8 +85,17 @@
           "fidelityNotes": "제품 원본에서 연보라색 어깨 패드와 끝끈, 앞 덮개 중앙의 로고, 베이지색 끈 두 줄과 위쪽 고리를 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2717
+      "publicationStatus": "verified",
+      "bodyChars": 2717,
+      "publication": {
+        "publishedAt": "2026-12-29T23:30:13.522Z",
+        "modifiedAt": "2026-12-29T23:30:13.522Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "articleSha256": "d971a854acf286423675cd5f06ff6ca7660b0bad3a53a21cd1083c245586874e"
+      }
     },
     {
       "id": "backpack-organizer-pocket-direction",
@@ -160,8 +169,17 @@
           "fidelityNotes": "원본에서 흰 원형 로고와 검은 손잡이, 옆에서 본 두께와 앞포켓 덮개를 확인했다. 외부 깊이 수치를 안쪽의 여유로 해석하지 않았다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2883
+      "publicationStatus": "verified",
+      "bodyChars": 2883,
+      "publication": {
+        "publishedAt": "2026-12-29T23:30:13.522Z",
+        "modifiedAt": "2026-12-29T23:30:13.522Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "articleSha256": "9acb4cae174619c8a6d24bba21982a1cd4cdb0915a6381d30cdde441a4a3c012"
+      }
     },
     {
       "id": "backpack-pen-leak-lining",
@@ -235,8 +253,17 @@
           "fidelityNotes": "원본의 베이지색 몸판과 검은색 지퍼, 가로 지퍼 아래 작은 로고, 옆주머니 입구와 가는 손잡이를 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2915
+      "publicationStatus": "verified",
+      "bodyChars": 2915,
+      "publication": {
+        "publishedAt": "2026-12-29T23:30:13.522Z",
+        "modifiedAt": "2026-12-29T23:30:13.522Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-30/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-30/first-deployment-history.json",
+        "articleSha256": "bed82604899d7dd8d0f57d6be593b099f554b9c2378266b8bac7f3eb30ba4dd8"
+      }
     }
   ]
 }
