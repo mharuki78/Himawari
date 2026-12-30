@@ -1,5 +1,74 @@
 [
   {
+    "id": "backpack-straps-wide-coat-lapels",
+    "title": "코트 깃이 넓으면 백팩 어깨끈을 깃 밑으로 넣을까",
+    "date": "2026-12-31",
+    "summary": "백팩을 메자마자 한쪽 코트 깃이 반으로 꺾인다면, 거울 앞에서 깃과 끈을 겹치는 순서를 바꿔 보세요. 단추를 여밀 때와 가방을 벗을 때도 차이가 납니다.",
+    "description": "백팩을 메자마자 한쪽 코트 깃이 반으로 꺾인다면, 거울 앞에서 깃과 끈을 겹치는 순서를 바꿔 보세요. 단추를 여밀 때와 가방을 벗을 때도 차이가 납니다.",
+    "tags": [
+      "백팩",
+      "어깨끈",
+      "겨울 코트"
+    ],
+    "image": "../assets/story/backpack-straps-wide-coat-lapels.webp",
+    "imageAlt": "AI 착용 연출. 눈 쌓인 골목에서 짙은 회색 코트 위에 연보라 백팩을 멘 여성의 뒷모습",
+    "images": [
+      "../assets/story/backpack-straps-wide-coat-lapels.webp",
+      "../assets/story/backpack-straps-wide-coat-lapels-detail.webp",
+      "../assets/story/backpack-straps-wide-coat-lapels-reference.webp"
+    ],
+    "url": "backpack-straps-wide-coat-lapels.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "거울 앞에서 코트 깃과 어깨끈을 두 가지로 겹쳐 보는 착용 비교",
+    "coreQuestion": "코트의 넓은 깃과 백팩 어깨끈이 겹칠 때 깃을 끈 위로 꺼낼지, 끈으로 덮을지 어떻게 정할까?"
+  },
+  {
+    "id": "laptop-pouch-extra-room-after-switch",
+    "title": "노트북을 작은 걸로 바꿨는데, 쓰던 파우치가 너무 클까",
+    "date": "2026-12-31",
+    "summary": "노트북 가로가 3cm 줄면 파우치 양옆에 3cm씩 남을까요? 종이 두 장을 포개서 어느 쪽이 얼마나 비는지 보고, 손잡이로 들 때도 그 여유가 괜찮을지 살펴봅니다.",
+    "description": "노트북 가로가 3cm 줄면 파우치 양옆에 3cm씩 남을까요? 종이 두 장을 포개서 어느 쪽이 얼마나 비는지 보고, 손잡이로 들 때도 그 여유가 괜찮을지 살펴봅니다.",
+    "tags": [
+      "노트북 파우치",
+      "수납칸",
+      "가로와 세로"
+    ],
+    "image": "../assets/story/laptop-pouch-extra-room-after-switch.webp",
+    "imageAlt": "AI 연출. 나무 책상에 민트색 노트북 파우치와 크기가 다른 노트북 두 대를 둔 모습",
+    "images": [
+      "../assets/story/laptop-pouch-extra-room-after-switch.webp",
+      "../assets/story/laptop-pouch-extra-room-after-switch-detail.webp",
+      "../assets/story/laptop-pouch-extra-room-after-switch-reference.webp"
+    ],
+    "url": "laptop-pouch-extra-room-after-switch.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "두 노트북의 종이 본과 수납칸 수치를 겹쳐 읽는 계산 예시",
+    "coreQuestion": "새 노트북이 작아졌을 때 파우치 안에서 늘어난 여유와 실제 움직임을 어떻게 구분할까?"
+  },
+  {
+    "id": "backpack-cat-hair-returns",
+    "title": "백팩에서 떼어 낸 고양이 털이 자꾸 다시 보인다면",
+    "date": "2026-12-31",
+    "summary": "소파에 두었을 때와 외출복 위에 멨을 때, 백팩에서 털이 다시 보이는 곳이 다를 수 있어요. 앞주머니와 어깨끈을 나눠 살피고 가방 놓는 자리를 골라 봅니다.",
+    "description": "소파에 두었을 때와 외출복 위에 멨을 때, 백팩에서 털이 다시 보이는 곳이 다를 수 있어요. 앞주머니와 어깨끈을 나눠 살피고 가방 놓는 자리를 골라 봅니다.",
+    "tags": [
+      "백팩 관리",
+      "고양이 털",
+      "앞주머니"
+    ],
+    "image": "../assets/story/backpack-cat-hair-returns.webp",
+    "imageAlt": "AI 연출. 담요 위에서 잠든 고양이 옆 소파에 빨간 백팩을 세워 둔 모습",
+    "images": [
+      "../assets/story/backpack-cat-hair-returns.webp",
+      "../assets/story/backpack-cat-hair-returns-detail.webp",
+      "../assets/story/backpack-cat-hair-returns-reference.webp"
+    ],
+    "url": "backpack-cat-hair-returns.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "앞주머니와 어깨끈에 다시 묻는 털을 따라가는 집 안 관찰 기록",
+    "coreQuestion": "백팩의 같은 자리에 고양이 털이 계속 묻을 때 내려놓는 곳과 메는 옷 가운데 무엇을 먼저 바꿔 볼까?"
+  },
+  {
     "id": "backpack-crossbody-layer-order",
     "title": "백팩과 크로스백, 어느 쪽을 먼저 멜까",
     "date": "2026-12-30",
