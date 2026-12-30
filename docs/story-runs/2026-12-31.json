@@ -6,7 +6,7 @@
     "scheduledAt": "2026-12-31T08:00:00+09:00"
   },
   "scheduledSlot": "2026-12-31T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "3a7b42980f943f275221cb5a3088e1a1ae589566",
@@ -85,8 +85,17 @@
           "fidelityNotes": "공식 제품 원본에서 연보라 몸판과 손잡이 고정 부품, 마름모 로고, 코랄 앞주머니와 윗부분의 어깨끈을 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2715
+      "publicationStatus": "verified",
+      "bodyChars": 2715,
+      "publication": {
+        "publishedAt": "2026-12-30T23:26:18.617Z",
+        "modifiedAt": "2026-12-30T23:26:18.617Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "articleSha256": "0ea60c97f34c76da146ddaa08b4962581c7bb91646d19aaf9e4452e47a33909c"
+      }
     },
     {
       "id": "laptop-pouch-extra-room-after-switch",
@@ -160,8 +169,17 @@
           "fidelityNotes": "원본의 가로로 긴 직사각 몸판, 민트 누빔, 남색 로고와 테두리, 상단 두 고리와 손잡이를 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2910
+      "publicationStatus": "verified",
+      "bodyChars": 2910,
+      "publication": {
+        "publishedAt": "2026-12-30T23:26:18.617Z",
+        "modifiedAt": "2026-12-30T23:26:18.617Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "articleSha256": "e7d83f6475b2b679bf96203dbe80ac03f2ee3896fae7163f69eb0677e06f7a09"
+      }
     },
     {
       "id": "backpack-cat-hair-returns",
@@ -235,8 +253,17 @@
           "fidelityNotes": "실제 정면의 손잡이 고정점과 검은 로고, 옆주머니, 빨간 앞주머니와 갈색 밑단, 검은 어깨끈을 원본에서 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2847
+      "publicationStatus": "verified",
+      "bodyChars": 2847,
+      "publication": {
+        "publishedAt": "2026-12-30T23:26:18.617Z",
+        "modifiedAt": "2026-12-30T23:26:18.617Z",
+        "firstDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2026-12-31/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2026-12-31/first-deployment-history.json",
+        "articleSha256": "0b05f72c02b3ae637973edf25e4b611f9f4840e0ddc9bc218e43b65323c28a2b"
+      }
     }
   ]
 }
