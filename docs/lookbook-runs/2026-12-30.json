@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-30",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-30T08:59:12.245+09:00",
+    "scheduledAt": "2026-12-30T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-30/deployment.json",
+  "baselineCommit": "d0eee71d5cf61daae4c2e35ba2460cc6ff17f886",
+  "baselineEvidence": "backups/lookbook-2026-12-30/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-30/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-30/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-30-city-0513",
+      "date": "2026-12-30",
+      "category": "city",
+      "title": "스케이트파크에서",
+      "model": "0513",
+      "color": "옐로우",
+      "productId": "no-0513-37de2764",
+      "scene": "남색 재킷에 노란 백팩을 메고 스케이트보드를 한 손에 들었어요.",
+      "alt": "AI 착용 연출. 짙은 회색 비니를 쓴 남성이 노란색 No.0513 백팩을 양어깨에 메고 스케이트보드를 잡은 채 옆을 보며 웃는 모습",
+      "image": "/assets/lookbook/2026-12-30-city-0513.webp",
+      "thumbnail": "/assets/lookbook/2026-12-30-city-0513-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "low-angle outdoor skatepark portrait with the board at his side",
+        "angle": "rear three-quarter from below shoulder level, smiling right profile",
+        "framing": "beanie to knees, backpack centered against navy jacket, about 36% of image height including loop",
+        "activity": "standing at the concrete bowl with both shoulder straps on and right hand resting on the board",
+        "setting": "sunlit skatepark with bare trees, blue sky and a curved concrete edge"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-30/source-21.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/37de2764-3e20-4279-b1e4-e319ce1ecb80/main-DC6rCZONhceP3bZhxMbd9qt4ENZVwO.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-0513-37de2764",
+      "dimensionsCm": [
+        30,
+        43,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 17페이지의 0513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-30/generated-0513.png",
+      "prompt": "Make ONE vertical 2:3 1024x1536 editorial street-style photograph for the Himawari Korean LookBook. Use the attached real product photograph as a strict physical reference for the ONE backpack in the photo, No.0513 yellow, external width 30 cm, height 43 cm, depth 15 cm. Integrate it into a real candid scene with accurate perspective and contact shadows. A stylish young Korean man, a fictional 24-year-old adult with short tousled dark hair in a charcoal ribbed beanie, warm confident side-profile smile, deep navy short work jacket over pale gray tee and relaxed dark washed denim, is standing at the lip of a pale concrete skateboard bowl with a small faded teal painted stripe on a clear chilly winter morning. His head turns a little toward a friend out of frame on his right, genuine spontaneous smile looking into the park. He's casually holding a single worn unbranded natural maple skateboard down beside his right thigh, by its edge in his right hand, wheels visible, board separate from the bag. No other people. Camera: dynamic low viewpoint a little below belt height from behind and 25 degrees to his right, relaxed three-quarter rear view, straight verticals, medium-long from beanie to just below the knees, not distant. His back is turned almost square to camera so we get a clear view of the broad front of the bag with a sliver of its right side. Bag centered, head toward upper right. Crisp winter sunlight, curved concrete lines, open cobalt blue sky above the skate park, subtle film grain and realistic skin. Cool shadows, the warm yellow bag is the color focus. Body weight on one leg, upper back upright, relaxed neck, both shoulders actually carrying the backpack with two shoulder straps over the corresponding shoulders, normal upper back height: top below nape, bottom rests near waist, flat against torso, narrower than shoulder width, no floating, twisting, sagging or extra straps. Keep EXACT attached bag, match the silhouette and details: gathered ivory collar just inside the warm buttery yellow top, beige short webbing loop, caramel peach lower quarter and two side pockets in matching colors with cream rims and small dark cinches. One black cord loop falls from center top toggle down almost to base across the broad plain yellow horizontal pocket flap, two small yellow-tipped pulls at viewer left, small upside-down pale yellow triangular logo patch with white rim at viewer right low on caramel panel, same subtle logo as reference. Keep proportions, colors, every seam and pocket and logo placement. No extra text or graphics, no captions, no watermark, no other bag. A polished yet spontaneous Korean fashion magazine photo, no studio cutout.",
+      "fidelityReviewed": true,
+      "fidelityReview": "30 × 43 × 15 cm 원본의 조인 크림색 입구, 짧은 윗고리, 노란 몸판과 주황빛 갈색 밑단, 양옆 조임 주머니, 앞 덮개 아래 왼쪽 지퍼 끈 두 개, 중앙을 따라 내려오는 검은 조임끈과 오른쪽 아래의 역삼각 패치를 확인했다. 원본보다 햇빛 아래 갈색이 조금 짙다. 패치 안의 작은 글씨는 판독하기 어렵다. 젊은 성인 남성의 양어깨를 따라 끈이 걸려 있고 가방은 등 위부터 허리까지 재킷에 닿는다. 어깨너비보다 좁고 아래로 처지지 않는다. 오른손과 보드가 가방과 겹치지 않으며 시선과 몸을 돌린 각도가 자연스럽다.",
+      "generatedSha256": "5223c05f106b86dc33dfff48cb11c5b7969935624999adc34a4dc4f2612d14b5"
+    },
+    {
+      "id": "2026-12-30-everyday-9291",
+      "date": "2026-12-30",
+      "category": "everyday",
+      "title": "창가에서 고양이와",
+      "model": "9291",
+      "color": "스카이블루",
+      "productId": "coupang-6df96140584b67f7",
+      "scene": "하늘색 백팩을 무릎 옆에 세워 뒀어요. 고양이가 손끝에 코를 살짝 대네요.",
+      "alt": "AI 착용 연출. 빨간 니트를 입고 마룻바닥에 앉은 여성이 하늘색 No.9291 백팩의 손잡이를 잡고 반대 손으로 고양이를 쓰다듬는 모습",
+      "image": "/assets/lookbook/2026-12-30-everyday-9291.webp",
+      "thumbnail": "/assets/lookbook/2026-12-30-everyday-9291-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close seated indoor portrait with a cat and a hand on the carry loop",
+        "angle": "front, slightly elevated, looking down toward the cat and the top handle",
+        "framing": "tight seated head-to-floor crop, full bag at lower left about half the frame height, cat at lower right",
+        "activity": "steadying the backpack upright by the top handle beside a bent knee and touching a cat with the other hand",
+        "setting": "wood floor beside a curtained window, bookshelf and plants in soft side light"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-30/source-126.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6df96140584b67f7/main-OakvznfepoDdmNdGfSa7fQ1f37cFmx.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6df96140584b67f7",
+      "dimensionsCm": [
+        31,
+        45,
+        15
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 7페이지의 9291 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-30/generated-9291.png",
+      "prompt": "Produce ONE photorealistic premium Korean daily style campaign photograph, 2:3 vertical 1024x1536. The uploaded catalogue image is the exact product, the same muted very pale grayish sky blue Himawari No.9291 backpack, width 31 cm height 45 cm depth 15 cm; retain the reference's true fabric, color, shape, text, proportions and every pocket and attachment. Interior snapshot from slightly above and in front, 50 mm, angled downward about 20 degrees, an intimate tight seated composition, from head to the floor immediately at her knees. A fictional stylish young adult 25-year-old Korean woman with a short black bob tucked behind one ear, tiny silver earrings, bright smiling eyes and a real delighted smile, in an airy tomato-red crewneck knit sweater, soft charcoal wide trousers and socks, seated on a warm chestnut wood floor beside a bright window in a simple modern apartment. A small silver tabby cat at her other side is nuzzling her relaxed fingertips; she smiles down at the cat. Only the one young adult, the one bag, the one cat. Quiet home moment. Her face is fully visible and naturally lit in upper center, cat at lower right, backpack upright hero on left foreground. IMPORTANT: the bag rests with its base firmly ON the floor beside her bent knee. Her near hand curls naturally around the short top handle gently steadying the bag as if about to pick it up, the other hand is by the cat. Shoulder straps tucked behind, no straps over her shoulders. Front of the bag unobstructed, squared to the camera, against her leg, all edges inside frame with a small margin, about 48 percent of picture width and a bit over half of picture height, true natural scale. The cat is away from bag on the opposite side. Reproduce the reference precisely: slightly rounded tall structured school backpack with short gray-blue carry loop, arched twin zipper lines, top small rectangular 'Himawari' patch, upper pale blue-gray mesh front pocket with white 'Himawari' wordmark centered as shown and horizontal zip, single small matching flap pouch clipped at its right with the pale hook, side compression buckles, side mesh pockets and separate bottom pocket with horizontal zip and pale gray crossed elastic on its face. No invented text, brands or decorations. Natural lived-in texture and creases, soft side daylight streaming through sheer curtains, warm reflected wood tones, beautiful candid modern Korean editorial photography, crisp detail on both eyes and product. Do not crop or cover the backpack. No added typography, watermark, collage or banner.",
+      "fidelityReviewed": true,
+      "fidelityReview": "31 × 45 × 15 cm 제품 사진과 회색이 도는 스카이블루 색, 둥근 윗선과 이중 지퍼, 상단 사각 라벨과 망사 위 흰 Himawari 표기, 오른쪽 고리에 매단 작은 덮개 파우치, 옆 버클과 망사, 아래 포켓의 교차 고무줄을 대조했다. 작은 파우치 글자까지 또렷하게 읽히지는 않는다. 젊은 성인 여성이 무릎 곁에 둔 가방의 짧은 손잡이를 감싸 쥐고 바닥이 마루에 닿아 있다. 손과 무릎 높이에 비춰 몸판 크기가 자연스럽고 고양이와 다른 손은 가방을 가리지 않는다. 등 뒤 끈은 이 각도에서 보이지 않는다.",
+      "generatedSha256": "8b77da735545275e3f73f66ca1c8b4ef68b180363593729a108c7696f33d8928"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-30/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-30/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-30/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-30/accepted-images.json"
+}
