@@ -6,7 +6,7 @@
     "scheduledAt": "2027-01-01T08:00:00+09:00"
   },
   "scheduledSlot": "2027-01-01T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "d14fb9dae979c82d364e4b54e00a8b81ce4f395a",
@@ -86,8 +86,17 @@
           "fidelityNotes": "상품 원본에서 검은 라벨과 짙은 남색 어깨끈, 두 손잡이, 밝은 가로 지퍼와 앞주머니, 옆면의 폭을 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2883
+      "publicationStatus": "verified",
+      "bodyChars": 2883,
+      "publication": {
+        "publishedAt": "2026-12-31T23:25:21.047Z",
+        "modifiedAt": "2026-12-31T23:25:21.047Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "articleSha256": "8e458a572d2048e5e9e07570e9b30c561a9c7b8096ea9aa71d1c3cab8e8522dc"
+      }
     },
     {
       "id": "backpack-zipper-cord-under-base",
@@ -162,8 +171,17 @@
           "fidelityNotes": "실물 상품 사진에서 검정 몸판과 갈색 귀, 아래 덮개 밑 무늬 끈, 그 옆의 다른 지퍼, 흰 사각 로고와 옆 그물망의 위치를 대조했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2920
+      "publicationStatus": "verified",
+      "bodyChars": 2920,
+      "publication": {
+        "publishedAt": "2026-12-31T23:25:21.047Z",
+        "modifiedAt": "2026-12-31T23:25:21.047Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "articleSha256": "933982ac85bae4a82005108d757d9e6ff68c0c7173e684814be29132ecca4f15"
+      }
     },
     {
       "id": "backpack-moves-when-opening-front-pocket",
@@ -238,8 +256,17 @@
           "fidelityNotes": "상품 정면 원본에서 검정 어깨끈과 상단 손잡이, 검은 직사각 라벨, 옅은 노랑 주머니와 검은 지퍼의 곡선, 양옆 띠를 직접 확인했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2920
+      "publicationStatus": "verified",
+      "bodyChars": 2920,
+      "publication": {
+        "publishedAt": "2026-12-31T23:25:21.047Z",
+        "modifiedAt": "2026-12-31T23:25:21.047Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-01/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-01/first-deployment-history.json",
+        "articleSha256": "bfdca952d96025a21999844b0edb9f67eab4198d6d9838c9dc4c799658fff150"
+      }
     }
   ]
 }
