@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-31",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2026-12-31T09:00:44.163+09:00",
+    "scheduledAt": "2026-12-31T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2026-12-31/deployment.json",
+  "baselineCommit": "9f03dc489ae29f90462e333c03874a44f7ea0908",
+  "baselineEvidence": "backups/lookbook-2026-12-31/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2026-12-31/products.json",
+  "recentVisualReview": "backups/lookbook-2026-12-31/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2026-12-31-city-1223",
+      "date": "2026-12-31",
+      "category": "city",
+      "title": "횡단보도를 건너며",
+      "model": "1223",
+      "color": "핑크",
+      "productId": "coupang-1753fa3b1fed47bb",
+      "scene": "남색 누빔 재킷 위에 분홍색 백팩을 메고 횡단보도를 건너요.",
+      "alt": "AI 착용 연출. 귀마개를 한 여성이 히마와리 No.1223 핑크 백팩을 양어깨에 메고 횡단보도를 건너며 오른쪽을 돌아보는 모습",
+      "image": "/assets/lookbook/2026-12-31-city-1223.webp",
+      "thumbnail": "/assets/lookbook/2026-12-31-city-1223-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "street-in-motion",
+        "angle": "low-rear-three-quarter",
+        "framing": "full-body",
+        "activity": "양어깨에 백팩을 메고 오른쪽을 보며 횡단보도를 건넌다.",
+        "setting": "겨울 햇살에 그림자가 길게 드리운 도심 횡단보도"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-31/source-64.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-1753fa3b1fed47bb/main-ejj6F4UuOew4O0WlSiVxJyNApVukuM.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-1753fa3b1fed47bb",
+      "dimensionsCm": [
+        29,
+        40,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 29페이지의 1223 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2026-12-31/generated-1223.png",
+      "prompt": "Create one new photographic image, 1024 × 1536 portrait 2:3. The uploaded studio photo is the authoritative object reference for the single Himawari No.1223 PINK backpack. Rephotograph this exact product worn on both shoulders in a contemporary Seoul winter street-style snap. Candid, natural, joyful, stylish, photo-real, meticulous textiles. A fictional stylish young Korean adult woman aged 24 with a neat short black bob, soft charcoal earmuffs, hip-length midnight navy quilted blouson, light stonewashed wide leg jeans and classic ivory sneakers, caught mid-stride across the bold white zebra stripes of a small traffic-free city intersection in crisp bright winter morning sun. She walks at a diagonal away toward frame right, glancing to her right at something outside frame with a lively smiling profile. Her shoulders are relaxed, hands free, anatomically correct natural gait. Entire figure, from head to both shoes with some stripes visible below, about 83% of frame height. 40 mm lens, camera at knee height looking slightly upward, three-quarter from behind (about 25 degrees off her back so the exterior face of the bag remains clearly legible). Level vertical lines. Sparse cool glass city blocks softly out of focus, blue sky, low winter sunshine catching her hair, long oblique shadows, easy negative space to the right. No other people or readable signage. \nKeep bag physically real and identical to the reference. 29 cm wide, 40 cm high, 14 cm deep on a 168 cm tall adult. Normal modest-sized backpack, centered and snug along her back from shoulder blades to natural waist, flush against jacket with local compression and contact shadows. Both fitted shoulder straps over actual shoulders bearing the bag, no levitation, rotation, dangling low or exaggerated size. Dusty pale blush pink softly structured tall rectangle with broad smooth curved-over top, black main zipper at sides, short thin black webbing loop at top center. Preserve exactly the one large projecting rounded rectangular lower front compartment surrounded on three sides by black inverted U zip, one slim horizontal black zipper with long pull at left, small centered black fabric rectangle with the tiny 'Himawari' wordmark beneath, shallow side pockets, black pulls. Match photo for all proportions, color, logo position and hardware. Keep outer face unobstructed and tack sharp. No charms, slogans, other bags, text overlays, watermarks, collages or graphics.",
+      "fidelityReviewed": true,
+      "fidelityReview": "제품 정면 원본과 생성 사진을 확대해 대조했다. 연분홍색 몸판 위쪽이 둥글게 넘어가며 검은 손잡이가 짧게 보인다. 앞주머니를 세 면으로 두른 검은 지퍼, 가로 지퍼와 왼쪽 손잡이, 아래의 검은 직사각형 로고와 옆주머니가 원본과 같은 위치에 있다. 전신 사진이라 로고의 작은 글자는 흐리다. 젊은 성인이 걸을 때 두 어깨끈이 재킷을 따라 어깨에 걸리고 가방이 등 가운데에 붙어 허리까지 내려온다. 가방 높이는 인물 키의 약 4분의 1로, 29 × 40 × 14 cm 외형과 어울린다. 내디딘 발, 뒤쪽 발끝과 팔의 방향도 확인했다.",
+      "generatedSha256": "85f2ae8447090336af1d533ca2d658f3b59f85ad504860c83c243f8820b5dfec"
+    },
+    {
+      "id": "2026-12-31-travel-1230",
+      "date": "2026-12-31",
+      "category": "travel",
+      "title": "기차 창밖의 눈 풍경",
+      "model": "1230",
+      "color": "민트",
+      "productId": "no-1230-4419256b",
+      "scene": "민트색 백팩을 무릎에 올려놓고 창밖을 바라봐요. 눈 덮인 산 아래로 집들이 보여요.",
+      "alt": "AI 착용 연출. 기차 창가에 앉은 남성이 무릎에 세운 히마와리 No.1230 민트 백팩의 손잡이를 잡고 눈 덮인 산을 바라보는 모습",
+      "image": "/assets/lookbook/2026-12-31-travel-1230.webp",
+      "thumbnail": "/assets/lookbook/2026-12-31-travel-1230-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "window-light-seated-portrait",
+        "angle": "near-frontal",
+        "framing": "seated-head-to-knees",
+        "activity": "백팩을 무릎 위에 세워 손잡이를 가볍게 잡고 창밖을 바라본다.",
+        "setting": "눈 덮인 들판과 산이 보이는 기차 창가의 파란 좌석"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2026-12-31/source-9.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/4419256b-1ebf-4c1b-a820-456c9e4e507e/main-JNlhfBlRE80ziG0hiBl20igi2NeiDb.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-1230-4419256b",
+      "dimensionsCm": [
+        32,
+        40,
+        18
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 15페이지의 1230 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2026-12-31/generated-1230.png",
+      "prompt": "One beautifully observed candid travel fashion photograph in vertical 2:3, 1024x1536. Use the attached studio object photograph as the exact reference for a single Himawari No.1230 pale mint backpack. It is 32 cm wide x 40 cm high x 18 cm deep. Show a fictional good-looking 25-year-old Korean adult man with casually tousled dark hair, an expressive warm relaxed half-smile, dark rust-red ribbed crewneck knit over white T-shirt, charcoal wool trousers, sitting naturally on a deep blue train seat, quietly looking out of a big train window at a streak of snow-covered winter countryside. Daylight falls softly across his cheek from the side. Editorial Korean style snap, honest textures, quiet winter color palette, subtly blurred landscape through glass. No one else in the frame. \nIntimate seated portrait, from front at a slight three-quarter angle across the aisle toward the window, camera just above his eye line tilted slightly down. Crop just below knees, with natural headroom. Short telephoto perspective. His upright backpack rests solidly on his overlapping field of thighs, bag back lightly touching his sweater, base visibly pressing into both legs, outer face toward camera and fully visible with correct perspective and proportions; the bag occupies about 42 percent of picture height. His near hand loosely holds the little black carry handle from above while his other hand rests at the outer side of his knee. Relaxed elbows, realistic fingers, no wrapping hands around the front, not wearing the straps, no levitation, no chest carry. Shoulder straps folded behind the bag. Sharply resolve both the bag and the face. \nPreserve every distinctive reference detail: pale green mint slightly crinkled fabric, rounded dome with black zip binding and two black loop pulls meeting at top, short single black webbing handle. Exactly TWO large separate tall matching mint front pockets aligned side by side, with paired vertical black edging at center. Each has a rounded black mesh panel across its upper section outlined in black tape, a thin horizontal black zip just above the mesh with a loop pull. One tiny down-pointing black triangular 'Himawari' brand patch near the outer bottom right of the right pocket. Match relative sizes and location precisely. No extra pocket, logo, text, charm, other luggage, visible ad, caption, watermark or collage.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성 사진에서 옅은 민트색 몸판, 둥근 상단 둘레와 고리 두 개, 나란한 앞주머니 두 개와 검은 망사, 각 가로 지퍼와 중앙의 검은 테두리를 직접 비교했다. 오른쪽 아래의 검은 역삼각형 로고와 흰 글씨 위치가 맞다. 로고 아래 작은 글씨는 판독하기 어렵다. 젊은 성인이 앉은 상태에서 양쪽 허벅지 위에 가방 바닥이 닿고 몸판은 배에 기대 있다. 한 손으로 짧은 검은 손잡이를 쥐고 반대 손은 무릎에 얹었다. 어깨끈은 몸판 뒤로 가려져 있다. 32 × 40 × 18 cm 크기에 맞게 가방 너비가 어깨보다 좁고 상단은 가슴 높이에 온다. 화면 높이의 약 44%가 가방 몸판이다.",
+      "generatedSha256": "75fdb35149171ed0fab6aed3ab39ea5262723d843817878c15d5ce2be07ec444"
+    }
+  ],
+  "visualReview": "backups/lookbook-2026-12-31/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2026-12-31/optimization.json",
+  "languageReview": "backups/lookbook-2026-12-31/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2026-12-31/accepted-images.json"
+}

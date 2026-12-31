@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026-12-31-city-1223",
+    "date": "2026-12-31",
+    "category": "city",
+    "title": "횡단보도를 건너며",
+    "model": "1223",
+    "color": "핑크",
+    "productId": "coupang-1753fa3b1fed47bb",
+    "scene": "남색 누빔 재킷 위에 분홍색 백팩을 메고 횡단보도를 건너요.",
+    "alt": "AI 착용 연출. 귀마개를 한 여성이 히마와리 No.1223 핑크 백팩을 양어깨에 메고 횡단보도를 건너며 오른쪽을 돌아보는 모습",
+    "image": "/assets/lookbook/2026-12-31-city-1223.webp",
+    "thumbnail": "/assets/lookbook/2026-12-31-city-1223-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2026-12-31-travel-1230",
+    "date": "2026-12-31",
+    "category": "travel",
+    "title": "기차 창밖의 눈 풍경",
+    "model": "1230",
+    "color": "민트",
+    "productId": "no-1230-4419256b",
+    "scene": "민트색 백팩을 무릎에 올려놓고 창밖을 바라봐요. 눈 덮인 산 아래로 집들이 보여요.",
+    "alt": "AI 착용 연출. 기차 창가에 앉은 남성이 무릎에 세운 히마와리 No.1230 민트 백팩의 손잡이를 잡고 눈 덮인 산을 바라보는 모습",
+    "image": "/assets/lookbook/2026-12-31-travel-1230.webp",
+    "thumbnail": "/assets/lookbook/2026-12-31-travel-1230-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-30-city-0513",
     "date": "2026-12-30",
     "category": "city",
