@@ -1,0 +1,245 @@
+{
+  "date": "2027-01-01",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2027-01-01T08:00:03.876+09:00",
+    "scheduledAt": "2027-01-01T08:00:00+09:00"
+  },
+  "scheduledSlot": "2027-01-01T08:00:00+09:00",
+  "stage": "prepared-content",
+  "expectedCount": 3,
+  "expectedGeneratedImages": 6,
+  "publicationBaselineCommit": "d14fb9dae979c82d364e4b54e00a8b81ce4f395a",
+  "publicationBaselineEvidence": "backups/story-2027-01-01/baseline-deployment.json",
+  "completionReceipt": "backups/story-runs/2027-01-01.deployment.json",
+  "posts": [
+    {
+      "id": "backpack-over-jacket-back-print",
+      "title": "등에 큰 그림이 있는 재킷, 백팩을 메면 어디까지 보일까",
+      "editorialForm": "재킷을 펼쳐 놓은 사진과 착용 사진을 나란히 읽는 코디 노트",
+      "coreQuestion": "재킷의 등판 그림을 살리고 싶을 때 백팩의 어느 부분을 그림과 겹쳐 봐야 할까?",
+      "summary": "큰 원이 그려진 재킷에 네이비 백팩을 메면 양옆에 주황색이 조금씩 보입니다. 그림의 모양을 살릴 때와 색만 남겨도 좋을 때, 가방을 고르는 기준이 달라집니다.",
+      "tags": [
+        "백팩",
+        "재킷",
+        "등판 프린트",
+        "옷차림"
+      ],
+      "color": "네이비",
+      "related": "backpack-color-selection-guide",
+      "model": "No.9001",
+      "productId": "no-9001-d60dec59",
+      "url": "https://himawari.co.kr/story/backpack-over-jacket-back-print.html",
+      "dimensionsCm": {
+        "width": 28,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-over-jacket-back-print.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2027-01-01/source-8.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-over-jacket-back-print.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-8.jpg",
+          "role": "등판 그림과 가방의 겹침",
+          "alt": "AI 착용 연출. 크림색 재킷 위에 네이비 백팩을 멘 사람의 등에서 가방 양옆으로 주황색 무늬가 보이는 모습",
+          "caption": "AI 착용 연출. 백팩 양쪽 가장자리에 주황색 곡선이 조금씩 남았습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-9001-hero-v2.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.9001. Exact dark navy 28 cm wide, 40 cm high, 17 cm deep backpack: slightly tapered framed top, twin navy short carry handles meeting under tiny dark keeper, paired metal studs at each front tab, centered small rectangular black Himawari logo patch, one broad boxy navy front pocket with horizontal pale metal zipper and brown leather-like tab at left, navy side slip pocket, main zip with tan end, padded navy shoulder straps. Match the reference face exactly. A candid Korean winter street style snap outside a modern brick design studio with side sunlight, softly blurred. An attractive fictional 25-year-old Korean man with wavy black hair and cheerful profile in an oversized warm ecru canvas stadium jacket with one LARGE solid rust-orange circle printed centrally across the back, like a simple sun disk, and dark jeans. A natural three-quarter rear portrait from hair to upper thighs as he looks slightly to one side. BOTH shoulder straps correctly worn. Center the pack snugly against his back from shoulder blades to belt line, realistic scale. The 39 cm rust circle is on jacket fabric BEHIND the bag, its center completely hidden. Only two slim curved rust crescents peek out from both sides of the 28 cm navy pack. No writing or pattern at all on the bag. Ensure large legible bag in sharp focus. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.\n\nImagegen correction, second pass: Precise object edit. Image 1 is the edit target, an existing staged landscape portrait. Image 2 is the original No.9001 navy 28 x 40 x 17 cm studio backpack product reference. Change ONLY the blank black small brand label between the handles on the front of the navy backpack in image 1: reproduce the tiny white 'Himawari' lettering and subtle short white lines underneath on that existing small black patch exactly like the reference. Keep it small. Preserve every other pixel as closely as possible including the young adult man, his pose, the rust orange parts of the jacket print peeking from BOTH sides of the bag, authentic correctly supported bag position on both shoulders, shape, navy material, hardware, handles, zipper and pocket, landscape framing, backdrop, sunlight and color. No typography elsewhere, no watermarks or additional logos. Return only the finished full landscape scene.",
+          "generator": "imagegen",
+          "fidelityNotes": "수정본을 실물과 직접 대조했다. 네이비 몸판과 각진 바닥, 검은 라벨의 흰 글씨, 손잡이 고정띠와 양쪽 금속 장식, 앞주머니의 밝은 지퍼와 갈색 손잡이를 확인했다. 양 어깨끈이 등 가까이 몸판을 받치고 가방이 허리 위로 내려온다. 가로 28, 세로 40cm의 세로형 비율을 참고했으며 작은 라벨 문구는 실물에서 확인한다.",
+          "generatedSha256": "6146de1e3d4d8933cfae446e4a165acced264fa7f8d288600bbaed611a3ea6e8"
+        },
+        {
+          "image": "assets/story/backpack-over-jacket-back-print-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-8.jpg",
+          "role": "펼친 재킷 위의 그림 위치",
+          "alt": "AI 연출. 나무 바닥에 펼친 재킷의 주황색 원 오른쪽에 네이비 백팩을 놓은 모습",
+          "caption": "AI 연출. 그림의 중심과 테두리가 보이도록 백팩을 오른쪽으로 옮겨 놓았습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-9001-detail.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.9001. Exact dark navy 28 cm wide, 40 cm high, 17 cm deep backpack: slightly tapered framed top, twin navy short carry handles meeting under tiny dark keeper, paired metal studs at each front tab, centered small rectangular black Himawari logo patch, one broad boxy navy front pocket with horizontal pale metal zipper and brown leather-like tab at left, navy side slip pocket, main zip with tan end, padded navy shoulder straps. Match the reference face exactly. Directly overhead flat lay on pale matte oak, no people. An oversized ecru cotton stadium jacket lying on its front so we see the BACK, sleeves loosely spread, one large flat rust-orange circle 39 cm diameter printed on the center back like a sun. Set the real backpack upright in the picture but physically lying flat on its straps facing the camera, overlapping just the RIGHT third of that disk. Leave a broad portion of the plain circular rust print visible to the left so the reader can compare the width of print and backpack. Show the ENTIRE front of backpack including handles, no markings on bag beyond actual product details. Delicate raking side light from a tall window. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 나란히 보고 손잡이 두 줄과 고정띠, 어깨끈, 중앙의 검은 라벨과 양옆 리벳, 앞주머니와 지퍼 색을 확인했다. 짙은 남색 몸판의 가로세로 비율을 유지했다. 재킷과 가방의 크기를 실측 비교한 사진으로 쓰지 않는다.",
+          "generatedSha256": "5d409d5be66cb99efaab397a8546c7853f70ed652250cc10abb8d7a1a5befeeb"
+        },
+        {
+          "image": "assets/story/backpack-over-jacket-back-print-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2027-01-01/source-8.jpg",
+          "role": "실물의 손잡이와 윗모서리",
+          "alt": "실제 제품 사진. No.9001 네이비 백팩의 상단 손잡이와 앞주머니, 옆면",
+          "caption": "실제 제품 사진. No.9001은 몸판 위로 짧은 손잡이가 올라옵니다.",
+          "width": 720,
+          "height": 720,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg",
+          "fidelityNotes": "상품 원본에서 검은 라벨과 짙은 남색 어깨끈, 두 손잡이, 밝은 가로 지퍼와 앞주머니, 옆면의 폭을 직접 확인했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2883
+    },
+    {
+      "id": "backpack-zipper-cord-under-base",
+      "title": "백팩을 내려놓을 때 지퍼 끈 끝이 밑에 깔린다면",
+      "editorialForm": "가방을 들었다 놓는 동작을 거꾸로 짚어 보는 끈 점검 기록",
+      "coreQuestion": "백팩을 내려놓은 뒤 앞주머니 지퍼 끈 끝이 안 보이면 바닥에 눌린 건지 어떻게 알 수 있을까?",
+      "summary": "백팩을 들면 보이던 지퍼 끈이 내려놓자마자 사라집니다. 끈을 잡아당기기 전에 가방 밑과 앞주머니 덮개를 차례로 살펴보세요.",
+      "tags": [
+        "백팩",
+        "지퍼 끈",
+        "앞주머니",
+        "가방 관리"
+      ],
+      "color": "브라운",
+      "related": "backpack-bottom-corner-wear",
+      "model": "No.0423",
+      "productId": "coupang-e733b49430ffbe4d",
+      "url": "https://himawari.co.kr/story/backpack-zipper-cord-under-base.html",
+      "dimensionsCm": {
+        "width": 32,
+        "height": 42,
+        "depth": 13
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 9페이지의 0423 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "image": "assets/story/backpack-zipper-cord-under-base.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2027-01-01/source-84.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-zipper-cord-under-base.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-84.jpg",
+          "role": "앞주머니에서 바닥까지 이어지는 끈",
+          "alt": "AI 연출. 나무 벤치 위 검정 백팩의 강아지 얼굴 아래로 가는 지퍼 끈이 늘어져 앞쪽으로 굽은 모습",
+          "caption": "AI 연출. 아래쪽 앞주머니에서 내려온 끈 끝이 벤치 위로 나와 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-0423-hero.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.0423. Exact black fabric backpack 32 cm wide 42 high 13 deep. Gently domed black top. One large tan dog-face pouch in the upper half, elongated muzzle to viewer left with brown circular nose, two black vertical eyes and ONE brown ear on viewer right. Lower rounded rectangle black pocket with black zip border, narrow straight horizontal fabric lip and a slender black pull cord flecked with white at LEFT below that lip, its black tip reaching to the base. Small white square outline Himawari wordmark low right. Side black mesh. Exact reference only. Low, straight-on still life, the entire backpack resting upright on clean, light birch bench at home with muted teal wainscoting behind and a soft edge of a window in bright side light. The bag is fully closed, slightly left of center. The black and white flecked cord drops from the lower left zipper as in reference, its last centimeter bending naturally FORWARD onto the pale wood in front of the base. Keep the line of contact, cord and the whole silhouette clear. Restrained beautiful lifestyle photography, no people. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.",
+          "generator": "imagegen",
+          "fidelityNotes": "원본과 비교해 검정 둥근 몸판, 황갈색 얼굴과 오른쪽 갈색 귀, 아래 주머니와 우측 사각 로고, 옆 그물과 띠, 왼쪽 무늬 끈을 확인했다. 정면에서 가로 32, 세로 42cm에 맞는 비율로 보인다. 끈 길이는 실측하지 않았다.",
+          "generatedSha256": "20f6623056bb2c959df93734f784d25e28f0d67d5c4f105fff035f9a0eed37ff"
+        },
+        {
+          "image": "assets/story/backpack-zipper-cord-under-base-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-84.jpg",
+          "role": "지퍼 두 곳과 끈 끝의 구별",
+          "alt": "AI 연출. 검정 앞주머니 왼쪽 가장자리의 지퍼 손잡이와 덮개 아래의 흰 점무늬 끈을 가까이 본 모습",
+          "caption": "AI 연출. 왼쪽 테두리의 손잡이와 덮개 아래의 무늬 끈을 따로 볼 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-0423-detail.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.0423. Exact black fabric backpack 32 cm wide 42 high 13 deep. Gently domed black top. One large tan dog-face pouch in the upper half, elongated muzzle to viewer left with brown circular nose, two black vertical eyes and ONE brown ear on viewer right. Lower rounded rectangle black pocket with black zip border, narrow straight horizontal fabric lip and a slender black pull cord flecked with white at LEFT below that lip, its black tip reaching to the base. Small white square outline Himawari wordmark low right. Side black mesh. Exact reference only. Macro product detail from bench surface, tight crop shows JUST the lower front pocket and hem of this backpack, centered on the thin black zipper pull with white flecks hanging from under the horizontal black lip left of center, its little black tip resting flat on top of the honey-colored bench just in front of the bag base. Resolve black woven fabric, seam, black border zipper curving down the left, thin dangling cord catching soft window light. Include the small white outlined square Himawari logo at lower right of pocket. Dog pouch is above crop. No new parts, no staged damage, no loose fibers, no people. Show the tip, never pass through fabric. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.",
+          "generator": "imagegen",
+          "fidelityNotes": "확대해 가장자리 지퍼와 덮개 아래의 가는 끈이 구분되는지, 오른쪽 흰 테두리 로고와 검정 주머니 봉제선, 옆 띠가 원본과 맞는지 봤다. 아래쪽만 담아 귀와 어깨끈은 프레임 밖이다. 끈 끝의 모양과 길이는 예시다.",
+          "generatedSha256": "f6dce20505801b2bf11fcb48a110f6330e96577a5d77bd64d93aad1efa59c942"
+        },
+        {
+          "image": "assets/story/backpack-zipper-cord-under-base-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2027-01-01/source-84.jpg",
+          "role": "실물 앞면의 지퍼 끈 위치",
+          "alt": "실제 제품 사진. No.0423 브라운의 강아지 얼굴과 아래 검정 앞주머니 왼쪽에 달린 지퍼 끈",
+          "caption": "실제 제품 사진. No.0423 브라운의 아래 주머니 왼쪽에 무늬 끈이 보입니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-e733b49430ffbe4d/main-brJHq1r30m8drE0LSnC7wTdrj4N74r.jpg",
+          "fidelityNotes": "실물 상품 사진에서 검정 몸판과 갈색 귀, 아래 덮개 밑 무늬 끈, 그 옆의 다른 지퍼, 흰 사각 로고와 옆 그물망의 위치를 대조했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2920
+    },
+    {
+      "id": "backpack-moves-when-opening-front-pocket",
+      "title": "백팩 앞주머니 지퍼를 당기면 왜 가방이 통째로 따라올까",
+      "editorialForm": "곡선 지퍼를 열고 닫을 때 손의 위치를 묻고 답하는 사용 상담",
+      "coreQuestion": "앞주머니 지퍼를 당길 때 가방이 밀리는 경우와 지퍼가 걸리는 경우를 어떻게 구분하고 어디를 받칠까?",
+      "summary": "손잡이를 당겨도 앞주머니는 그대로인데 백팩만 책상 위를 미끄러질 때가 있습니다. 가방 바닥과 지퍼가 달린 천을 따로 보면 어느 손을 옮길지 알 수 있습니다.",
+      "tags": [
+        "백팩",
+        "곡선 지퍼",
+        "앞주머니",
+        "가방 사용법"
+      ],
+      "color": "옐로우",
+      "related": "backpack-zipper-hardware-care",
+      "model": "No.1208",
+      "productId": "coupang-2b4e181f9e79c3c0",
+      "url": "https://himawari.co.kr/story/backpack-moves-when-opening-front-pocket.html",
+      "dimensionsCm": {
+        "width": 29,
+        "height": 40,
+        "depth": 17
+      },
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 30페이지의 1208 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "image": "assets/story/backpack-moves-when-opening-front-pocket.webp",
+      "imageKind": "generated",
+      "reference": "backups/story-2027-01-01/source-120.jpg",
+      "images": [
+        {
+          "image": "assets/story/backpack-moves-when-opening-front-pocket.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-120.jpg",
+          "role": "책상과 백팩 바닥의 위치",
+          "alt": "AI 연출. 밝은 책상 위에 세워 둔 연노랑 백팩의 앞주머니 두 개와 오른쪽의 수첩",
+          "caption": "AI 연출. 가방 바닥과 수첩 사이를 보면 가방이 움직였는지 가늠할 수 있습니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-1208-hero.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.1208. The exact light buttery pale yellow boxy 29 cm wide, 40 high, 17 deep backpack with matching short twin handles with black keeper and two black rivets on each front tab, small centered black rectangular Himawari logo, black padded shoulder straps behind, side pockets with black trim. Two and only two mirror image separate raised front pockets, each with a curved black zip that begins at the upper OUTER corner then curves down toward the center, ending almost vertically near the bottom. Slim black rubber pull tabs at the two outside tops. Keep exact product proportions, shape and reference details. A candid medium-wide still life of the entire closed backpack standing on a spacious smooth pale gray laminate table at a bright airy work studio, a plain closed terracotta notebook and silver pen off to the far right, soft sage wall with light from a frosted window. Eye level of the table, minimal three-quarter angle mostly front. Generous negative space on tabletop and a defined shadow where base rests. A simple balanced photograph with rich material detail. No human subjects. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.",
+          "generator": "imagegen",
+          "fidelityNotes": "실물과 비교해 연노랑 각진 몸판, 검은 어깨끈과 짧은 손잡이 고정띠, 중앙 검은 라벨, 리벳과 좌우로 마주 보는 검은 곡선 지퍼 두 줄을 확인했다. 세로로 긴 29 대 40 비율이며 바닥이 책상에 닿아 있다.",
+          "generatedSha256": "76a63ec24ef4d10009f8d7eb9cf2a069b8fa415535873992542e420b2c5b80b0"
+        },
+        {
+          "image": "assets/story/backpack-moves-when-opening-front-pocket-detail.webp",
+          "imageKind": "generated",
+          "reference": "backups/story-2027-01-01/source-120.jpg",
+          "role": "곡선 지퍼 바깥쪽을 받치는 손",
+          "alt": "AI 연출. 연노랑 백팩 오른쪽 앞주머니의 검은 곡선 지퍼 바깥에 엄지를 댄 모습",
+          "caption": "AI 연출. 엄지는 지퍼가 지날 길을 비켜서 가방 옆을 받칩니다.",
+          "width": 1440,
+          "height": 960,
+          "fidelityReviewed": true,
+          "generatedSource": "backups/story-2027-01-01/generated-1208-detail.png",
+          "prompt": "Create one photorealistic editorial photograph for a Korean bag magazine, horizontal landscape 3:2. Use the single attached catalog photo only as the strict product reference for Himawari No.1208. The exact light buttery pale yellow boxy 29 cm wide, 40 high, 17 deep backpack with matching short twin handles with black keeper and two black rivets on each front tab, small centered black rectangular Himawari logo, black padded shoulder straps behind, side pockets with black trim. Two and only two mirror image separate raised front pockets, each with a curved black zip that begins at the upper OUTER corner then curves down toward the center, ending almost vertically near the bottom. Slim black rubber pull tabs at the two outside tops. Keep exact product proportions, shape and reference details. A tight front close-up on the mirrored CURVED black zippers. Include the two front pockets and black central logo above. A single anatomically correct young adult's right hand entering from the right gently steadies the bag at the pale yellow side panel next to the outer top of the right pocket without covering the curved zipper. Its thumb lies flat on the yellow fabric OUTSIDE the black track and fingertips wrap behind the right side naturally. Closed zippers and their small tab pulls visible, nothing being tugged. Pale grey laminate tabletop, filtered sunlight; crop through handles at the top. Only one hand. No opening or inner parts. Natural color, impeccable realistic physical contact and grounded shadows, subtle analog texture, high resolution. No typography, watermark, graphic, collage, additional bags, new logos, additional accessories or invented product features.",
+          "generator": "imagegen",
+          "fidelityNotes": "손가락이 지퍼 위를 덮지 않고 옆선을 잡는지 직접 봤다. 검정 라벨과 리벳, 앞주머니 두 개의 곡선과 간격, 짧은 검정 손잡이, 양쪽의 띠와 노란 바탕색이 실물과 유사하다. 상단 손잡이는 화면 밖이다.",
+          "generatedSha256": "2b4469d7449ac0690dacad61e2a35a091295c49f716b8f76a1147242a3ff5f0b"
+        },
+        {
+          "image": "assets/story/backpack-moves-when-opening-front-pocket-reference.webp",
+          "imageKind": "reference",
+          "reference": "backups/story-2027-01-01/source-120.jpg",
+          "role": "두 앞주머니의 실제 곡선",
+          "alt": "실제 제품 사진. No.1208 옐로우 앞면에 검은 지퍼가 양쪽 위에서 가운데 아래로 휘어지는 모습",
+          "caption": "실제 제품 사진. No.1208 옐로우의 앞주머니 지퍼는 양쪽에서 서로 마주 보며 휩니다.",
+          "width": 1000,
+          "height": 1000,
+          "fidelityReviewed": true,
+          "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-2b4e181f9e79c3c0/main-98IDwlYPlhvH0tE832ygRIozAqyQMD.jpg",
+          "fidelityNotes": "상품 정면 원본에서 검정 어깨끈과 상단 손잡이, 검은 직사각 라벨, 옅은 노랑 주머니와 검은 지퍼의 곡선, 양옆 띠를 직접 확인했다."
+        }
+      ],
+      "publicationStatus": "awaiting-first-deployment",
+      "bodyChars": 2920
+    }
+  ]
+}

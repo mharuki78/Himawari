@@ -1,5 +1,77 @@
 [
   {
+    "id": "backpack-over-jacket-back-print",
+    "title": "등에 큰 그림이 있는 재킷, 백팩을 메면 어디까지 보일까",
+    "date": "2027-01-01",
+    "summary": "큰 원이 그려진 재킷에 네이비 백팩을 메면 양옆에 주황색이 조금씩 보입니다. 그림의 모양을 살릴 때와 색만 남겨도 좋을 때, 가방을 고르는 기준이 달라집니다.",
+    "description": "큰 원이 그려진 재킷에 네이비 백팩을 메면 양옆에 주황색이 조금씩 보입니다. 그림의 모양을 살릴 때와 색만 남겨도 좋을 때, 가방을 고르는 기준이 달라집니다.",
+    "tags": [
+      "백팩",
+      "재킷",
+      "등판 프린트",
+      "옷차림"
+    ],
+    "image": "../assets/story/backpack-over-jacket-back-print.webp",
+    "imageAlt": "AI 착용 연출. 크림색 재킷 위에 네이비 백팩을 멘 사람의 등에서 가방 양옆으로 주황색 무늬가 보이는 모습",
+    "images": [
+      "../assets/story/backpack-over-jacket-back-print.webp",
+      "../assets/story/backpack-over-jacket-back-print-detail.webp",
+      "../assets/story/backpack-over-jacket-back-print-reference.webp"
+    ],
+    "url": "backpack-over-jacket-back-print.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "재킷을 펼쳐 놓은 사진과 착용 사진을 나란히 읽는 코디 노트",
+    "coreQuestion": "재킷의 등판 그림을 살리고 싶을 때 백팩의 어느 부분을 그림과 겹쳐 봐야 할까?"
+  },
+  {
+    "id": "backpack-zipper-cord-under-base",
+    "title": "백팩을 내려놓을 때 지퍼 끈 끝이 밑에 깔린다면",
+    "date": "2027-01-01",
+    "summary": "백팩을 들면 보이던 지퍼 끈이 내려놓자마자 사라집니다. 끈을 잡아당기기 전에 가방 밑과 앞주머니 덮개를 차례로 살펴보세요.",
+    "description": "백팩을 들면 보이던 지퍼 끈이 내려놓자마자 사라집니다. 끈을 잡아당기기 전에 가방 밑과 앞주머니 덮개를 차례로 살펴보세요.",
+    "tags": [
+      "백팩",
+      "지퍼 끈",
+      "앞주머니",
+      "가방 관리"
+    ],
+    "image": "../assets/story/backpack-zipper-cord-under-base.webp",
+    "imageAlt": "AI 연출. 나무 벤치 위 검정 백팩의 강아지 얼굴 아래로 가는 지퍼 끈이 늘어져 앞쪽으로 굽은 모습",
+    "images": [
+      "../assets/story/backpack-zipper-cord-under-base.webp",
+      "../assets/story/backpack-zipper-cord-under-base-detail.webp",
+      "../assets/story/backpack-zipper-cord-under-base-reference.webp"
+    ],
+    "url": "backpack-zipper-cord-under-base.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "가방을 들었다 놓는 동작을 거꾸로 짚어 보는 끈 점검 기록",
+    "coreQuestion": "백팩을 내려놓은 뒤 앞주머니 지퍼 끈 끝이 안 보이면 바닥에 눌린 건지 어떻게 알 수 있을까?"
+  },
+  {
+    "id": "backpack-moves-when-opening-front-pocket",
+    "title": "백팩 앞주머니 지퍼를 당기면 왜 가방이 통째로 따라올까",
+    "date": "2027-01-01",
+    "summary": "손잡이를 당겨도 앞주머니는 그대로인데 백팩만 책상 위를 미끄러질 때가 있습니다. 가방 바닥과 지퍼가 달린 천을 따로 보면 어느 손을 옮길지 알 수 있습니다.",
+    "description": "손잡이를 당겨도 앞주머니는 그대로인데 백팩만 책상 위를 미끄러질 때가 있습니다. 가방 바닥과 지퍼가 달린 천을 따로 보면 어느 손을 옮길지 알 수 있습니다.",
+    "tags": [
+      "백팩",
+      "곡선 지퍼",
+      "앞주머니",
+      "가방 사용법"
+    ],
+    "image": "../assets/story/backpack-moves-when-opening-front-pocket.webp",
+    "imageAlt": "AI 연출. 밝은 책상 위에 세워 둔 연노랑 백팩의 앞주머니 두 개와 오른쪽의 수첩",
+    "images": [
+      "../assets/story/backpack-moves-when-opening-front-pocket.webp",
+      "../assets/story/backpack-moves-when-opening-front-pocket-detail.webp",
+      "../assets/story/backpack-moves-when-opening-front-pocket-reference.webp"
+    ],
+    "url": "backpack-moves-when-opening-front-pocket.html",
+    "author": "히마와리 편집팀",
+    "editorialForm": "곡선 지퍼를 열고 닫을 때 손의 위치를 묻고 답하는 사용 상담",
+    "coreQuestion": "앞주머니 지퍼를 당길 때 가방이 밀리는 경우와 지퍼가 걸리는 경우를 어떻게 구분하고 어디를 받칠까?"
+  },
+  {
     "id": "backpack-straps-wide-coat-lapels",
     "title": "코트 깃이 넓으면 백팩 어깨끈을 깃 밑으로 넣을까",
     "date": "2026-12-31",
