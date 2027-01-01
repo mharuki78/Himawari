@@ -1,5 +1,35 @@
 [
   {
+    "id": "2027-01-01-everyday-2513",
+    "date": "2027-01-01",
+    "category": "everyday",
+    "title": "과일 가게에서 귤 고르기",
+    "model": "2513",
+    "color": "민트",
+    "productId": "coupang-6c09e607c31fa331",
+    "scene": "민트색 가방을 팔에 걸고 잎이 달린 귤 한 알을 손바닥에 올려 봐요.",
+    "alt": "AI 착용 연출. 과일 가게에서 여성이 히마와리 No.2513 민트색 노트북 가방을 왼팔에 걸고 손에 든 귤을 내려다보는 모습",
+    "image": "/assets/lookbook/2027-01-01-everyday-2513.webp",
+    "thumbnail": "/assets/lookbook/2027-01-01-everyday-2513-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2027-01-01-travel-1682",
+    "date": "2027-01-01",
+    "category": "travel",
+    "title": "온실의 야자나무",
+    "model": "1682",
+    "color": "카키",
+    "productId": "coupang-8af93fb01cbb013c",
+    "scene": "빨간 니트에 카키색 백팩을 멨어요. 두 손을 주머니에 넣고 커다란 야자 잎을 올려다봐요.",
+    "alt": "AI 착용 연출. 빨간 니트를 입은 남성이 히마와리 No.1682 카키색 백팩을 양어깨에 메고 온실에서 야자 잎을 올려다보는 뒷모습",
+    "image": "/assets/lookbook/2027-01-01-travel-1682.webp",
+    "thumbnail": "/assets/lookbook/2027-01-01-travel-1682-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2026-12-31-city-1223",
     "date": "2026-12-31",
     "category": "city",

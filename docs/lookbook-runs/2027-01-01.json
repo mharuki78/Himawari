@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-01",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2027-01-01T09:00:09.065+09:00",
+    "scheduledAt": "2027-01-01T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2027-01-01/deployment.json",
+  "baselineCommit": "ce8035f5bfdaad286d47d65ce2177b72c2a0a08c",
+  "baselineEvidence": "backups/lookbook-2027-01-01/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2027-01-01/products.json",
+  "recentVisualReview": "backups/lookbook-2027-01-01/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2027-01-01-everyday-2513",
+      "date": "2027-01-01",
+      "category": "everyday",
+      "title": "과일 가게에서 귤 고르기",
+      "model": "2513",
+      "color": "민트",
+      "productId": "coupang-6c09e607c31fa331",
+      "scene": "민트색 가방을 팔에 걸고 잎이 달린 귤 한 알을 손바닥에 올려 봐요.",
+      "alt": "AI 착용 연출. 과일 가게에서 여성이 히마와리 No.2513 민트색 노트북 가방을 왼팔에 걸고 손에 든 귤을 내려다보는 모습",
+      "image": "/assets/lookbook/2027-01-01-everyday-2513.webp",
+      "thumbnail": "/assets/lookbook/2027-01-01-everyday-2513-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close activity portrait with bag on forearm",
+        "angle": "front",
+        "framing": "head-to-upper-thigh",
+        "activity": "왼팔에 가방을 걸고 손바닥에 올린 귤을 내려다보기",
+        "setting": "귤이 담긴 나무 상자가 놓인 과일 가게 앞"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2027-01-01/reference-159.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-6c09e607c31fa331/main-6gVCtxywyhvmUsVIGgVwZKV6MYXaHZ.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-6c09e607c31fa331",
+      "dimensionsCm": [
+        36.5,
+        28,
+        2
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 11페이지의 2513 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다. 용량·수납칸 중 새 카탈로그 미기재 항목은 기존 2026 제품 가이드북 정보를 유지했습니다.",
+      "generatedSource": "backups/lookbook-2027-01-01/generated-2513.png",
+      "prompt": "Use case: photorealistic-natural. Create one original, full bleed vertical 2:3 1024x1536 photograph for a Korean bag lookbook. The uploaded product photo is the exact product reference, preserve this single mint Himawari No.2513 thin laptop case in a new everyday scene. A candid, intimate editorial portrait, shot straight on from waist level, framing from just over her head to upper thighs, 60mm lens. One fashionable fictional young Korean woman, clearly adult aged 24, wavy deep brown hair tucked into a low ponytail, loose wisps, expressive dark eyes, natural clear skin with real texture. A fitted charcoal wool cardigan with small buttons, soft oatmeal scarf, relaxed washed blue jeans. She is at an open-front fruit market, turning a little toward the camera, smiling warmly down at a single small orange mandarin cradled in her naturally upturned left hand on the right of the frame, left elbow by her waist and forearm bent at a right angle. The bag hangs by its one short rope handle in the crook of that same bent arm. Real weight: the top of the rope rests against the cardigan in the inner elbow with mild fabric compression, both rope sides under tension down to the two attachment rings. Bag rests lightly against her hip and upper thigh, hanging vertically under that elbow. Her free hand rests in a jeans pocket, no fingers crossing the case. The entire bag front is prominent and unobstructed, nearly parallel to camera, sharp and beautifully lit. Show BOTH face and complete bag including lower edge in frame, physically true size 36.5 cm wide, 28 cm body height, 2 cm deep. Slim horizontal rounded rectangle, not a bulky tote. Exact pale lime mint lightly quilted fine mesh, dark navy piping all around, single thick dark navy arched rope handle with fine light diagonal flecks, silver metal clasps. Match the pair of thin knotted dangling cords only on the upper LEFT, and small loop below left. Keep exact centered navy embroidered word \"Himawari\" same font, width about half bag. No other lettering, no external pockets, no extra handles or long strap. Sunlit orange mandarins in wooden crates at frame edges, warm muted shop shadows behind out of focus, winter sun reflected gently in her face, natural film grain and a contemporary Seoul street snap feel. No extra people, signage, artificial gloss, graphics, collage or watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "제품 사진과 착용 컷을 나란히 비교했다. 가로로 긴 민트색 몸판과 둥근 모서리, 짙은 테두리, 중앙의 Himawari 글자, 왼쪽 매듭과 두 줄의 끈, 양쪽 고리에 연결된 짧은 손잡이가 보인다. 별도 앞주머니나 긴 끈은 없다. 젊은 성인 여성이 왼팔을 굽혀 귤을 들었다. 손잡이가 팔 안쪽에 걸려 양쪽 고리로 팽팽하게 이어지고 가방은 골반 옆에서 허벅지 윗부분에 닿는다. 36.5 × 28 × 2 cm의 얇은 가방 비율과 몸에 걸린 크기를 대조했다.",
+      "generatedSha256": "53d160ba19f4391a6976da03c0dd1fe75cfb8344f982680acb76d01e2cec266c"
+    },
+    {
+      "id": "2027-01-01-travel-1682",
+      "date": "2027-01-01",
+      "category": "travel",
+      "title": "온실의 야자나무",
+      "model": "1682",
+      "color": "카키",
+      "productId": "coupang-8af93fb01cbb013c",
+      "scene": "빨간 니트에 카키색 백팩을 멨어요. 두 손을 주머니에 넣고 커다란 야자 잎을 올려다봐요.",
+      "alt": "AI 착용 연출. 빨간 니트를 입은 남성이 히마와리 No.1682 카키색 백팩을 양어깨에 메고 온실에서 야자 잎을 올려다보는 뒷모습",
+      "image": "/assets/lookbook/2027-01-01-travel-1682.webp",
+      "thumbnail": "/assets/lookbook/2027-01-01-travel-1682-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental portrait with backpack on both shoulders",
+        "angle": "rear-three-quarter",
+        "framing": "full-body",
+        "activity": "양어깨에 가방을 메고 두 손을 바지 주머니에 넣은 채 왼쪽 위 야자 잎 바라보기",
+        "setting": "햇살이 드는 유리 온실의 굽은 산책로"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2027-01-01/reference-65.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-8af93fb01cbb013c/main-dmPrQ42ZMAohhflhxoOcEjuo82IL7F.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-8af93fb01cbb013c",
+      "dimensionsCm": [
+        30,
+        50,
+        14
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 39페이지의 1682 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2027-01-01/generated-1682-v2.png",
+      "prompt": "Use case: photorealistic-natural. Produce one vertical 2:3 full-bleed 1024x1536 real-life fashion editorial photograph for the Himawari lookbook. Uploaded photograph is the exact product reference for the single khaki Himawari No.1682 backpack; respect all its details. A bright candid travel moment under giant palm leaves in a lush glass botanical conservatory. One fictional stylish young Korean adult man aged 25, about 180 cm tall, short tousled black hair, clean-shaven, healthy skin and a bright, delighted profile, wearing an unbranded rich tomato-red textured crew-neck sweater and relaxed charcoal wide-leg trousers with off-white low sneakers. He stands on a curving pale stone path, one foot a half step ahead, hands naturally relaxed in side trouser pockets, gazing upwards and to his left with a spontaneous smile at a huge leaf, shoulders relaxed, head turned only a comfortable amount, no looking back at camera. 40mm lens, slightly low position from behind and 25 degrees to his left. Full figure with shoes in the shot, man about 83% of image height. Frame him slightly to the right so his gaze has room on the left. Foreground dark leaf silhouettes delicately frame a corner but never overlap the backpack. Lacy palm shadows on path and steel greenhouse ribs far behind, diffuse skylight with warm morning sun edge light, soft background, real skin and fabric, restrained film color. Emphasis on the tall backpack, entire outer face clearly seen, tack sharp. It sits flat against his back centered between shoulders with both black padded shoulder straps curving over the shoulders under realistic tension, upper edge just below shoulder tops, bottom at belt/upper hip level. Body about 30cm wide x 50cm tall x 14cm deep, believable scale, tall and slender. Faithfully replicate the reference: muted olive khaki canvas, wide black folded top slightly flaring at both ends, tiny central carry loop, EXACTLY TWO straight vertical black webbing straps with black side-release buckles at the folded rim. Both straps stop at the curved U-shaped black zipper line under the small centered dark \"Himawari\" wordmark. Two black zipper pulls hang together in the middle. Plain lower olive face with a slanted seam entering a vertical seam on viewer right, a small dark patch on viewer left and black fabric bottom band. No additional pockets, flaps, straps, patches, charms or labels. No floating or sagging, no other bags, people, text, watermark or collage.\n\nImagegen correction on backups/lookbook-2027-01-01/unselected-1682.png with catalog photo: Use case: precise-object-edit. Image 1 (man in greenhouse with red sweater) is the edit target. Image 2 (khaki rolltop backpack) is a reference ONLY for the small brand wordmark. Keep the excellent portrait and every other detail of Image 1 unchanged, 1024 x 1536 full-bleed portrait. Make a single tiny correction: render the small dark brand word on the khaki panel BETWEEN the black vertical straps just above the curved front zipper in perfect, clean, correctly spelled type, \"Himawari\" (H i m a w a r i), exactly the reference branding centered in that same spot. Its width should be about a quarter of the distance between the two straps, legible, small, dark and understated. No duplicated text. Everything else in the image must remain unchanged: same natural pose, profile, young adult man, red pullover, hair, trousers, both shoes fully in frame, conservatory plants, scale and light. Preserve the exact bag with two buckles and two zipper pulls, materials and accurate placement on both shoulders. Do not redesign, resize or move any part of the bag.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 전신 사진, 로고 확대본을 확인했다. 세로로 긴 카키색 몸판, 검은색으로 접힌 윗단과 두 버클, 곡선을 따라가는 앞주머니 지퍼와 중앙의 손잡이 두 개, 지퍼 위의 작은 검은색 Himawari 로고가 보인다. 오른쪽 사선 절개와 왼쪽 작은 패치, 검은 바닥도 대조했다. 젊은 성인 남성이 발을 벌리고 서서 고개를 살짝 돌렸다. 양쪽 끈이 어깨에 걸리고 가방은 등 중앙에 붙어 허리까지 내려온다. 30 × 50 × 14 cm의 제품 크기에 비추어 어깨너비와 등 길이에 어울린다.",
+      "generatedSha256": "49919c4eef8d7ef4ec5cc169ab1927d5ead8ab870125831ab4f129b61e288dbe"
+    }
+  ],
+  "visualReview": "backups/lookbook-2027-01-01/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2027-01-01/optimization.json",
+  "languageReview": "backups/lookbook-2027-01-01/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2027-01-01/accepted-images.json"
+}
