@@ -6,7 +6,7 @@
     "scheduledAt": "2027-01-02T08:00:00+09:00"
   },
   "scheduledSlot": "2027-01-02T08:00:00+09:00",
-  "stage": "prepared-content",
+  "stage": "metadata-ready",
   "expectedCount": 3,
   "expectedGeneratedImages": 6,
   "publicationBaselineCommit": "158bfc210f760f5f97a5e7aaef902a4f03e4a1c3",
@@ -86,8 +86,17 @@
           "fidelityNotes": "원본에서 검은 두 어깨끈, 손잡이 고정띠, 검은 라벨과 지퍼, 연노란 앞주머니, 옆주머니와 갈색 바닥을 확인했다. 제조사 카탈로그 35쪽에서 외부 치수를 대조했다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2818
+      "publicationStatus": "verified",
+      "bodyChars": 2818,
+      "publication": {
+        "publishedAt": "2027-01-01T23:22:54.917Z",
+        "modifiedAt": "2027-01-01T23:22:54.917Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "articleSha256": "4fd70e54fae9b1b121cf9f67f2a67956f6cb8dfae8af5808391a3c316334f593"
+      }
     },
     {
       "id": "drawstring-backpack-opening-gap",
@@ -162,8 +171,17 @@
           "fidelityNotes": "실제 사진에서 윗입구, 양쪽 주머니의 짧은 끈과 앞의 노란 덮개 아래 끈, 삼각 로고와 황토색 배색을 확인했다. 외부 수치는 제조사 카탈로그 17쪽 기준이다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2725
+      "publicationStatus": "verified",
+      "bodyChars": 2725,
+      "publication": {
+        "publishedAt": "2027-01-01T23:22:54.917Z",
+        "modifiedAt": "2027-01-01T23:22:54.917Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "articleSha256": "03eb7d056f0242f9c2a8c329ff7d309f5e1fdc4c89dbd262ecbd995a6e3c3f61"
+      }
     },
     {
       "id": "backpack-front-pocket-wallet-outline",
@@ -238,8 +256,17 @@
           "fidelityNotes": "실제 카탈로그 사진에서 어깨끈과 손잡이, 마름모 패치와 앞주머니 오른쪽 아래 로고 라벨, 옆주머니와 밑단을 확인했다. 크기는 제조사 카탈로그 49쪽 기준이다."
         }
       ],
-      "publicationStatus": "awaiting-first-deployment",
-      "bodyChars": 2749
+      "publicationStatus": "verified",
+      "bodyChars": 2749,
+      "publication": {
+        "publishedAt": "2027-01-01T23:22:54.917Z",
+        "modifiedAt": "2027-01-01T23:22:54.917Z",
+        "firstDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "firstDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "modificationDeploymentEvidence": "backups/story-2027-01-02/first-deployment.json",
+        "modificationDeploymentHistoryEvidence": "backups/story-2027-01-02/first-deployment-history.json",
+        "articleSha256": "c6caf7ed39225e73f5c755906d16127e59d633e12d0933c4e4e9eb4cb10e4319"
+      }
     }
   ]
 }

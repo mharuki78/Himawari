@@ -19,3 +19,5 @@ Codex · himawari-story-20270102-0800 · Asia/Seoul · 오전 이야기 3편
 기존 글 목록과 RSS 항목, 사이트맵의 기존 행을 보존했다. 날짜별 스키마 갱신 후 준비 검증은 awaiting-first-deployment였고 관련 테스트 20개를 통과했다. 전체 489개 중 488개 통과. 작업 전에도 실패한 Black Friday 배너 테스트 한 건에서 같은 오류가 발생했다. 관련 코드는 변경하지 않았다.
 
 로컬 Chrome PC·모바일에서 글과 사진, 홈 최신 이야기와 목록을 확인했다. 최초 공개 시각은 운영 READY 이력을 Git과 대조해 정한다. 최종 커밋의 운영 사진과 제품 링크 및 RSS 확인, receipt와 published 검증 결과는 backups/story-2027-01-02/progress.json과 backups/story-runs/2027-01-02.deployment.json에서 확인한다.
+
+준비 검증과 관련 테스트를 통과했다. 전체 테스트 결과는 위에 기록했다. 최초 콘텐츠 커밋 9147e3b57b51d113e8043b91108cd130869967b9의 운영 배포 dpl_9vaipPBzCBkr1TLpRgyzWkew1Yxa는 2027-01-01T23:22:54.917Z에 READY였다. 기준 READY 이후의 목록 1페이지와 해당 글을 포함한 READY 배포 1건의 상세 원본을 보존했다. 최초 콘텐츠 커밋의 글 목록에는 시각이 없음을 대조했다. 이 실제 시각과 완전한 article 해시를 목록, manifest, RSS, 구조화 데이터에 기록한다.
