@@ -1,0 +1,96 @@
+{
+  "date": "2027-01-02",
+  "automationId": "himawari",
+  "trigger": {
+    "receivedAt": "2027-01-02T09:01:33.263+09:00",
+    "scheduledAt": "2027-01-02T09:00:00+09:00",
+    "edition": "morning"
+  },
+  "expectedCount": 2,
+  "stage": "prepared",
+  "completionReceipt": "backups/lookbook-2027-01-02/deployment.json",
+  "baselineCommit": "855cc89bb56a5f3206214e721657c2f6bed2e4d3",
+  "baselineEvidence": "backups/lookbook-2027-01-02/baseline-deployment.json",
+  "sourceCatalog": "backups/lookbook-2027-01-02/products.json",
+  "recentVisualReview": "backups/lookbook-2027-01-02/recent-visual-review.md",
+  "entries": [
+    {
+      "id": "2027-01-02-city-1089",
+      "date": "2027-01-02",
+      "category": "city",
+      "title": "뽑기 기계 속 복숭아색 공",
+      "model": "1089",
+      "color": "민트",
+      "productId": "coupang-c5708abbb7659109",
+      "scene": "집게가 복숭아색 공을 들어 올렸어요. 민트색 백팩을 멘 채 손잡이를 꼭 쥐고 웃어요.",
+      "alt": "AI 착용 연출. 히마와리 No.1089 민트 백팩을 양어깨에 멘 여성이 뽑기 기계의 손잡이를 쥐고 집게에 잡힌 공을 보며 웃는 모습",
+      "image": "/assets/lookbook/2027-01-02-city-1089.webp",
+      "thumbnail": "/assets/lookbook/2027-01-02-city-1089-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "close candid activity portrait",
+        "angle": "right rear three-quarter at shoulder level",
+        "framing": "tight upper-hip crop with bag in left foreground and face in profile",
+        "activity": "오른손으로 조작 손잡이를 쥐고 집게에 들린 공을 보며 웃는다.",
+        "setting": "분홍색 조명이 유리에 비치는 뽑기 기계 앞"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2027-01-02/catalog-133.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/coupang-import/coupang-c5708abbb7659109/main-1Z4TUwNZSJ85spShrKFWoNrVC3NHKt.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=coupang-c5708abbb7659109",
+      "dimensionsCm": [
+        29.5,
+        42,
+        12
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 12페이지의 1089 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2027-01-02/generated-1089.png",
+      "prompt": "Use case: photorealistic-natural. One vertical 2:3, 1024×1536 new Korean street-fashion editorial photograph. The attached picture is the sole physical product reference. Preserve this exact Himawari No.1089 mint backpack and dress a fictional stylish young Korean adult woman aged 23 in it. No other people, no cartoon mascots or branded toys. A spontaneous close-up from behind her right shoulder at a small claw arcade. She faces right towards the glass and her face is visible in bright, genuinely amused right profile, eyes watching the claw which is about to pick up a soft plain peach plush ball. A little forward lean at the hips as her right hand naturally works the round joystick at hip level by the right edge, no twist. Hair tied up high and away from the bag, light fringe, chunky marled dark graphite pullover and wide black jeans, tiny silver hoop. The left and center foreground are dominated by the whole worn bag, with her head and profile upper right, a little of the glass machine, claw and fuzzy pastel balls on the right. Close vertical head to upper hips/just below the complete bag, camera slightly higher than her shoulder looking slightly down and across her back, near enough to enjoy weave, soft folds and cord detail. The face and the outward front panel of the bag both sharp. Intimate candid atmosphere, soft daylight on her and the bag with a hint of warm pink arcade glow confined to the distant lights, realistic grain, authentic skin. \nProduct invariant: copy the actual reference from the same slight three-quarter angle. Subdued cool greyish blue mint body, soft rectangular, shallow, two short matching arched webbing carry loops meeting over the top and two vertical front webbing strips; white circular upper centered patch with the single pale mint word “Himawari” as pictured. Matching broad box front pocket, straight horizontal fabric lip concealing zipper, slim dark cord pulls at its left. Both side pockets gathered at the top with little black shock cord loops. Preserve original seams, thin dark zipper tracks, base and proportions; no added logos or features. The backpack body measures 29.5 cm wide by 42 cm tall by only 12 cm deep on a 166 cm adult. Its top is just below shoulders, base around waistband, back panel flush against the spine, not floating or slung low. Two matching shoulder straps actually support the bag, each fitted over its shoulder. No huge bag, no extra bands or bags. Clean single photograph, no captions, signage, overlay text, collage or watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "실제 제품 사진과 생성 원본을 나란히 대조했다. 연한 민트색 직사각형 몸판과 흰 원형 Himawari 로고, 앞면의 세로 띠 두 줄, 위로 모이는 짧은 손잡이, 앞주머니 덮개 왼쪽의 검은 지퍼 끈과 양옆의 조임끈이 보인다. 어깨끈 두 줄은 니트 위에 맞게 걸리고 등판이 몸에 붙는다. 몸을 살짝 기울여도 밑단은 허리 부근에 머문다. 가로 29.5cm, 세로 42cm, 폭 12cm의 얕은 형태와 어깨너비에 비춘 크기가 자연스럽다. 손잡이를 쥔 오른손과 팔꿈치, 옆얼굴이 이어지는 자세도 확인했다. 젊은 성인 한 명만 보인다.",
+      "generatedSha256": "57031278a00faa128d85b649270ea89a5b762cd129dd3770c46fff7165daf559"
+    },
+    {
+      "id": "2027-01-02-everyday-9001",
+      "date": "2027-01-02",
+      "category": "everyday",
+      "title": "농구공을 옆구리에 끼고",
+      "model": "9001",
+      "color": "네이비",
+      "productId": "no-9001-d60dec59",
+      "scene": "파란 코트 위에 그림자가 길게 드리웠어요. 왼팔엔 농구공을 끼고 오른손엔 남색 백팩을 들었어요.",
+      "alt": "AI 착용 연출. 야외 농구 코트에서 남성이 왼팔로 농구공을 안고 오른손으로 히마와리 No.9001 네이비 백팩의 두 손잡이를 모아 든 모습",
+      "image": "/assets/lookbook/2027-01-02-everyday-9001.webp",
+      "thumbnail": "/assets/lookbook/2027-01-02-everyday-9001-640.webp",
+      "width": 1024,
+      "height": 1536,
+      "composition": {
+        "approach": "environmental sports court portrait",
+        "angle": "near frontal from slightly below waist height",
+        "framing": "full-body",
+        "activity": "코트의 흰 선 옆에 서서 왼팔로 농구공을 받치고 반대 손에 백팩을 든다.",
+        "setting": "농구대와 철망 너머로 건물이 보이는 푸른 야외 코트"
+      },
+      "imageKind": "generated",
+      "reference": "backups/lookbook-2027-01-02/catalog-8.jpg",
+      "sourceUrl": "https://tmr3j3uaftki9tdw.public.blob.vercel-storage.com/product-media/d60dec59-de7b-407e-bb1d-b3063041adb3/main-GGDS416RqOcgLLdS6HmwHUCqnnY10o.jpg",
+      "productUrl": "https://himawari.co.kr/product.html?id=no-9001-d60dec59",
+      "dimensionsCm": [
+        28,
+        40,
+        17
+      ],
+      "dimensionsSource": "2026-09-14 제조사 카탈로그 62페이지의 9001 기준. 외부 크기는 가로 × 세로 × 폭 순서이며 생산 시기·측정 방식에 따라 차이가 있을 수 있습니다.",
+      "generatedSource": "backups/lookbook-2027-01-02/generated-9001.png",
+      "prompt": "Use case: photorealistic-natural. A single vertical 2:3, 1024×1536 stylish candid Korean streetwear lookbook photograph. Image 1 is the physical product reference only. Match that exact Himawari No.9001 navy backpack with both top handles held together in one hand. On a quiet rooftop basketball court in clear winter sunlight, a fictional stylish young Korean adult man, 24, wavy cropped black hair, fresh smiling face looking just off camera at a friend, stands at ease on a curved white line. Soft golden ochre corduroy work jacket over a white tee, faded loose light-blue jeans, clean cream and dark suede low sneakers, no brand marks. An ordinary orange basketball is tucked securely under his LEFT arm on image right. His OTHER arm, his right on image left, hangs comfortably straight at his side, fingers wrapped around BOTH short top handles, carrying the small navy backpack vertically just outside his right thigh. The complete dark front of the bag faces the camera and is easy to see against the pale court; arms separate, no crossed wrists. The bottom of the bag sits below knee height near upper calf and well above the ground. Its unused shoulder straps fall behind the bag, never on the model. Both feet planted apart, weight settled on one foot, relaxed between games.\nNatural environmental full-length portrait, near frontal with a slight turn, camera low at thigh height about 3.5m away with a normal 45mm lens, include entire hair and both shoes with breathing room and a long diagonal cast shadow. He fills about 80 percent of frame height. Faded powder-blue playing surface, pale sky and soft out-of-focus hoop and fence to one side away from his head. Bright crisp slanting side light on his warm face and across navy fabric, honest youthful street style, realistic skin and texture, no sports ad effects or extra people.\nExact product invariant: scale 28 cm wide × 40 cm tall × 17 cm deep on 180 cm adult, visibly taller than wide. Keep the original navy rectangular frame-top silhouette, twin navy arched short handles meeting at a black keeper, four small metal rivets in pairs at the front handle anchors, small black rectangular centered sewn label with the tiny white “Himawari” mark as in reference. One navy box front pocket with a straight light champagne metal zipper line and a narrow warm brown leather pull on its left. Navy side pocket, matching brown end tab and navy shoulder straps behind, no extra attachments. Do not let the bag float, touch the ground, change its size or add a sling. No overlay, captions, readable signage, other branding, split scenes or watermark.",
+      "fidelityReviewed": true,
+      "fidelityReview": "원본과 생성 사진에서 짙은 남색 몸판, 둥근 윗모서리와 손잡이 밑의 은색 고정 장식 네 개, 검은 직사각형 로고 패치의 크기와 위치, 밝은 가로 지퍼, 왼쪽 갈색 손잡이와 오른쪽 옆주머니를 확인했다. 전신 구도라 로고의 작은 글씨까지 판독하지는 않았다. 오른손이 짧은 손잡이 두 개를 함께 쥐고 가방은 손 아래로 곧게 떨어져 허벅지 옆에 닿는다. 뒤쪽 어깨끈은 몸판에 가려진다. 28×40×17cm의 몸판과 키의 비율이 자연스럽다. 반대편 손이 공을 받치고 두 발 모두 바닥에 닿는다. 젊은 성인 한 명만 보인다.",
+      "generatedSha256": "d84446e1a04dba9d9caa932bbbee562ad5ea8814e3033605211a7123ab761711"
+    }
+  ],
+  "visualReview": "backups/lookbook-2027-01-02/output-review.md",
+  "optimizationEvidence": "backups/lookbook-2027-01-02/optimization.json",
+  "languageReview": "backups/lookbook-2027-01-02/korean-copy-review.json",
+  "generationEvidence": "backups/lookbook-2027-01-02/accepted-images.json"
+}

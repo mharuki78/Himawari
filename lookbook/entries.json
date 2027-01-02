@@ -1,5 +1,35 @@
 [
   {
+    "id": "2027-01-02-city-1089",
+    "date": "2027-01-02",
+    "category": "city",
+    "title": "뽑기 기계 속 복숭아색 공",
+    "model": "1089",
+    "color": "민트",
+    "productId": "coupang-c5708abbb7659109",
+    "scene": "집게가 복숭아색 공을 들어 올렸어요. 민트색 백팩을 멘 채 손잡이를 꼭 쥐고 웃어요.",
+    "alt": "AI 착용 연출. 히마와리 No.1089 민트 백팩을 양어깨에 멘 여성이 뽑기 기계의 손잡이를 쥐고 집게에 잡힌 공을 보며 웃는 모습",
+    "image": "/assets/lookbook/2027-01-02-city-1089.webp",
+    "thumbnail": "/assets/lookbook/2027-01-02-city-1089-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
+    "id": "2027-01-02-everyday-9001",
+    "date": "2027-01-02",
+    "category": "everyday",
+    "title": "농구공을 옆구리에 끼고",
+    "model": "9001",
+    "color": "네이비",
+    "productId": "no-9001-d60dec59",
+    "scene": "파란 코트 위에 그림자가 길게 드리웠어요. 왼팔엔 농구공을 끼고 오른손엔 남색 백팩을 들었어요.",
+    "alt": "AI 착용 연출. 야외 농구 코트에서 남성이 왼팔로 농구공을 안고 오른손으로 히마와리 No.9001 네이비 백팩의 두 손잡이를 모아 든 모습",
+    "image": "/assets/lookbook/2027-01-02-everyday-9001.webp",
+    "thumbnail": "/assets/lookbook/2027-01-02-everyday-9001-640.webp",
+    "width": 1024,
+    "height": 1536
+  },
+  {
     "id": "2027-01-01-everyday-2513",
     "date": "2027-01-01",
     "category": "everyday",
